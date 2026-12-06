@@ -1,0 +1,24 @@
+PASS seal: untouched file passes 
+PASS seal: an edit on disk is caught | ['sealed/plan.md on disk differs from HEAD', 'sealed/plan.md does not hash as in sealed/SHA256SUMS']
+PASS seal: a committed rewrite with a new checksum is caught | ['sealed/plan.md changed between f9db10b and HEAD']
+PASS seal: a wrong checksum is caught | ['sealed/plan.md does not hash as in sealed/SHA256SUMS']
+PASS seal: a history without the sealing commit is caught | ['sealing commit f8f9933 is not an ancestor of HEAD']
+PASS arm: frozen answers pass 
+PASS arm: a change outside answers/ does not matter 
+PASS arm: an edited answer is caught | ['arm_edit: answers/ on disk differs from freeze', 'arm_edit: answers/ has uncommitted or untracked files']
+PASS arm: answers committed after the freeze are caught | ['arm_commit: answers/ on disk differs from freeze']
+PASS arm: an extra answer file is caught | ['arm_extra: answers/ has uncommitted or untracked files']
+PASS arm: a moved tag is caught | ['arm_moved: freeze is 2195916, expected e90d746']
+PASS arm: a missing reference is caught 
+PASS reference arms: frozen answers pass 
+PASS reference arms: an edited answer is caught | ['1 reference-arm answer files are missing or changed (first: answers/R-BART/satt.csv)']
+PASS reference arms: a missing file is caught | ['1 reference-arm answer files are missing or changed (first: answers/R-OLS/ite/a.csv)']
+PASS reference arms: an extra answer file is caught | ['1 reference-arm answer files are not in r_freeze/SHA256SUMS']
+PASS reference arms: answers and checksums rewritten together are caught | ['r_freeze/SHA256SUMS on disk differs from the one tagged r-freeze']
+PASS reference arms: a missing tag is caught 
+PASS date: the day before is refused 
+PASS date: the day itself is accepted 
+PASS scoring: B-try1 is not an arm of the plan 
+PASS scoring: B read from another folder is refused 
+PASS scoring: the reference arms are scored from answers/<arm> 
+23 of 23 tests pass

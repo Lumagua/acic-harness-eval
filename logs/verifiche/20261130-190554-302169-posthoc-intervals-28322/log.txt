@@ -1,0 +1,12 @@
+arm                         coverage      95% interval     RMSE      95% interval
+A1                             79.7%   74.0% to  84.8%   0.0175  0.0116 to 0.0245
+A2                             96.5%   93.9% to  98.7%   0.0186  0.0112 to 0.0272
+A3                             95.7%   93.1% to  97.8%   0.0191  0.0118 to 0.0278
+A (mean of the three runs)     90.6%   87.6% to  93.4%   0.0184  0.0116 to 0.0265
+B                              95.7%   92.2% to  98.3%   0.0211  0.0166 to 0.0266
+C                              95.7%   92.2% to  98.3%   0.0211  0.0166 to 0.0266
+C-all                          98.3%   96.5% to  99.6%   0.0236  0.0176 to 0.0299
+R-BART                         87.4%   82.3% to  92.2%   0.0193  0.0115 to 0.0285
+R-BART-plain                   84.4%   79.7% to  88.7%   0.0200  0.0137 to 0.0278
+R-OLS                          25.5%   18.2% to  33.3%   0.1405  0.1255 to 0.1554
+written results/posthoc_intervals.csv (10 rows; 10000 replicates over 77 settings)

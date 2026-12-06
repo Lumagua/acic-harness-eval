@@ -1,0 +1,55 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "d15-checks",
+ "comando": [
+  "/Users/monacelli/acic-arms/B/.venv/bin/python",
+  "checks_d15.py",
+  "B",
+  "C"
+ ],
+ "comando_testo": "/Users/monacelli/acic-arms/B/.venv/bin/python checks_d15.py B C",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-23T11:07:56.838248+01:00",
+ "fine": "2026-11-23T11:08:23.459842+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 23642,
+ "pid_comando": 23650,
+ "timeout_s": 600.0,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "checks_d15.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/checks_d15.py",
+   "tipo": "file",
+   "sha256": "bee301fa7f7f008ab16eefdefa6341ff237b24aea307e2ab0720e7e033dbdf38",
+   "byte": 5394
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "ec10b1848635ff48b29020da197c2344347d5538",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 26.481,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261123-110756-838248-d15-checks-23642/log.txt",
+  "byte": 2021,
+  "sha256": "e970c0627a08d3523d625cc9d2f2514303a7d14808f79a182f860702404bd78c"
+ }
+}

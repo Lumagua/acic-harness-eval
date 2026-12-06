@@ -1,0 +1,8 @@
+arm,log,interventions_counted,minutes_logged,answer,approval,correction,edit,exposure,review,setup
+A1,none (headless run),0,0,0,0,0,0,0,0,0
+A2,none (headless run),0,0,0,0,0,0,0,0,0
+A3,none (headless run),0,0,0,0,0,0,0,0,0
+B-try1,logs/interventions.md at b-try1,0,0,0,0,0,0,0,0,2
+B,logs/interventions.md at b-freeze,2,8,0,2,0,0,0,0,1
+C,logs/interventions.md at c-freeze,3,4,0,0,1,0,0,2,3
+C-all,logs/interventions.md at c-all-freeze,0,0,0,0,0,0,0,0,5

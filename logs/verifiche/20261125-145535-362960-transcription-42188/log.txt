@@ -1,0 +1,2 @@
+rows: A 104, B 104; agreed 104; to check 0 (only in A 0, only in B 0, differ 0)
+outputs identical to the tracked files: 104 reads agreed, 0 to check

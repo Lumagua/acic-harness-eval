@@ -1,0 +1,105 @@
+figure,method,metric,value
+fig2,Adj. Tree Strat,bias,-0.03
+fig2,Adj. Tree Strat,rmse,0.08
+fig2,BalanceBoost,bias,-0.02
+fig2,BalanceBoost,rmse,0.06
+fig2,BART,bias,0.0
+fig2,BART,rmse,0.02
+fig2,BART IPTW,bias,0.0
+fig2,BART IPTW,rmse,0.035
+fig2,BART MChains,bias,0.0
+fig2,BART MChains,rmse,0.02
+fig2,BART on PScore,bias,0.0
+fig2,BART on PScore,rmse,0.02
+fig2,BART+TMLE,bias,0.0
+fig2,BART+TMLE,rmse,0.015
+fig2,BART Xval,bias,0.0
+fig2,BART Xval,rmse,0.02
+fig2,calCause,bias,0.0
+fig2,calCause,rmse,0.03
+fig2,CBPS,bias,-0.04
+fig2,CBPS,rmse,0.11
+fig2,H2O Ensemble,bias,-0.01
+fig2,H2O Ensemble,rmse,0.035
+fig2,LASSO+CBPS,bias,-0.03
+fig2,LASSO+CBPS,rmse,0.08499999999999999
+fig2,Linear Model,bias,-0.05
+fig2,Linear Model,rmse,0.14
+fig2,MBART SymInt,bias,0.0
+fig2,MBART SymInt,rmse,0.02
+fig2,MHE Algorithm,bias,-0.05
+fig2,MHE Algorithm,rmse,0.14
+fig2,Oracle,bias,0.0
+fig2,Oracle,rmse,0.01
+fig2,SL+BART+TMLE,bias,0.0
+fig2,SL+BART+TMLE,rmse,0.03
+fig2,SL+TMLE,bias,-0.01
+fig2,SL+TMLE,rmse,0.035
+fig2,SL+TMLE Joint,bias,-0.01
+fig2,SL+TMLE Joint,rmse,0.1
+fig2,SuperLearner,bias,-0.01
+fig2,SuperLearner,rmse,0.04
+fig2,teffects ipw,bias,-0.04
+fig2,teffects ipw,rmse,0.29
+fig2,teffects ipwra,bias,-0.04
+fig2,teffects ipwra,rmse,0.11
+fig2,teffects psmatch,bias,-0.04
+fig2,teffects psmatch,rmse,0.11
+fig2,teffects ra,bias,-0.04
+fig2,teffects ra,rmse,0.11
+fig2,Tree Strat,bias,-0.02
+fig2,Tree Strat,rmse,0.05
+fig3,Adj. Tree Strat,coverage,0.75
+fig3,Adj. Tree Strat,interval_length,0.11
+fig3,BalanceBoost,coverage,0.81
+fig3,BalanceBoost,interval_length,0.13
+fig3,BART,coverage,0.81
+fig3,BART,interval_length,0.04
+fig3,BART IPTW,coverage,0.83
+fig3,BART IPTW,interval_length,0.07
+fig3,BART MChains,coverage,0.86
+fig3,BART MChains,interval_length,0.04
+fig3,BART on PScore,coverage,0.88
+fig3,BART on PScore,interval_length,0.04
+fig3,BART+TMLE,coverage,0.93
+fig3,BART+TMLE,interval_length,0.07
+fig3,BART Xval,coverage,0.81
+fig3,BART Xval,interval_length,0.04
+fig3,calCause,coverage,0.82
+fig3,calCause,interval_length,0.07
+fig3,CBPS,coverage,1.0
+fig3,CBPS,interval_length,0.2
+fig3,H2O Ensemble,coverage,1.0
+fig3,H2O Ensemble,interval_length,0.2
+fig3,LASSO+CBPS,coverage,0.75
+fig3,LASSO+CBPS,interval_length,0.2
+fig3,Linear Model,coverage,0.75
+fig3,Linear Model,interval_length,0.09
+fig3,MBART SymInt,coverage,0.9
+fig3,MBART SymInt,interval_length,0.04
+fig3,MHE Algorithm,coverage,0.75
+fig3,MHE Algorithm,interval_length,0.09
+fig3,SL+BART+TMLE,coverage,0.92
+fig3,SL+BART+TMLE,interval_length,0.07
+fig3,SL+TMLE,coverage,0.88
+fig3,SL+TMLE,interval_length,0.07500000000000001
+fig3,SL+TMLE Joint,coverage,0.75
+fig3,SL+TMLE Joint,interval_length,0.11499999999999999
+fig3,SuperLearner,coverage,0.82
+fig3,SuperLearner,interval_length,0.07
+fig3,teffects ipw,coverage,0.75
+fig3,teffects ipw,interval_length,0.14
+fig3,teffects ipwra,coverage,0.75
+fig3,teffects ipwra,interval_length,0.1
+fig3,teffects psmatch,coverage,0.75
+fig3,teffects psmatch,interval_length,0.13
+fig3,teffects ra,coverage,0.75
+fig3,teffects ra,interval_length,0.1
+fig3,Tree Strat,coverage,0.87
+fig3,Tree Strat,interval_length,0.16
+fig5,BART,pehe,0.255
+fig5,calCause,pehe,0.37
+fig5,Linear Model,pehe,0.74
+fig5,MHE Algorithm,pehe,0.74
+fig5,Regression Trees,pehe,0.44
+fig5,Weighted GP,pehe,1.14

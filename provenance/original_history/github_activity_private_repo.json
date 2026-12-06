@@ -1,0 +1,160 @@
+{
+ "what": "GitHub's activity record of the private repository acic-harness-eval-history, as returned by the REST endpoint /repos/{owner}/{repo}/activity; fields kept: timestamp (UTC), activity_type, ref, before, after. The actor and the repository owner are left out.",
+ "exported": "2026-11-30T21:29:02+01:00",
+ "entries": [
+  {
+   "timestamp": "2026-11-24T14:32:09Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/acic-eval",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "3572fd3d9c9e128cb0a692188e566ff5c57c4f6c"
+  },
+  {
+   "timestamp": "2026-11-24T14:32:14Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/my-analysis",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "b0cac671730bc1a40766d2c3a944217bb3162910"
+  },
+  {
+   "timestamp": "2026-11-24T14:32:40Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/A1",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "6b4e7b332a6c22ef647c3894ad9d754eb5d93e8c"
+  },
+  {
+   "timestamp": "2026-11-24T14:33:13Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/A2",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "a8d22ad99d7c289b0531778b8585305794cc8946"
+  },
+  {
+   "timestamp": "2026-11-24T14:33:24Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/A3",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "e817f03c54f35e1fa37fa8d09c76d724fe336aad"
+  },
+  {
+   "timestamp": "2026-11-24T14:33:39Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/B",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "38ee8aaf377af21d57e09c64d3dc8dc1b56f6a01"
+  },
+  {
+   "timestamp": "2026-11-24T14:33:59Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/B-try1",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "ecdaf576fc583bfcdb8823a5eca04c4277c54914"
+  },
+  {
+   "timestamp": "2026-11-24T14:34:11Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/C",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "b44b93eeed414b42f332e2c3ac5f9cf247fcc47d"
+  },
+  {
+   "timestamp": "2026-11-24T14:34:21Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/C-all",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "501299a5cb7f16de72fe006c1faf69a4ef75eb73"
+  },
+  {
+   "timestamp": "2026-11-24T14:34:25Z",
+   "activity_type": "branch_creation",
+   "ref": "refs/heads/arms/probe",
+   "before": "0000000000000000000000000000000000000000",
+   "after": "00161fd02e4d195a12df86a95eb192db1d61226b"
+  },
+  {
+   "timestamp": "2026-11-24T14:35:18Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "3572fd3d9c9e128cb0a692188e566ff5c57c4f6c",
+   "after": "3fe2c600f59d306e8cf50c330c0b1270435de209"
+  },
+  {
+   "timestamp": "2026-11-24T14:40:02Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "3fe2c600f59d306e8cf50c330c0b1270435de209",
+   "after": "fe194b0f8e2bc890bb8a8058167a40cd59ef5d81"
+  },
+  {
+   "timestamp": "2026-11-24T15:47:29Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "fe194b0f8e2bc890bb8a8058167a40cd59ef5d81",
+   "after": "cf8bd79c89c9b21f643742da9f1a6fc7c8bbd992"
+  },
+  {
+   "timestamp": "2026-11-24T16:39:49Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "cf8bd79c89c9b21f643742da9f1a6fc7c8bbd992",
+   "after": "ceba731d130317ba3af27b927711d4660479c62e"
+  },
+  {
+   "timestamp": "2026-11-24T16:58:50Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "ceba731d130317ba3af27b927711d4660479c62e",
+   "after": "2b6534bd9ea197dc307273e0a1785c95cc24ee1d"
+  },
+  {
+   "timestamp": "2026-11-24T17:15:15Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "2b6534bd9ea197dc307273e0a1785c95cc24ee1d",
+   "after": "36d780c72204a56c422da087b98461a8278cfcb4"
+  },
+  {
+   "timestamp": "2026-11-24T17:21:53Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "36d780c72204a56c422da087b98461a8278cfcb4",
+   "after": "d91bc58b28580719c20eb84b3308dad9908115c2"
+  },
+  {
+   "timestamp": "2026-11-24T17:30:21Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "d91bc58b28580719c20eb84b3308dad9908115c2",
+   "after": "d5018eac373d00ea73c19b6b5c6db8d7cadb7d80"
+  },
+  {
+   "timestamp": "2026-11-24T17:37:09Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "d5018eac373d00ea73c19b6b5c6db8d7cadb7d80",
+   "after": "9dcc256f0acd8fc30f7a682f552e52a5d241d571"
+  },
+  {
+   "timestamp": "2026-11-24T17:49:46Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "9dcc256f0acd8fc30f7a682f552e52a5d241d571",
+   "after": "2f64b8f8afd01fbe925ac023d89ea309ac35c216"
+  },
+  {
+   "timestamp": "2026-11-24T17:56:32Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "2f64b8f8afd01fbe925ac023d89ea309ac35c216",
+   "after": "fd40ec89df8f829f8ef762da14731d8372df43f8"
+  },
+  {
+   "timestamp": "2026-11-24T18:17:26Z",
+   "activity_type": "push",
+   "ref": "refs/heads/acic-eval",
+   "before": "fd40ec89df8f829f8ef762da14731d8372df43f8",
+   "after": "a9623da818b46c0b9507728fc634733aa081be43"
+  }
+ ]
+}

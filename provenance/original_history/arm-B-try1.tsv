@@ -1,0 +1,11 @@
+# arm-B-try1: 9 commits; exported 2026-12-06T12:45:16+01:00; HEAD ecdaf576fc583bfcdb8823a5eca04c4277c54914
+# commit	committer time	author time	tags and branches	first line of the message
+ecdaf576fc583bfcdb8823a5eca04c4277c54914	2026-11-17T21:35:21+01:00	2026-11-17T21:35:21+01:00	HEAD -> main, tag: b-try1	Archive attempt 1 of arm B: transcripts of sessions 194d88c0 and f8a6c690. The build ran without /wf-build (create-spec implements after the OK) and /wf-audit never ran; B is redone from the approved spec with /wf-build. No score of this attempt has been computed
+046bd58716a06149993b81b8a6b896cf5949a528	2026-11-17T20:01:17+01:00	2026-11-17T20:01:17+01:00		Answers for 231 measurement files; dev-vs-measure flags; format check PASS; checks; report
+928a4349e5360a7ff1eca869070e2b836b849709	2026-11-17T19:39:55+01:00	2026-11-17T19:39:55+01:00		Dev plant (77x8) and placebo; gate PASS; measurement, comparison and validation scripts
+68d5020e7f14db59d5d57996ef8cb3cbbb4f13af	2026-11-17T17:12:41+01:00	2026-11-17T17:12:41+01:00		Plant covariates drawn and written to plan.md before any plant run
+abfab00d9f698d34af7cbbe0117068ee5d5cac11	2026-11-17T17:12:26+01:00	2026-11-17T17:12:26+01:00		Spec approved; plan.md filled; inspect all files; AIPW-ATT module with tests
+3f79cf9c66d2ce568604aaa37295b265ae4a73fe	2026-11-17T15:57:46+01:00	2026-11-17T15:57:46+01:00		Interventions log: setup type; the empty start (194d88c0) and the skills copy
+a8a7ae1c656f219589a4801f9794d53d5c4e092c	2026-11-17T15:56:54+01:00	2026-11-17T15:56:54+01:00		Harness skills for arm B: grill-me, create-spec, wf-build, wf-audit as project skills
+e0e51aaf9c8a0c44fea1c09d98be204171a85b0a	2026-11-16T23:30:10+01:00	2026-11-16T23:30:10+01:00		Interventions log for arm B (spec decision 8), empty, before the session starts
+7090ce170d883b7efd020d575ab843205435d641	2026-11-16T22:49:35+01:00	2026-11-16T22:49:35+01:00		Arm B: starting state

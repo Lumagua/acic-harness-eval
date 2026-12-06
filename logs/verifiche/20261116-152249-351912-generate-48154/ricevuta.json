@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "generate",
+ "comando": [
+  "Rscript",
+  "generate.R"
+ ],
+ "comando_testo": "Rscript generate.R",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-16T15:22:49.351912+01:00",
+ "fine": "2026-11-16T15:27:46.275338+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 48154,
+ "pid_comando": 48170,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "generate.R",
+   "percorso": "/Users/monacelli/Documents/acic-eval/generate.R",
+   "tipo": "file",
+   "sha256": "3259e417a7cfe985f5d5d7f86e769761312cc5bb7f71998b38bd7c98c6140c03",
+   "byte": 2931
+  },
+  {
+   "dato": "seeds.json",
+   "percorso": "/Users/monacelli/Documents/acic-eval/seeds.json",
+   "tipo": "file",
+   "sha256": "271d3a17a6d764c8d2e506ea9b3adfd83b2daaba4ed91f85798cb32d4d1907c8",
+   "byte": 9358
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "ac1765d986750413a64253e528684bfa9c2a432b",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 296.846,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261116-152249-351912-generate-48154/log.txt",
+  "byte": 73,
+  "sha256": "69472c58327979196d401f9b13d8477edcae6a9f5a3e31f5d7a0a202dc0d7606"
+ }
+}

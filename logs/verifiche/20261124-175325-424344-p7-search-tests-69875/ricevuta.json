@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "p7-search-tests",
+ "comando": [
+  "python3",
+  "test_p7_search.py"
+ ],
+ "comando_testo": "python3 test_p7_search.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-24T17:53:25.424344+01:00",
+ "fine": "2026-11-24T17:53:25.595563+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 69875,
+ "pid_comando": 69884,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "p7_search.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/p7_search.py",
+   "tipo": "file",
+   "sha256": "5ac78486ebe2e363f5bdb749ee4105077cd9e9ef2b2f7e0afa0a26ed5ae44ce3",
+   "byte": 5723
+  },
+  {
+   "dato": "test_p7_search.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_p7_search.py",
+   "tipo": "file",
+   "sha256": "e6c8d47a5afa637a2084d3def4e8a0fd15dc3a21800c9e129f761ce7d7b6662d",
+   "byte": 2056
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "4aaea0cf08019bf696640b8b71ca2281d61fec5b",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 0.058,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261124-175325-424344-p7-search-tests-69875/log.txt",
+  "byte": 455,
+  "sha256": "95c33daef022c5c20c34b97c47677811c81cd48617661f11c98f3a8d72b75bd9"
+ }
+}

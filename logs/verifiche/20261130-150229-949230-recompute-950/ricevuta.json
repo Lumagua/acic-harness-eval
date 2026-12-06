@@ -1,0 +1,82 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "recompute",
+ "comando": [
+  "python3",
+  "recompute_headline.py"
+ ],
+ "comando_testo": "python3 recompute_headline.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-30T15:02:29.949230+01:00",
+ "fine": "2026-11-30T15:02:30.141324+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 950,
+ "pid_comando": 959,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "recompute_headline.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/recompute_headline.py",
+   "tipo": "file",
+   "sha256": "e3eb61f3857501bbb6c568f7b8886368d2a37bed7ae74a92ad404a4bad791c06",
+   "byte": 2901
+  },
+  {
+   "dato": "scores",
+   "percorso": "/Users/monacelli/Documents/acic-eval/scores",
+   "tipo": "cartella",
+   "sha256": "05e66cabe8f50cc9e672863f14e8554d447025031f89006ab597688178e31071",
+   "file": {
+    "OPENED.json": "92dd6b87bc7f087c82efc258b574b0a849f5c67944db093ef9e2ca37d50b3417",
+    "compare_B_vs_A1+A2+A3.json": "f241f2973f61202b32504ef264248f55a589931c1a80002758bb7e56519e1e29",
+    "t13_log.txt": "e3f18281a201bdd672de8ec5be500cf6b16cc357f1839bd43aa0f4e5cfde458b",
+    "A1/datasets.csv": "6e3a0a2288489771f046ad3fc097824d38e05f03a896c661a6f6bb374e994fd8",
+    "A1/summary.json": "ab5c075c1c4958c0bab4cdf47a2495f8970406a6a3a00a83a9f17d2809331cad",
+    "A2/datasets.csv": "9deccbf1970869d559350339e419e9202c184a0a35fb239d521663c2f52070e4",
+    "A2/summary.json": "9f53b47ad3f0c549d0e4266c884e248ae592b24dd954e1c4c446df82f4713534",
+    "A3/datasets.csv": "958608f47713308bfd826637dd7d49a3e2571f8b91868d9b9e7dbdb10617a263",
+    "A3/summary.json": "12dbb5ad772aba17750bc425932dc897496013704f421555c19dd87196b5c753",
+    "B/datasets.csv": "e99ee7a473352b8482efe39faccb453f2f10bab382d1f174287329f83ed21c45",
+    "B/summary.json": "67fcf709abd992cf292f5153d31919426f45fcf8931fcf2f2a34abf0e1f8d14e",
+    "C/datasets.csv": "b1a5150eae4a2a2bcf0b85aa6abfb344be3f2ebd0f026e883f77ce5f365b1d7e",
+    "C/summary.json": "cb18696efe95e76e9b117e486ab02f1da67a9e4d92f2f1185b10540d8329475b",
+    "C-all/datasets.csv": "71d5de40ce9c682f582d7fea3a3fa2bb7a02c9c1d09a5b5773eaa2bdba1a5c7b",
+    "C-all/summary.json": "edecbf028f8a6de5ee7aab388b78dd22e30109e4d7948a70e07174133e8701c7",
+    "R-BART/datasets.csv": "c9d46f2e0c05f1b43949660576ca4349d6e94cf8662e2447e3fc44569f9ac2be",
+    "R-BART/summary.json": "fc2d876a38be0e863bc6bdd75486622fb9e6df06c09104220a876b970b027278",
+    "R-BART-plain/datasets.csv": "b9a7671824779b443299ecfecab3574f0948d521e283d3e0e746cc55278f1a17",
+    "R-BART-plain/summary.json": "06f65a7eff91fec4e0f2f340abbdfadafb14477a9da21261eee40d760eaa10bf",
+    "R-OLS/datasets.csv": "962bab2588a52f65adba6a13bfc89ee1483680604038ebbe741533ca95b5eabc",
+    "R-OLS/summary.json": "a56b37c9bc099080193df5915a5c133667c2d54ee34d25cdf58599c0ba618d38"
+   }
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "83a8ac8a72b2bf90419b02a70de1ab43d0a42953",
+   "diff_sha256": "770b84a5891280de2f872df4af379e0bcdcab2835bfa0d6aa8fb4e0393648518"
+  }
+ },
+ "durata_s": 0.047,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261130-150229-949230-recompute-950/log.txt",
+  "byte": 467,
+  "sha256": "aa5a49a87e8db8a3857bfcd1e1fbba02deb04c53b3e340fcb9f8ce3ba34b2938"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "regeneration-r423",
+ "comando": [
+  "python3",
+  "provenance/check_regeneration.py",
+  "/Users/monacelli/acic-final-review/regen42"
+ ],
+ "comando_testo": "python3 provenance/check_regeneration.py /Users/monacelli/acic-final-review/regen42",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-30T21:28:50.421515+01:00",
+ "fine": "2026-11-30T21:28:51.175391+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 33652,
+ "pid_comando": 33670,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "provenance/check_regeneration.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/provenance/check_regeneration.py",
+   "tipo": "file",
+   "sha256": "5f0dc33b07b3a076c0827d2ca54087c2d10258aec433872c454510b6c6028212",
+   "byte": 3983
+  },
+  {
+   "dato": "generate.R",
+   "percorso": "/Users/monacelli/Documents/acic-eval/generate.R",
+   "tipo": "file",
+   "sha256": "3259e417a7cfe985f5d5d7f86e769761312cc5bb7f71998b38bd7c98c6140c03",
+   "byte": 2931
+  },
+  {
+   "dato": "seeds.json",
+   "percorso": "/Users/monacelli/Documents/acic-eval/seeds.json",
+   "tipo": "file",
+   "sha256": "271d3a17a6d764c8d2e506ea9b3adfd83b2daaba4ed91f85798cb32d4d1907c8",
+   "byte": 9358
+  },
+  {
+   "dato": "truth/datasets.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/truth/datasets.csv",
+   "tipo": "file",
+   "sha256": "2ba74cd54021d0b7261b3fe523913493533fc076eef6483429e90cca5bed2985",
+   "byte": 22127
+  },
+  {
+   "dato": "provenance/truth_units_sha256.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/provenance/truth_units_sha256.csv",
+   "tipo": "file",
+   "sha256": "11aac5ec23b8b02db23eeeafce7bdf1ed9780e873f3a9b2db8218d7d9bc999ca",
+   "byte": 49615
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "9a159ea3e532c9f718dfbb47603bca32964da043",
+   "diff_sha256": "d2457bdc90f81418f0fc5d9b7e4d5f9db55d04dcecae119aae21f602f6e4f405"
+  }
+ },
+ "durata_s": 0.567,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261130-212850-421515-regeneration-r423-33652/log.txt",
+  "byte": 387,
+  "sha256": "34b7c176e4f9562be52da7f8c598db628558d8a40a461ffdb6628cf50e7ab834"
+ }
+}

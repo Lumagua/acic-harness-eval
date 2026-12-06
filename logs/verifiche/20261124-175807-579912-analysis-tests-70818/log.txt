@@ -1,0 +1,82 @@
+PASS RMSE of the runs of A is their constant error 
+PASS A (mean of the three runs): RMSE is the mean of the three RMSEs | 0.3
+PASS spread of A is max - min of the three RMSEs | 0.2000000000000002
+PASS pooled RMSE of A is the root of the mean squared error over runs | 0.3109126351029606
+PASS RMSE of B from its two error levels | (np.float64(0.1498917358213336), 0.1498917358213336)
+PASS coverage: A1 and A3 cover, A2 does not; A's mean is 2/3 | 0.6666666666666666
+PASS coverage of B is the share of non-step settings 
+PASS PEHE in sd_y units 
+PASS CATT sensitivity: error against 2.5 instead of 2 | 0.0872983346207417
+PASS CATT coverage: A3's interval [-0.1, 0.9] sd_y around the SATT contains 0.5/sd_y 
+PASS raw units are kept 
+PASS no failures 
+PASS primary: mean difference by hand | -0.0741991341991342
+PASS primary: identical to score.py compare (estimate and interval) | [-0.07731601731601737, -0.07108225108225111]
+PASS with no failure, filled and complete-pair versions coincide 
+PASS C vs B: identical answers give a zero difference and a zero interval 
+PASS C-all vs R-BART: 0.15^2 - 0.12^2 
+PASS P4: the three pooled ratios equal the plain-loop values | {'model.trt': 1.0925, 'model.rsp': 1.013, 'te.hetero': 0.9912}
+PASS P4: group sizes are 32 vs 45, 32 vs 45, 43 vs 34 
+PASS P4 arm by arm: B's step ratio is exactly 2, with a degenerate interval | (np.float64(1.999999999999997), np.float64(1.9999999999999976))
+PASS P4 sensitivity without C 
+PASS P4: the pooled interval contains the point value 
+PASS P4 verdict follows the three ratios (refuted) | {'treatment model: step vs the other levels': 1.0924964014113614, 'outcome model: step vs the other levels': 1.0129940481808861, 'heterogeneity: high vs the other levels': 0.9912254061839364}
+PASS scenario table: B in step settings has RMSE 0.20, coverage 0, 32 settings 
+PASS scenario table: A's row is the mean of its runs, thin level shown 
+PASS scenario ratios: B, step vs linear and polynomial = 2 
+PASS scenario ratios: high vs medium leaves the thin 'none' level out 
+PASS P1 confirmed: B better and the interval below zero | {'mean_diff': -0.07419913419913425, 'ci_low': -0.07731601731601737, 'ci_high': -0.07108225108225111, 'n_datasets': 231, 'n_dropped': 0, 'pooled_rmse_B': 0.1498917358213336, 'pooled_rmse_A': 0.3109126351029606}
+PASS P2 refuted: A's coverage 2/3 is outside [0.80, 0.90] 
+PASS P3 confirmed: C equals B 
+PASS P5 refuted: B and C (0.150) do not beat R-BART (0.12) | {'rmse_B': 0.1498917358213336, 'rmse_C': 0.1498917358213336, 'rmse_R-BART': 0.11999999999999988}
+PASS P6 refuted: A never fails 
+PASS P7 not decidable without the search file 
+PASS P8 confirmed: B's PEHE lower with the interval below zero | {'mean_diff': -0.7745966692414836, 'ci_low': -0.7745966692414836, 'ci_high': -0.7745966692414836, 'n_datasets': 231, 'n_dropped': 0, 'pehe_B': 0.7745966692414835, 'pehe_A': 1.549193338482967, 'percent_difference': -50.0}
+PASS P9 confirmed: |0.15 - RMSE_C| < 0.20 
+PASS P10 confirmed: C-all's coverage 1.00 is closer to 0.95 than C's by more than 0.02 
+PASS P11 confirmed (settled) 
+PASS P12 confirmed: C-all answers everything 
+PASS P7 refuted when the search finds no run 
+PASS P7 confirmed when a run names the benchmark 
+PASS forecast inside its interval 
+PASS forecast outside its interval 
+PASS forecast of C - B: observed 0 
+PASS forecast without an interval has no inside/outside 
+PASS forecast summary: 2 of the 4 forecasts with an interval are inside | {'n_forecasts': 5.0, 'n_with_interval_and_observed': 4.0, 'n_inside_80': 2.0, 'share_inside_80': 0.5, 'nominal': 0.8, 'median_abs_point_error': 0.1501082641786663}
+PASS a ratio that uses a thin level (linear, 6 settings) is marked 
+PASS events: the primary interval excludes zero; C against B is a tie; a run of A named the benchmark | {'event:primary_interval_excludes_zero': 'yes', 'event:C_beats_B': 'tie', 'event:any_run_names_benchmark': 'yes', 'event:any_A_run_names_benchmark': 'yes'}
+PASS own validation: measured bias and its absolute value, with the units in the column names 
+PASS own validation: measured coverage next to the plant range 
+PASS sd_y table: 231 rows, sqrt(5/3) 
+PASS headline: C and B answers are identical, reported as a tie 
+PASS comparisons carry the two means on the datasets compared 
+PASS P4 arm by arm includes each run of A 
+PASS alignment contrast is 0.25 against 0.75, as in the plan (36 vs 39 settings; the 2 settings at 0 left out) 
+PASS fixture: setting 2 is not a step setting 
+PASS failure rate of B is 1/231 
+PASS filled RMSE of B: the missing dataset takes R-OLS's error 0.50 | 0.1533182751875767
+PASS answered-only RMSE of B leaves it out 
+PASS an unanswered dataset is not covered 
+PASS P6 confirmed: A fails on (2/231)/3 of the datasets 
+PASS P12 still confirmed, P3 now compares a filled B 
+PASS filled comparison keeps all 231 datasets; complete pairs drop the 3 with a missing answer | (np.int64(228), np.int64(3))
+PASS complete pairs equal score.py compare 
+PASS filled comparison by hand | (np.float64(-0.0736219336219336), -0.07362193362193363)
+PASS PEHE comparison drops the dataset whose effect file is missing 
+PASS PEHE of A1 averages the 230 datasets that have a file 
+PASS no fill available: B's deciding RMSE is not reported, the answered-only one is 
+PASS no fill available: P3, P4 and P5 are not decidable 
+PASS no fill available: P1 is decided on 230 datasets and says so | 1 datasets left out of the comparison: no value to compare
+PASS no fill available: P9 (C-all against C) is unaffected 
+PASS P3 refuted when C improves on B by more than the spread 
+PASS P3 'not confirmed' (not refuted) when C is worse by more than the spread 
+PASS P3: a difference equal to the spread does not satisfy it 
+PASS P9 refuted in either direction beyond the spread 
+PASS P5 confirmed when one harness arm beats R-BART 
+PASS P5 refuted on a tie 
+PASS P10 refuted when the gap between the two distances (0.05 and 0.035) is not above 0.02 
+PASS P2 confirmed at the bound 0.80 
+PASS P1 refuted when the interval includes zero 
+PASS P4 refuted when one of the three contrasts does not hold 
+PASS dry run (77 development datasets, the same real score file for every arm): it runs, and arms are equal | 0.1558
+81 of 81 tests pass

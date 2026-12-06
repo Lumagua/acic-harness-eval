@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "prereg-check-tests",
+ "comando": [
+  "python3",
+  "test_prereg_check.py"
+ ],
+ "comando_testo": "python3 test_prereg_check.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-24T17:44:52.214464+01:00",
+ "fine": "2026-11-24T17:44:56.052853+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 66985,
+ "pid_comando": 66995,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "prereg_check.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/prereg_check.py",
+   "tipo": "file",
+   "sha256": "2620e22f0fd6d9e2563f0164cb06d5b4bb55e1a5b4139d32c52484220eb04c5a",
+   "byte": 7914
+  },
+  {
+   "dato": "test_prereg_check.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_prereg_check.py",
+   "tipo": "file",
+   "sha256": "54fc9b3bbfbca6fdad49eb23ec12195de9f3a1d0f6f7c164a445673c061b16f6",
+   "byte": 8923
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "ceba731d130317ba3af27b927711d4660479c62e",
+   "diff_sha256": "7cbfa1df54641889ccb5254a3f3a1e8267693e574ab06a1342f23b2564161c7e"
+  }
+ },
+ "durata_s": 3.747,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261124-174452-214464-prereg-check-tests-66985/log.txt",
+  "byte": 1958,
+  "sha256": "197607b0886b7671ca1e4024caadd9a04aec9bd4329f0fbc7cfcdcc8caecb7d2"
+ }
+}

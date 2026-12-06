@@ -1,0 +1,14 @@
+test_analysis.py exit 0: 80 of 80 tests pass
+test_codex_step.py exit 0: 
+test_make_arm.py exit 0: 
+test_p7_search.py exit 0: 10 of 10 tests pass
+test_posthoc_intervals.py exit 0: 5 of 5 tests pass
+test_prereg_check.py exit 0: 23 of 23 tests pass
+test_provenance.py exit 0: 17 of 17 tests pass
+test_recompute_from_answers.py exit 0: 4 of 4 tests pass
+test_rehearse_t13.py exit 0: 5 of 5 tests pass
+test_report_tables.py exit 0: 2 of 2 test groups pass
+test_report_verified.py exit 0: 4 report file(s) recorded; 0 problem(s)
+test_score.py exit 0: 20/20 checks passed
+scripts: 12, failed: 0
+files changed in the clone: 0

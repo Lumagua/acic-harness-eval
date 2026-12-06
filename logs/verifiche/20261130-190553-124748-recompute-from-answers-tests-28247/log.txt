@@ -1,0 +1,5 @@
+PASS the files as they are, without agent_data/ (SDs from results/sd_y.csv): exit 0
+PASS two answers of B exchanged: exit 1
+PASS one answer of A2 missing: exit 1
+PASS two true effects exchanged in the truth table: exit 1
+4 of 4 tests pass

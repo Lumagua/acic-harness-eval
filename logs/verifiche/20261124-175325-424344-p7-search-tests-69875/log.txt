@@ -1,0 +1,11 @@
+PASS assistant text naming ACIC 
+PASS assistant thinking naming Dorie 
+PASS assistant tool call with CPP as a word 
+PASS the folder name acic-arms does not match 
+PASS CPP inside a base64 string does not match 
+PASS a tool result is not written by the agent 
+PASS a tool result is still found as text the agent read 
+PASS Collaborative Perinatal in any case 
+PASS Atlantic Causal Inference Conference 
+PASS a record without a message 
+10 of 10 tests pass

@@ -1,0 +1,4 @@
+datasets: 308 (dev 77, measure 231)
+median satt 3.608, median catt 3.618
+caffeinate -i ./R42.sh --no-echo --no-restore --file=generate.R  241.51s user 1.71s system 99% cpu 4:03.97 total
+exit=0

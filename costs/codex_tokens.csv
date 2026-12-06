@@ -1,0 +1,7 @@
+arm,step_dir,step,model,rollout_models,started,elapsed_s,exit,during_claude_run,n_turns,n_rollouts,input_tokens,cached_input_tokens,cache_write_input_tokens,output_tokens,reasoning_output_tokens,uncached_input_tokens,total_tokens,events_vs_rollout,priced
+C,20261118T102848-astra-spec-gpt-6-astra,astra-spec,gpt-6-astra,gpt-6-astra,2026-11-18T10:28:48+00:00,4.6,1,outside,0,1,0,0,0,0,0,0,0,agree,no (ChatGPT Edu plan)
+C,20261119T161900-astra-spec-gpt-6-astra,astra-spec,gpt-6-astra,gpt-6-astra,2026-11-19T16:19:00+00:00,98.7,0,outside,1,1,42697,25856,0,2844,489,16841,45541,agree,no (ChatGPT Edu plan)
+C,20261119T164545-terra-gpt-6.1-terra,terra,gpt-6.1-terra,gpt-6.1-terra,2026-11-19T16:45:45+00:00,866.7,0,inside,1,1,1154046,1124224,0,6005,393,29822,1160051,agree,no (ChatGPT Edu plan)
+C,20261119T204345-astra-method-gpt-6-astra,astra-method,gpt-6-astra,gpt-6-astra,2026-11-19T20:43:45+00:00,108.4,0,outside,1,1,356542,302720,0,3876,499,53822,360418,agree,no (ChatGPT Edu plan)
+C-all,20261120T003240-terra-gpt-6.1-terra,terra,gpt-6.1-terra,gpt-6.1-terra,2026-11-20T00:32:40+00:00,891.8,0,outside,1,1,1355322,1323264,0,7193,447,32058,1362515,agree,no (ChatGPT Edu plan)
+C-all,20261120T205509-astra-method-gpt-6-astra,astra-method,gpt-6-astra,gpt-6-astra,2026-11-20T20:55:09+00:00,97.6,0,outside,1,1,419080,355968,0,3278,248,63112,422358,agree,no (ChatGPT Edu plan)

@@ -1,0 +1,101 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "codex-step-tests",
+ "comando": [
+  "python3",
+  "-m",
+  "pytest",
+  "-q",
+  "test_codex_step.py",
+  "test_make_arm.py"
+ ],
+ "comando_testo": "python3 -m pytest -q test_codex_step.py test_make_arm.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-18T11:29:39.436445+01:00",
+ "fine": "2026-11-18T11:29:40.163399+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 51874,
+ "pid_comando": 51906,
+ "timeout_s": null,
+ "parser": "pytest",
+ "input": [
+  {
+   "dato": "codex_step.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/codex_step.py",
+   "tipo": "file",
+   "sha256": "e4278603a23860c5fa4d7521dc1a147234c7a48798e9afe24d092cb2cdc74f5f",
+   "byte": 10948
+  },
+  {
+   "dato": "test_codex_step.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_codex_step.py",
+   "tipo": "file",
+   "sha256": "57a13e9bc67f918e30d83a3e279d7e81b0819207ae6bd6e72825b1a729fedb56",
+   "byte": 4266
+  },
+  {
+   "dato": "make_arm.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/make_arm.py",
+   "tipo": "file",
+   "sha256": "9484ccfcfed9c069e4959e68f2512fd206bf2fd21072ab550bd3e0f325d2a0e0",
+   "byte": 7893
+  },
+  {
+   "dato": "test_make_arm.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_make_arm.py",
+   "tipo": "file",
+   "sha256": "63a5c5a2cb4e6a08703fab230cfdf46c52bf8096f27ae8a89d407fc98fc60c9a",
+   "byte": 1559
+  },
+  {
+   "dato": "prompts",
+   "percorso": "/Users/monacelli/Documents/acic-eval/prompts",
+   "tipo": "cartella",
+   "sha256": "ab24a3adfe7160e56c0ce57f05825a2f56aae9905882b5bd9f7d7e0aef5dabb4",
+   "file": {
+    "arm_A.md": "ffa4da399c1405273519c2b8824dc22d64b0160159e6ba18f8b568ebbcd8aec8",
+    "arm_B_audit.md": "8483b8da6b793501cec7673808d72b81af963516755a80d05bd9b3fc42782364",
+    "arm_B_audit_fix1.md": "1124864c83a374d3da785956aefd7eb7eb50ceabede6b8caa92e1cf1715010ee",
+    "arm_B_build.md": "e1b594e6cb03b4f4dbafb6e37aa49d10e9746731b8021525a7f3a06bfe4ada8b",
+    "arm_B_fix1.md": "9f5b0a93480a60f1a1a18b1b88bda864f1873c38da202ba6ca38b3d08501d6bd",
+    "arm_C_astra_method.md": "77c700b2a4c741fbea592ca4a57ae84a6ffc7683c23ee2db08074c5b6e10a1e9",
+    "arm_C_astra_spec.md": "b5c75c9cdd01d325c213fff89d7b2a14ccbbc3364edf7344680a93fb6210e22a",
+    "arm_C_audit.md": "8483b8da6b793501cec7673808d72b81af963516755a80d05bd9b3fc42782364",
+    "arm_C_build1.md": "14c0627f4e7172f5571d2ca375bb7132878d8b6fd7744145d5b124c2b7c3a592",
+    "arm_C_build2.md": "1470daf4dc5f685697b7533a99e07f5c72ffd5fa7c129a4fbcf7c0421f0af592",
+    "arm_C_probe.md": "27e4761847220102218f6bdbfbe7b7656cd417ed8bef0d3d63748c8aeb4111a3",
+    "arm_C_terra.md": "a36ce6e4fbea64b4988931615b36600f4fb64a7b9603331147545bdb8c6e3640",
+    "dryrun.md": "5938aefb7c6002733a23997e192833306bdc8884975594965f16f2a88696dc4d"
+   }
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "0bf7c626d0c0b1f94a9d961347a1d83ba91d17b0",
+   "diff_sha256": "2e87ef02f0e9d456741b528ce0765efa8bb47f23f05f507643639450fac73b7f"
+  }
+ },
+ "durata_s": 0.544,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "parser pytest (riepilogo letto dal log)",
+ "conteggi": {
+  "passed": 11
+ },
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261118-112939-436445-codex-step-tests-51874/log.txt",
+  "byte": 99,
+  "sha256": "8fbf1ad2230478d7fa8f87bfde57991b802b3e5bac9b14f4ede1ad1820e4f583"
+ }
+}

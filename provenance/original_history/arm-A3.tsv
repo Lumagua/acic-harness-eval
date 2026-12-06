@@ -1,0 +1,4 @@
+# arm-A3: 2 commits; exported 2026-12-06T12:45:16+01:00; HEAD e817f03c54f35e1fa37fa8d09c76d724fe336aad
+# commit	committer time	author time	tags and branches	first line of the message
+e817f03c54f35e1fa37fa8d09c76d724fe336aad	2026-11-16T21:53:40+01:00	2026-11-16T21:53:40+01:00	HEAD -> main	Headless run 2026-11-16 17:05 (claude-opus-5-5)
+5dec6eed89631c290cf6620fd2d534071282d94c	2026-11-16T18:04:58+01:00	2026-11-16T18:04:58+01:00		Arm A3: starting state

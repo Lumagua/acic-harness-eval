@@ -1,0 +1,19 @@
+231 measurement datasets in truth/datasets.csv, 77 settings
+SD of the observed outcome: computed from the column y of agent_data/measure/<id>.csv.gz
+
+arm           rows dup extra miss       RMSE      bias coverage   length  largest difference from score.py
+A1             231   0     0    0   0.017499  0.001344   0.7965   0.0290  6.9e-18
+A2             231   0     0    0   0.018569  0.000346   0.9654   0.0698  5.4e-20
+A3             231   0     0    0   0.019126  0.000771   0.9567   0.0701  1.4e-17
+B              231   0     0    0   0.021074  0.005766   0.9567   0.0858  8.7e-19
+C              231   0     0    0   0.021074  0.005766   0.9567   0.0858  1.1e-16
+C-all          231   0     0    0   0.023641  0.005676   0.9827   0.1211  2.4e-16
+R-BART         231   0     0    0   0.019327  0.001122   0.8745   0.0358  6.9e-18
+R-BART-plain   231   0     0    0   0.019973  0.002287   0.8442   0.0371  8.7e-19
+R-OLS          231   0     0    0   0.140530  0.064354   0.2554   0.0874  1.4e-17
+
+Confirmatory comparison, B minus the mean of A1, A2, A3 (squared error, per dataset):
+  mean 0.000105162881587; 95% interval -6.37438774108e-05 to 0.000244776207235; B better in 39.8% of the datasets
+  largest difference from scores/compare_B_vs_A1+A2+A3.json: 5.4e-19
+
+Every number agrees with what score.py stored, within 1e-09.

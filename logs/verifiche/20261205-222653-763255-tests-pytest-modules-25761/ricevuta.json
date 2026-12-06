@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "tests-pytest-modules",
+ "comando": [
+  "bash",
+  "-c",
+  "cd /private/tmp/claude-501/s/592274572521/scratchpad/clone_tests && python3 -m pytest -q test_codex_step.py test_make_arm.py && test -z \"$(git status --short)\""
+ ],
+ "comando_testo": "bash -c 'cd /private/tmp/claude-501/s/592274572521/scratchpad/clone_tests && python3 -m pytest -q test_codex_step.py test_make_arm.py && test -z \"$(git status --short)\"'",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-12-05T22:26:53.763255+01:00",
+ "fine": "2026-12-05T22:26:54.630481+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 25761,
+ "pid_comando": 25770,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "/private/tmp/claude-501/s/592274572521/scratchpad/clone_tests/test_codex_step.py",
+   "percorso": "/private/tmp/claude-501/s/592274572521/scratchpad/clone_tests/test_codex_step.py",
+   "tipo": "file",
+   "sha256": "1db28b639888fefe2ac3b49f865a5c309b27ba4297b1ed6eda59d4cc248b8cac",
+   "byte": 4843
+  },
+  {
+   "dato": "/private/tmp/claude-501/s/592274572521/scratchpad/clone_tests/test_make_arm.py",
+   "percorso": "/private/tmp/claude-501/s/592274572521/scratchpad/clone_tests/test_make_arm.py",
+   "tipo": "file",
+   "sha256": "63a5c5a2cb4e6a08703fab230cfdf46c52bf8096f27ae8a89d407fc98fc60c9a",
+   "byte": 1559
+  }
+ ],
+ "git_informativo": {
+  "/private/tmp/claude-501/s/592274572521/scratchpad/clone_tests": {
+   "head": "574f7b5cbbb13f633229a78ca3134f766b1323d6",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 0.737,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261205-222653-763255-tests-pytest-modules-25761/log.txt",
+  "byte": 99,
+  "sha256": "b3e7eba178c09c282e1dc25ffbf8b9b9fb8a36f891c9c8e1c72e0003878e3a9d"
+ }
+}

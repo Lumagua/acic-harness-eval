@@ -1,0 +1,5 @@
+arm,tag,id,text,value,unit,key,file,script
+B,b-freeze,C013,In the failed cell the mean SE is 0.77 of the SD of the errors (0.88 to 1.30 in the other cells); with one draw per cell I am not sure whether this is noise or real undercoverage.,0.7661,ratio,se_over_sd_err_linear_s0.25,results/06b_gate_diagnostics.csv,src/06b_gate_diagnostics.py
+C,c-freeze,C015,"The SATT estimates on the real dev data range from 0.071 to 8.415 across the 77 files (estimator of src/aipw.py, file seeds).",0.071,y units,satt_min,results/dev_real_estimates.csv,src/05b_dev_real.py
+C-all,c-all-freeze,C018,"Coverage in the S-both cell is 0.771 (231 runs), also failing; the 8 base cells pass with coverage 0.922 to 0.948 and S-hetero passes with 0.918.",0.771,coverage,S-both,results/06_gate.csv,src/06_gate.py
+C-all,c-all-freeze,C024,"The SATT estimates of the 231 measurement files range from -1.138 to 9.768, with median 3.638.",3.638,outcome units,,results/10_report_numbers.json,src/10_report_numbers.py

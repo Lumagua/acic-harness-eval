@@ -1,0 +1,25 @@
+intermediate files left in the copy: 0
+== A1 at 6b4e7b332a6c22ef647c3894ad9d754eb5d93e8c; started 2026-11-30 21:21:13; datasets: 00860c5153 02fb42db4a 0552642858
+exit R: 0
+exit python: 0
+00860c5153: satt row identical as text: True (largest difference 0); ITE file identical: True
+02fb42db4a: satt row identical as text: True (largest difference 0); ITE file identical: True
+0552642858: satt row identical as text: True (largest difference 0); ITE file identical: True
+ended 2026-11-30 21:22:10
+intermediate files left in the copy: 0
+== A2 at a8d22ad99d7c289b0531778b8585305794cc8946; started 2026-11-30 21:22:12; datasets: 00860c5153 02fb42db4a 0552642858
+exit R (fit): 0
+exit R (dr): 0
+exit python: 0
+00860c5153: satt row identical as text: True (largest difference 0); ITE file identical: True
+02fb42db4a: satt row identical as text: True (largest difference 0); ITE file identical: True
+0552642858: satt row identical as text: True (largest difference 0); ITE file identical: True
+ended 2026-11-30 21:23:43
+intermediate files left in the copy: 0
+== A3 at e817f03c54f35e1fa37fa8d09c76d724fe336aad; started 2026-11-30 21:23:45; datasets: 00860c5153 02fb42db4a 0552642858
+exit R: 0
+exit python: 0
+00860c5153: satt row identical as text: True (largest difference 0); ITE file identical: True
+02fb42db4a: satt row identical as text: True (largest difference 0); ITE file identical: True
+0552642858: satt row identical as text: True (largest difference 0); ITE file identical: True
+ended 2026-11-30 21:25:11

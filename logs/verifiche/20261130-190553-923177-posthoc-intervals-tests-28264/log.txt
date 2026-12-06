@@ -1,0 +1,6 @@
+PASS sums and counts per setting, the settings ordered as integers
+PASS point value and replicates equal the values worked out by hand
+PASS replicates equal a plain loop that re-reads the datasets of each drawn setting
+PASS the interval is the 2.5th to the 97.5th percentile
+PASS an arm that covers every dataset has the interval 1 to 1
+5 of 5 tests pass

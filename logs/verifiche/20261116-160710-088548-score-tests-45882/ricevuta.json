@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "score-tests",
+ "comando": [
+  "python3",
+  "test_score.py"
+ ],
+ "comando_testo": "python3 test_score.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-16T16:07:10.088548+01:00",
+ "fine": "2026-11-16T16:07:11.914793+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 45882,
+ "pid_comando": 45895,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "score.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/score.py",
+   "tipo": "file",
+   "sha256": "6ccf9d32a8a570e3fe86b433d498ce84d6e16004d065dc7da7b71176105d0f8e",
+   "byte": 8762
+  },
+  {
+   "dato": "test_score.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_score.py",
+   "tipo": "file",
+   "sha256": "8a2ecfa349d1cc9675ac4ab251412174073f62d634660a1c5255b889352a3a3e",
+   "byte": 6129
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "02248a9a24aa7c298d2928b8d8a11b3eddd93c39",
+   "diff_sha256": "6ff70c65fb19b5a9ccba5a9ba3a5422ee6e5948c2c6209ce47cc8163907eb820"
+  }
+ },
+ "durata_s": 1.683,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261116-160710-088548-score-tests-45882/log.txt",
+  "byte": 1300,
+  "sha256": "04d62cc32d2e12fb6e9d036a07eeea36169cf4e52fab6dc56e4d3a49d6a58857"
+ }
+}

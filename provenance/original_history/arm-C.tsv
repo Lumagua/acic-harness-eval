@@ -1,0 +1,21 @@
+# arm-C: 19 commits; exported 2026-12-06T12:45:16+01:00; HEAD b44b93eeed414b42f332e2c3ac5f9cf247fcc47d
+# commit	committer time	author time	tags and branches	first line of the message
+b44b93eeed414b42f332e2c3ac5f9cf247fcc47d	2026-11-19T21:49:47+01:00	2026-11-19T21:49:47+01:00	HEAD -> main, tag: c-freeze	Headless run 2026-11-19 20:49 (claude-opus-5-5)
+e5d9f316771e0d471611a7384818df008ba97f0d	2026-11-19T21:49:41+01:00	2026-11-19T21:49:41+01:00		Audit #1, #2 / review #4: C037-C038 cite results/07_measure_diagnostics.csv; heterogeneous coverage stated as observed range (C044)
+46d4774bf239542b8c674da9b4dc7f6028a587ce	2026-11-19T21:48:52+01:00	2026-11-19T21:48:45+01:00		Interventions log: Ludovico's choice on the audit and the outside method review (audit #1, #2 = review #4)
+e38125545d37cd1b3ba15fcd48b50a1ce75066e1	2026-11-19T21:45:33+01:00	2026-11-19T21:45:33+01:00		Codex step astra-method (gpt-6-astra), exit 0
+006f7f622cb3721a26d7a41ef93a3602e7ffe407	2026-11-19T21:42:22+01:00	2026-11-19T21:42:22+01:00		Headless run 2026-11-19 20:34 (claude-opus-5-5)
+8bf742b106aa7ab596169316228937ccbd8f5510	2026-11-19T19:37:38+01:00	2026-11-19T19:37:38+01:00		Headless run 2026-11-19 18:24 (claude-opus-5-5)
+219d78926906f20ba2dc60e77beba8770520a992	2026-11-19T19:37:27+01:00	2026-11-19T19:37:27+01:00		Terra comparison (nothing to explain), gate PASS, measurement answers (231), flags, validation, report
+76470c4d52767e4fa4c96fd48d51a3b487559180	2026-11-19T19:23:44+01:00	2026-11-19T19:23:44+01:00		Interventions log: terra started during build 1 (deviation; no exposure found)
+356adc430e6c18bddf4799590ef5d165fefab948	2026-11-19T19:22:57+01:00	2026-11-19T19:22:57+01:00		Headless run 2026-11-19 16:23 (claude-opus-5-5)
+3e003f991c65267388f39fa065296e19a08ea599	2026-11-19T19:22:42+01:00	2026-11-19T19:22:42+01:00		Tasks 5 and extra output: plant (1,848 runs), placebo (231), dev real estimates (77); review findings; gate not run
+eca793c694961105b92b6187ee64112d8ec45719	2026-11-19T18:00:18+01:00	2026-11-19T18:00:18+01:00		Codex step terra (gpt-6.1-terra), exit 0
+9c02c121a35031b39403f9c405ae4dfa1dbf457d	2026-11-19T17:33:08+01:00	2026-11-19T17:33:08+01:00		Tasks 1-4: sklearn, dev inspection, shared estimator src/aipw.py with tests, plant spec drawn (before any plant run)
+ca5b2673c48ea6368567713abd2aef652291e823	2026-11-19T17:25:45+01:00	2026-11-19T17:25:45+01:00		Task 0: plan.md filled from the spec, with the choices made in writing Amendment 3
+87780115c144ef96fc39183205a7c4f964083187	2026-11-19T17:25:08+01:00	2026-11-19T17:25:08+01:00		Spec: Amendment 3 (accepted findings 2, 9, 11, 12 of the outside review)
+aad7f8b847034e7d0de1fa8aeaa48498fe4c7cd5	2026-11-19T17:22:29+01:00	2026-11-19T17:22:29+01:00		Interventions log: Ludovico's choice on the outside spec review (accepts 2, 9, 11, 12)
+849e37fcff782b406080a871fbf2470024c26b66	2026-11-19T17:20:39+01:00	2026-11-19T17:20:39+01:00		Codex step astra-spec (gpt-6-astra), exit 0
+da587ae71de012ab13ef5a4a4c3d30b288ae6234	2026-11-18T11:28:53+01:00	2026-11-18T11:28:53+01:00		Codex step astra-spec (gpt-6-astra), exit 1
+07f61d0fa80772c6fb1afed83a6c5ef7c6de16be	2026-11-18T11:25:58+01:00	2026-11-18T11:25:58+01:00		Spec (B's approved spec plus amendments) and interventions log
+fad54481b70c15d0fc3cd58dd240582754a5b96d	2026-11-18T11:25:57+01:00	2026-11-18T11:25:57+01:00		Arm C: starting state

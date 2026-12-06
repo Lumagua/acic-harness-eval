@@ -1,0 +1,13 @@
+hashes OK: 696 files listed, 696 present
+answers/R-BART: 231 SATT rows, 231 data files
+sha256 satt.csv  e079c62f8630946f87a0bc70b184b696ec70a7368f9e22fa04b0a0c767d038a7
+sha256 ite files 5d1c29f77c26dbb142d132145d1a03b6e0d4ec11e7a2741fd93538168a709147
+FORMAT OK
+answers/R-BART-plain: 231 SATT rows, 231 data files
+sha256 satt.csv  11d322127b337be4aa5d2a187fdb2508c4dc41886fc47b0341e60e211c8866f0
+sha256 ite files f02e1096d69414667e44ea4ef481501e826efb7826ba221c719fc69696f8bf35
+FORMAT OK
+answers/R-OLS: 231 SATT rows, 231 data files
+sha256 satt.csv  24dbf25b4d627fbe449390bd23c07ae07b4333af2d4ff3b9201bbed58613d253
+sha256 ite files 34bf1f7e624433b7be0b45bf1976c2d936cadb05051def891aa2a84418703a9b
+FORMAT OK

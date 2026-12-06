@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+agent_data/
+truth/units/
+.built_by_build_repo

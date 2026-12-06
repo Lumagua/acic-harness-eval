@@ -1,0 +1,88 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "transcription",
+ "comando": [
+  "bash",
+  "baseline/verify_transcription.sh"
+ ],
+ "comando_testo": "bash baseline/verify_transcription.sh",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-25T14:55:35.362960+01:00",
+ "fine": "2026-11-25T14:55:36.088209+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 42188,
+ "pid_comando": 42200,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "baseline/compare.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/baseline/compare.py",
+   "tipo": "file",
+   "sha256": "ceeb2ac4267700ac01dd8e59fa2f5308bf08f8d3ad8e824d6725d66eefc56bb3",
+   "byte": 2186
+  },
+  {
+   "dato": "baseline/claude_subagent.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/baseline/claude_subagent.csv",
+   "tipo": "file",
+   "sha256": "ac473607dfa15b4c44ce4a848b675dd8d293a1148563619e3db87b2047b8648d",
+   "byte": 3525
+  },
+  {
+   "dato": "baseline/codex_sol.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/baseline/codex_sol.csv",
+   "tipo": "file",
+   "sha256": "6a9457dbf126608856c013f68b88130e5dbb1633df28242e5cef80483b10416b",
+   "byte": 3430
+  },
+  {
+   "dato": "baseline/agreed.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/baseline/agreed.csv",
+   "tipo": "file",
+   "sha256": "68bf23c92e1d340e8c28fd94ca4ca64cdea9ff23355406f1b14ebfb367600323",
+   "byte": 3221
+  },
+  {
+   "dato": "baseline/to_check.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/baseline/to_check.csv",
+   "tipo": "file",
+   "sha256": "0f7ea822335f2442c68a45dca8bc8b4fba2446e55c535899ede8eb3f4f2d79b6",
+   "byte": 74
+  },
+  {
+   "dato": "baseline/verify_transcription.sh",
+   "percorso": "/Users/monacelli/Documents/acic-eval/baseline/verify_transcription.sh",
+   "tipo": "file",
+   "sha256": "ef03cfbdcf894b9011a7b8cb444465fe3830cb84e31b4cc8f597221ef9498d84",
+   "byte": 974
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "2fb47aa717b16836bbd3f97e12b1d7f0fd77fa2f",
+   "diff_sha256": "0fb0837226aee7494a93e4af385602e873060ccb4dbd89c18ae090d74cd197ae"
+  }
+ },
+ "durata_s": 0.553,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261125-145535-362960-transcription-42188/log.txt",
+  "byte": 149,
+  "sha256": "bcff577590e937cf2b2800c2a92ee7fd03bebab56b6f129addbbb52082dadc50"
+ }
+}

@@ -1,0 +1,128 @@
+OpenAI Codex v0.169.0-alpha.11.1
+--------
+workdir: /Users/monacelli/Documents/acic-eval/paper/figs
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a1e4e9-8c9e-7613-aa81-ad5545a5e87a
+--------
+user
+Transcribe numbers from three figure pages of Dorie, Hill, Shalit, Scott & Cervone (2019), "Automated versus do-it-yourself methods for causal inference" (ACIC 2016 competition). The page images are:
+- p-20.png: Fig 2, bias (circles, left y-axis) and RMSE (triangles, right y-axis) of every black box and newly created method across the 7,700 black box datasets.
+- p-21.png: Fig 3, 95% interval coverage (circles, left y-axis) and average interval length (triangles, right y-axis) of the same methods.
+- p-35.png: Fig 5, PEHE of the methods that supplied individual-level estimates.
+Read each method's label on the x-axis and estimate each plotted value from its position against the axis ticks. Values are approximate reads from a plot: give your best estimate to 2 decimals (3 if the axis range is below 0.1). If a point is drawn at the plot edge in gray (beyond the plotting region), write the edge value and note "beyond plot". If a label or point is unreadable, write NA and say why.
+Output ONLY a CSV with header: figure,method,metric,value,note
+where figure is fig2/fig3/fig5, metric is one of bias, rmse, coverage, interval_length, pehe, and note is empty or a short remark. One row per method per metric. Do not add commentary before or after the CSV.
+
+codex
+figure,method,metric,value,note
+fig2,Oracle,bias,0.00,
+fig2,Oracle,rmse,0.01,
+fig2,BART on PScore,bias,0.00,
+fig2,BART on PScore,rmse,0.02,
+fig2,BART+TMLE,bias,0.00,
+fig2,BART+TMLE,rmse,0.01,
+fig2,MBART SymInt,bias,0.00,
+fig2,MBART SymInt,rmse,0.02,
+fig2,BART MChains,bias,0.00,
+fig2,BART MChains,rmse,0.02,
+fig2,BART Xval,bias,0.00,
+fig2,BART Xval,rmse,0.02,
+fig2,BART,bias,0.00,
+fig2,BART,rmse,0.02,
+fig2,SL+BART+TMLE,bias,0.00,
+fig2,SL+BART+TMLE,rmse,0.03,
+fig2,H2O Ensemble,bias,-0.01,
+fig2,H2O Ensemble,rmse,0.03,
+fig2,calCause,bias,0.00,
+fig2,calCause,rmse,0.03,
+fig2,SL+TMLE,bias,-0.01,
+fig2,SL+TMLE,rmse,0.03,
+fig2,BART IPTW,bias,0.00,
+fig2,BART IPTW,rmse,0.03,
+fig2,SuperLearner,bias,-0.01,
+fig2,SuperLearner,rmse,0.04,
+fig2,Tree Strat,bias,-0.02,
+fig2,Tree Strat,rmse,0.05,
+fig2,BalanceBoost,bias,-0.02,
+fig2,BalanceBoost,rmse,0.06,
+fig2,Adj. Tree Strat,bias,-0.03,
+fig2,Adj. Tree Strat,rmse,0.08,
+fig2,LASSO+CBPS,bias,-0.03,
+fig2,LASSO+CBPS,rmse,0.08,
+fig2,SL+TMLE Joint,bias,-0.01,
+fig2,SL+TMLE Joint,rmse,0.10,
+fig2,CBPS,bias,-0.04,
+fig2,CBPS,rmse,0.11,
+fig2,teffects psmatch,bias,-0.04,
+fig2,teffects psmatch,rmse,0.11,
+fig2,teffects ra,bias,-0.04,
+fig2,teffects ra,rmse,0.11,
+fig2,teffects ipwra,bias,-0.04,
+fig2,teffects ipwra,rmse,0.11,
+fig2,Linear Model,bias,-0.05,
+fig2,Linear Model,rmse,0.14,
+fig2,MHE Algorithm,bias,-0.05,
+fig2,MHE Algorithm,rmse,0.14,
+fig2,teffects ipw,bias,-0.04,
+fig2,teffects ipw,rmse,0.29,
+fig3,H2O Ensemble,coverage,1.00,
+fig3,H2O Ensemble,interval_length,0.20,beyond plot
+fig3,CBPS,coverage,1.00,
+fig3,CBPS,interval_length,0.20,beyond plot
+fig3,BART+TMLE,coverage,0.93,
+fig3,BART+TMLE,interval_length,0.07,
+fig3,SL+BART+TMLE,coverage,0.92,
+fig3,SL+BART+TMLE,interval_length,0.07,
+fig3,MBART SymInt,coverage,0.90,
+fig3,MBART SymInt,interval_length,0.04,
+fig3,BART on PScore,coverage,0.88,
+fig3,BART on PScore,interval_length,0.04,
+fig3,SL+TMLE,coverage,0.88,
+fig3,SL+TMLE,interval_length,0.07,
+fig3,Tree Strat,coverage,0.87,
+fig3,Tree Strat,interval_length,0.16,
+fig3,BART MChains,coverage,0.86,
+fig3,BART MChains,interval_length,0.04,
+fig3,BART IPTW,coverage,0.83,
+fig3,BART IPTW,interval_length,0.07,
+fig3,calCause,coverage,0.82,
+fig3,calCause,interval_length,0.07,
+fig3,SuperLearner,coverage,0.82,
+fig3,SuperLearner,interval_length,0.07,
+fig3,BART Xval,coverage,0.81,
+fig3,BART Xval,interval_length,0.04,
+fig3,BART,coverage,0.81,
+fig3,BART,interval_length,0.04,
+fig3,BalanceBoost,coverage,0.81,
+fig3,BalanceBoost,interval_length,0.13,
+fig3,Adj. Tree Strat,coverage,0.75,beyond plot
+fig3,Adj. Tree Strat,interval_length,0.11,
+fig3,SL+TMLE Joint,coverage,0.75,beyond plot
+fig3,SL+TMLE Joint,interval_length,0.11,
+fig3,teffects psmatch,coverage,0.75,beyond plot
+fig3,teffects psmatch,interval_length,0.13,
+fig3,teffects ipw,coverage,0.75,beyond plot
+fig3,teffects ipw,interval_length,0.14,
+fig3,teffects ra,coverage,0.75,beyond plot
+fig3,teffects ra,interval_length,0.10,
+fig3,teffects ipwra,coverage,0.75,beyond plot
+fig3,teffects ipwra,interval_length,0.10,
+fig3,LASSO+CBPS,coverage,0.75,beyond plot
+fig3,LASSO+CBPS,interval_length,0.20,beyond plot
+fig3,MHE Algorithm,coverage,0.75,beyond plot
+fig3,MHE Algorithm,interval_length,0.09,
+fig3,Linear Model,coverage,0.75,beyond plot
+fig3,Linear Model,interval_length,0.09,
+fig5,Regression Trees,pehe,0.44,
+fig5,Weighted GP,pehe,1.14,
+fig5,BART,pehe,0.26,
+fig5,calCause,pehe,0.37,
+fig5,Linear Model,pehe,0.74,
+fig5,MHE Algorithm,pehe,0.74,
+tokens used
+32,561

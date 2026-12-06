@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "costs",
+ "comando": [
+  "python3",
+  "costs/recompute_costs.py"
+ ],
+ "comando_testo": "python3 costs/recompute_costs.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-19T22:00:16.465412+01:00",
+ "fine": "2026-11-19T22:00:16.693361+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 81446,
+ "pid_comando": 81454,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "costs/recompute_costs.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/costs/recompute_costs.py",
+   "tipo": "file",
+   "sha256": "c980c55c6886037ef6d0af9d1ed0e26eeb10a63bbe23849279066c5985a251c5",
+   "byte": 28210
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "b40431d59dbfc79909f7ca888e2bb89d67f9e814",
+   "diff_sha256": "1972edcb1faef13b94d157f4a7f36e5f5d3fa95c8226a5013f12476d101dfbb8"
+  }
+ },
+ "durata_s": 0.128,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261119-220016-465412-costs-81446/log.txt",
+  "byte": 5920,
+  "sha256": "f5e5b031ee3039d5fc096b6e22048ed7ff45de9a0c98eb53deda3be7e4245217"
+ }
+}

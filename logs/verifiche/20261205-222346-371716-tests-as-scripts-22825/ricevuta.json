@@ -1,0 +1,49 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "tests-as-scripts",
+ "comando": [
+  "bash",
+  "/private/tmp/claude-501/s/592274572521/scratchpad/run_tests.sh",
+  "/private/tmp/claude-501/s/592274572521/scratchpad/clone_tests"
+ ],
+ "comando_testo": "bash /private/tmp/claude-501/s/592274572521/scratchpad/run_tests.sh /private/tmp/claude-501/s/592274572521/scratchpad/clone_tests",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-12-05T22:23:46.371716+01:00",
+ "fine": "2026-12-05T22:24:39.424993+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 22825,
+ "pid_comando": 22831,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "/private/tmp/claude-501/s/592274572521/scratchpad/run_tests.sh",
+   "percorso": "/private/tmp/claude-501/s/592274572521/scratchpad/run_tests.sh",
+   "tipo": "file",
+   "sha256": "7af06cd3b949b2da281810c0a426219914f8d4b1dbadc3e3f41a54f663a292ca",
+   "byte": 298
+  }
+ ],
+ "git_informativo": {},
+ "durata_s": 52.978,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261205-222346-371716-tests-as-scripts-22825/log.txt",
+  "byte": 618,
+  "sha256": "7f923a77c146549bd24187a9d61ab07716e1b24703975a0c7d16c7995229879b"
+ }
+}

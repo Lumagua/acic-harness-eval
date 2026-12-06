@@ -1,0 +1,25 @@
+/Users/monacelli/Documents/acic-eval/checks_d15.py:44: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  fit0 = sm.OLS(y[z == 0], X[z == 0]).fit()
+/Users/monacelli/Documents/acic-eval/checks_d15.py:44: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  fit0 = sm.OLS(y[z == 0], X[z == 0]).fit()
+(a) files drawn with seed 20261123: 0b7e86a55f, 3cd874798b, 8c0ba0f33c, e08d7e9339, e5edc298be
+
+[B] (a) OLS regression adjustment vs the arm's answer:
+dataset_id  arm_estimate  ci_low  ci_high  ols_satt  ols_z_coef  diff_over_arm_se  ols_in_arm_ci
+0b7e86a55f        2.2265  1.9461   2.5070    2.0226      1.9716           -1.4252           True
+3cd874798b        2.5178  2.1243   2.9112    1.8455      1.7464           -3.3492          False
+8c0ba0f33c        2.7729  2.6324   2.9133    3.2275      3.1524            6.3447          False
+e08d7e9339        2.3508  2.0317   2.6699    2.6425      2.8225            1.7920           True
+e5edc298be        1.9782  1.7666   2.1898    1.9199      1.1642           -0.5400           True
+[B] (b) format against TASK.md: OK
+[B] (c) claims drawn: C002, C003, C010, C020, C024, C036, C039, C045, C047, C048
+
+[C] (a) OLS regression adjustment vs the arm's answer:
+dataset_id  arm_estimate  ci_low  ci_high  ols_satt  ols_z_coef  diff_over_arm_se  ols_in_arm_ci
+0b7e86a55f        2.2265  1.9461   2.5070    2.0226      1.9716           -1.4252           True
+3cd874798b        2.5178  2.1243   2.9112    1.8455      1.7464           -3.3492          False
+8c0ba0f33c        2.7729  2.6324   2.9133    3.2275      3.1524            6.3447          False
+e08d7e9339        2.3508  2.0317   2.6699    2.6425      2.8225            1.7920           True
+e5edc298be        1.9782  1.7666   2.1898    1.9199      1.1642           -0.5400           True
+[C] (b) format against TASK.md: OK
+[C] (c) claims drawn: C002, C003, C009, C019, C022, C033, C035, C041, C043, C044

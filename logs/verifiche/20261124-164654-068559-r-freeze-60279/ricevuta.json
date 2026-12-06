@@ -1,0 +1,74 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "r-freeze",
+ "comando": [
+  "bash",
+  "r_freeze/verify.sh"
+ ],
+ "comando_testo": "bash r_freeze/verify.sh",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-24T16:46:54.068559+01:00",
+ "fine": "2026-11-24T16:46:58.850654+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 60279,
+ "pid_comando": 60290,
+ "timeout_s": 900.0,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "run_R.R",
+   "percorso": "/Users/monacelli/Documents/acic-eval/run_R.R",
+   "tipo": "file",
+   "sha256": "0fb73b3303f5ddf3296b40ff4bb7fb3ccb6bf12aae31d4f7dda4fdfd42f9c6c3",
+   "byte": 5170
+  },
+  {
+   "dato": "check_R_answers.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/check_R_answers.py",
+   "tipo": "file",
+   "sha256": "c759fc43ba4fb977bbbdac758ae08a7745db25f606565111f2baf173f40311bd",
+   "byte": 3146
+  },
+  {
+   "dato": "r_freeze/SHA256SUMS",
+   "percorso": "/Users/monacelli/Documents/acic-eval/r_freeze/SHA256SUMS",
+   "tipo": "file",
+   "sha256": "92f617a41cfef56a2060e9f623fb0f72a3dc51f51e8b1839f7d4c9f70436535f",
+   "byte": 70730
+  },
+  {
+   "dato": "r_freeze/verify.sh",
+   "percorso": "/Users/monacelli/Documents/acic-eval/r_freeze/verify.sh",
+   "tipo": "file",
+   "sha256": "42731c478ee2283d365b284234018ead668b5181f8dd8e3be1a2d04f3d18080e",
+   "byte": 776
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "fe194b0f8e2bc890bb8a8058167a40cd59ef5d81",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 4.649,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261124-164654-068559-r-freeze-60279/log.txt",
+  "byte": 706,
+  "sha256": "9f40515d0d30101ae6005507da3e9cc3b685cc582f816c4f565cf1a1f37a044a"
+ }
+}

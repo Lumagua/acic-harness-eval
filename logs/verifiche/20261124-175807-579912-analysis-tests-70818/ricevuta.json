@@ -1,0 +1,74 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "analysis-tests",
+ "comando": [
+  "python3",
+  "test_analysis.py"
+ ],
+ "comando_testo": "python3 test_analysis.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-24T17:58:07.579912+01:00",
+ "fine": "2026-11-24T17:58:29.606240+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 70818,
+ "pid_comando": 70833,
+ "timeout_s": 900.0,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "analysis.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/analysis.py",
+   "tipo": "file",
+   "sha256": "c57f722c07d45157faed0bf9b86bc4ca47b2ca0ed8272143ce61696eb75fd4b1",
+   "byte": 30559
+  },
+  {
+   "dato": "test_analysis.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_analysis.py",
+   "tipo": "file",
+   "sha256": "ac24a8582a8e994f2d23328cd24b85575afb6bdd695b5961773e4b5205d5960f",
+   "byte": 24662
+  },
+  {
+   "dato": "score.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/score.py",
+   "tipo": "file",
+   "sha256": "5ef5e61117a2f3f05be2fa6fc5a9ed4536832269498482dea61d097ae104e753",
+   "byte": 10216
+  },
+  {
+   "dato": "results/knobs.csv",
+   "percorso": "/Users/monacelli/Documents/acic-eval/results/knobs.csv",
+   "tipo": "file",
+   "sha256": "8721e4e14afb83e608653c97a05df5fecae610c8ece6019e6aab17b0a946d9bb",
+   "byte": 3274
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "b619dfb9a148789e1cd9e5761100f94112f060bc",
+   "diff_sha256": "9e8c25da81f1a1d13ca562ca61005905076f146e626061290b094e27db9c46ff"
+  }
+ },
+ "durata_s": 21.867,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261124-175807-579912-analysis-tests-70818/log.txt",
+  "byte": 6235,
+  "sha256": "19b10ed7fa95818ef90db3250dfd26bc2556b3fd46b3b3182935bc35ce939976"
+ }
+}

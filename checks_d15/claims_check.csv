@@ -1,0 +1,21 @@
+arm,claim,claimed,recomputed,agrees
+B,C002,"4802 rows, 60 cols, no NA",n in [np.int64(4802)]; files 308,True
+B,C003,"x_2, x_21, x_24 with 6, 16, 5 levels","levels [[6, 16, 5]]",True
+B,C010,placebo covers 0 in 76/77 (0.987),0.9870 = 76/77,True
+B,C020,"constant_s1.0: 0.939, bias +0.0001","0.9394, +0.0001",True
+B,C024,"threshold_s1.0: 0.996, bias -0.0007","0.9957, -0.0007",True
+B,C036,worst file: 57% clipped at 0.01,max clipped_share 0.5723,True
+B,C039,7 files flagged for treated share,7,True
+B,C048,5 files on both: 2840ada2ae 5851a83b5d 7b9a38e827 e5ff7a8bf9 ec5bef89fd,2840ada2ae 5851a83b5d 7b9a38e827 e5ff7a8bf9 ec5bef89fd,True
+B,C047,232 answer files reproduced byte for byte,232 hashes listed; 232 equal to the frozen files,True
+C,C003,dev treated share 0.195–0.676,0.195–0.676,True
+C,C009,"1848 rows, all finite","1848 rows, finite True",True
+C,C022,placebo 0.961,0.9610,True
+C,C033,propensity_1.0: 0.987,0.9870,True
+C,C044,"6 het cells 0.935–0.987; below 0.95: linear_0.25 0.935, threshold_0.25 0.944","0.935–0.987; below: ['linear_0.25', 'threshold_0.25']",True
+C,C043,interval excludes 0 in all 231,231/231,True
+C,C041,median |mean ITE − SATT| = 0.34 SE (max 2.41),0.34 (max 2.41),True
+B,C045,0 files with a small fold or n1 < 200,"n_small_fold 0, n_small_n1 0",True
+C,C002,1 distinct covariate set over 77 dev files,1 (n_files 77),True
+C,C019,median Terra SE / mine = 1.0000,1.000000 (recomputed 1.000000),True
+C,C035,"231 answered, format PASS",OVERALL: PASS,True

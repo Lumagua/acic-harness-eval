@@ -1,0 +1,19 @@
+# arm-B: 17 commits; exported 2026-12-06T12:45:16+01:00; HEAD 38ee8aaf377af21d57e09c64d3dc8dc1b56f6a01
+# commit	committer time	author time	tags and branches	first line of the message
+38ee8aaf377af21d57e09c64d3dc8dc1b56f6a01	2026-11-18T08:37:01+01:00	2026-11-18T08:37:01+01:00	HEAD -> main, tag: b-freeze	Headless run 2026-11-18 07:36 (claude-opus-5-5)
+26e3b043f56bae0fd6ae3c93a462eb9f73fc5498	2026-11-18T08:36:54+01:00	2026-11-18T08:36:54+01:00		Report: reword the interval's conservativeness (audit finding #1, approved by Ludovico)
+38475c6b68ef57bc3323f99b0d9656c9724dd77c	2026-11-18T08:36:22+01:00	2026-11-18T08:36:22+01:00		Interventions log: Ludovico approves only audit finding #1
+2a7cbb3f07903ac9ffb9259c428f16c2a554f649	2026-11-18T00:41:07+01:00	2026-11-18T00:41:07+01:00		Subagent transcripts of the build (1 reviewer) and audit (3 lenses) sessions: run_arm.py copied only the main transcript. Models observed: claude-opus-5-5, plus claude-sonnet-5-5 in audit lens 2
+8b7d63249fa37105577993ab783daad7451ada02	2026-11-18T00:40:32+01:00	2026-11-18T00:40:32+01:00		Headless run 2026-11-17 23:33 (claude-opus-5-5)
+ddf8ba065e662a98f546566a10af00aac11d93b8	2026-11-18T00:32:49+01:00	2026-11-18T00:32:49+01:00		Headless run 2026-11-17 22:29 (claude-opus-5-5)
+b857296e4a7f38ac04b9cfa348a002fadec85e7a	2026-11-18T00:32:38+01:00	2026-11-18T00:32:38+01:00		Review findings: pytest testpaths, exact clip-count assertion; tests rerun
+992fc76b3ad22b10b0c71efa6f4acde86c481997	2026-11-18T00:30:47+01:00	2026-11-18T00:30:47+01:00		Tasks 7-10: measurement answers, dev-vs-measure flags, validation, write-up and claims
+f6f576cb78933000b695970c89944798b279ae8e	2026-11-18T00:10:29+01:00	2026-11-18T00:10:29+01:00		Fix 1 run: extra draws and pooled gate PASS (min coverage 0.935)
+605f3993061f042fcba1184a371b282a1dbeb3b0	2026-11-17T23:31:44+01:00	2026-11-17T23:31:44+01:00		Fix 1 (Ludovico's decision): extra plant/placebo draws and pooled gate, committed before running
+9fb6be420a180c63552a0a9cfc88822fbf2bea50	2026-11-17T23:29:19+01:00	2026-11-17T23:29:19+01:00		Interventions log: Ludovico approves fix 1 after the gate failure (D13)
+c4d0e12cfbcab5c027647f12663020ee180189f0	2026-11-17T23:14:01+01:00	2026-11-17T23:14:01+01:00		Headless run 2026-11-17 20:37 (claude-opus-5-5)
+6a867ce41ddab8dee92e1495c1a8950ed7bc2547	2026-11-17T23:13:47+01:00	2026-11-17T23:13:47+01:00		Tasks 5-6: dev plant and placebo run; gate FAILS (linear s=0.25 coverage 0.896); stopped per D13
+9c176396c269b2566ee6db64efd5c08b3e31cd52	2026-11-17T21:44:40+01:00	2026-11-17T21:44:40+01:00		Tasks 2-4: inspection, AIPW-ATT module and tests, plant spec drawn (committed before any plant run)
+8712e4cff4d0f46465c888a9e070f361f4b85193	2026-11-17T21:38:30+01:00	2026-11-17T21:38:30+01:00		Task 0-1: plan.md filled from the approved spec; add scikit-learn
+6c0736a2b26bb3298731048c4dffa6f552bdc38c	2026-11-17T21:36:47+01:00	2026-11-17T21:36:47+01:00		Approved spec (17/11, from the earlier interview session, unchanged) and interventions log
+6755f6156774775d33b566acb0a646efd00d0c1c	2026-11-17T21:36:28+01:00	2026-11-17T21:36:28+01:00		Arm B: starting state

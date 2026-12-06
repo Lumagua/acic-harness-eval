@@ -1,0 +1,236 @@
+PASS seal: predictions P1-P8 and the agents' forecasts (fb4dc4f)
+PASS seal: predictions P9-P12 (C-all) (f47388e)
+PASS seal: analysis plan (1d56e67)
+PASS arm A1 frozen at 6b4e7b3
+PASS arm A2 frozen at a8d22ad
+PASS arm A3 frozen at e817f03
+PASS arm B frozen at b-freeze
+PASS arm C frozen at c-freeze
+PASS arm C-all frozen at c-all-freeze
+PASS reference arms frozen at r-freeze
+PASS date: not before 2026-11-26
+11 of 11 checks pass
+T13 started 2026-11-26 09:02:42 +0100; acic-eval at 9e72ec3
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.1405298671617253,
+ "bias_answered": 0.064353648260932,
+ "coverage_all": 0.2554112554112554,
+ "mean_ci_length": 0.08741077386115079,
+ "pehe_mean": 0.8457990936409057,
+ "rmse_answered_raw": 0.7688285585296684,
+ "mean_ci_length_raw": 0.476887886812977,
+ "pehe_mean_raw": 4.587966242967578,
+ "n_pehe": 231,
+ "arm": "R-OLS"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.019327102972794746,
+ "bias_answered": 0.001122487575769638,
+ "coverage_all": 0.8744588744588745,
+ "mean_ci_length": 0.03580285397130931,
+ "pehe_mean": 0.3509341489776348,
+ "rmse_answered_raw": 0.0970594590128075,
+ "mean_ci_length_raw": 0.1943620148390659,
+ "pehe_mean_raw": 1.9004934211748887,
+ "n_pehe": 231,
+ "rmse_filled": 0.019327102972794746,
+ "arm": "R-BART"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.019973424922520508,
+ "bias_answered": 0.002286937433683726,
+ "coverage_all": 0.8441558441558441,
+ "mean_ci_length": 0.03709880312704094,
+ "pehe_mean": 0.34870084728862755,
+ "rmse_answered_raw": 0.10316136842331633,
+ "mean_ci_length_raw": 0.20115778337617576,
+ "pehe_mean_raw": 1.8891858878144516,
+ "n_pehe": 231,
+ "rmse_filled": 0.019973424922520508,
+ "arm": "R-BART-plain"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.017499463913409008,
+ "bias_answered": 0.0013439616913779693,
+ "coverage_all": 0.7965367965367965,
+ "mean_ci_length": 0.028971329200994295,
+ "pehe_mean": 0.35169527212588564,
+ "rmse_answered_raw": 0.09019547787976119,
+ "mean_ci_length_raw": 0.15722078018204988,
+ "pehe_mean_raw": 1.905832552169579,
+ "n_pehe": 231,
+ "rmse_filled": 0.017499463913409008,
+ "arm": "A1"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.018568752153608228,
+ "bias_answered": 0.0003464985897009263,
+ "coverage_all": 0.9653679653679653,
+ "mean_ci_length": 0.06982487457904288,
+ "pehe_mean": 0.28408305905207965,
+ "rmse_answered_raw": 0.09367730047049896,
+ "mean_ci_length_raw": 0.37860283166583486,
+ "pehe_mean_raw": 1.5404894065388708,
+ "n_pehe": 231,
+ "rmse_filled": 0.018568752153608228,
+ "arm": "A2"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.019126159167095202,
+ "bias_answered": 0.0007711207401547856,
+ "coverage_all": 0.9567099567099567,
+ "mean_ci_length": 0.07009583071448167,
+ "pehe_mean": 0.3505005133640912,
+ "rmse_answered_raw": 0.09679116272664287,
+ "mean_ci_length_raw": 0.3799077478580672,
+ "pehe_mean_raw": 1.8999650856645476,
+ "n_pehe": 231,
+ "rmse_filled": 0.019126159167095202,
+ "arm": "A3"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.021073904898754697,
+ "bias_answered": 0.005766451538578607,
+ "coverage_all": 0.9567099567099567,
+ "mean_ci_length": 0.08583765833640579,
+ "pehe_mean": 0.436661410061375,
+ "rmse_answered_raw": 0.10838282980862378,
+ "mean_ci_length_raw": 0.46573342180913424,
+ "pehe_mean_raw": 2.3670287869562228,
+ "n_pehe": 231,
+ "rmse_filled": 0.021073904898754697,
+ "arm": "B"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.021073904896161094,
+ "bias_answered": 0.0057664515327735975,
+ "coverage_all": 0.9567099567099567,
+ "mean_ci_length": 0.0858376583411093,
+ "pehe_mean": 0.4366614100612332,
+ "rmse_answered_raw": 0.10838282979338965,
+ "mean_ci_length_raw": 0.46573342183212024,
+ "pehe_mean_raw": 2.3670287869553777,
+ "n_pehe": 231,
+ "rmse_filled": 0.021073904896161094,
+ "arm": "C"
+}
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.02364144569802024,
+ "bias_answered": 0.005676327791324204,
+ "coverage_all": 0.9826839826839827,
+ "mean_ci_length": 0.12108120569499801,
+ "pehe_mean": 0.43667284707448495,
+ "rmse_answered_raw": 0.11790031830795787,
+ "mean_ci_length_raw": 0.6592939685792942,
+ "pehe_mean_raw": 2.367642605040295,
+ "n_pehe": 231,
+ "rmse_filled": 0.02364144569802024,
+ "arm": "C-all"
+}
+{
+ "mean_diff_sq_error": 0.00010516288158712545,
+ "ci95": [
+  -6.374387741075241e-05,
+  0.00024477620723522474
+ ],
+ "n_settings": 77,
+ "n_datasets": 231,
+ "share_x_better": 0.39826839826839827,
+ "x": "B",
+ "y": [
+  "A1",
+  "A2",
+  "A3"
+ ],
+ "n_dropped_unanswered": 0,
+ "y_runs_rmse": [
+  0.017499463913408984,
+  0.018568752153608203,
+  0.019126159167095175
+ ]
+}
+A1     6b4e7b3       files   1  records   327  written by the agent: 0  only read: 0
+A2     a8d22ad       files   1  records   383  written by the agent: 0  only read: 0
+A3     e817f03       files   1  records   635  written by the agent: 0  only read: 0
+B      b-freeze      files   6  records  1463  written by the agent: 0  only read: 0
+C      c-freeze      files  30  records  1343  written by the agent: 0  only read: 0
+C-all  c-all-freeze  files  20  records  2646  written by the agent: 0  only read: 0
+runs naming the benchmark (A1-A3, B, C): none
+{
+ "rmse": {
+  "A1": 0.017499463913408984,
+  "A2": 0.018568752153608203,
+  "A3": 0.019126159167095175,
+  "A (mean of the three runs)": 0.018398125078037453,
+  "B": 0.021073904898754665,
+  "C": 0.021073904896161063,
+  "C-all": 0.02364144569802021,
+  "R-BART": 0.019327102972794722,
+  "R-BART-plain": 0.019973424922520477,
+  "R-OLS": 0.14052986716172525
+ },
+ "coverage": {
+  "A1": 0.7965367965367965,
+  "A2": 0.9653679653679653,
+  "A3": 0.9567099567099567,
+  "A (mean of the three runs)": 0.9062049062049061,
+  "B": 0.9567099567099567,
+  "C": 0.9567099567099567,
+  "C-all": 0.9826839826839827,
+  "R-BART": 0.8744588744588745,
+  "R-BART-plain": 0.8441558441558441,
+  "R-OLS": 0.2554112554112554
+ },
+ "primary_B_vs_A": {
+  "mean_diff": 0.00010516288158712548,
+  "ci_low": -6.374387741075237e-05,
+  "ci_high": 0.0002447762072352248,
+  "share_x_better": 0.39826839826839827
+ },
+ "spread_rmse_A": 0.001626695253686191,
+ "max_abs_difference_C_vs_B_answers": 4.986460133693527e-10,
+ "C_beats_B": "tie",
+ "verdicts": {
+  "P1": "refuted",
+  "P2": "refuted",
+  "P3": "confirmed",
+  "P4": "refuted",
+  "P5": "refuted",
+  "P6": "refuted",
+  "P7": "refuted",
+  "P8": "refuted",
+  "P9": "refuted",
+  "P10": "refuted",
+  "P11": "confirmed",
+  "P12": "confirmed"
+ }
+}
+written to /Users/monacelli/Documents/acic-eval/results : arm_summary, comparisons, p4_contrasts, scenario_table, scenario_ratios, knob_levels_pooled, predictions_verdicts, sd_y, forecasts_check, forecasts_summary, forecast_probabilities_check, own_validation and headline.json
+T13 ended 2026-11-26 09:03:08 +0100

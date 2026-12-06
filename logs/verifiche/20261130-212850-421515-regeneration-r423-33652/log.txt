@@ -1,0 +1,7 @@
+reference: the project's own files
+agent_data/dev: reference 77 files, regenerated 77, identical 77
+agent_data/measure: reference 231 files, regenerated 231, identical 231
+truth/units: reference 308 files, regenerated 308, identical 308
+truth/datasets.csv identical byte for byte: True
+provenance/truth_units_sha256.csv agrees with the project's truth/units: True
+REGENERATION IDENTICAL

@@ -1,0 +1,42 @@
+arm,scope,model,source,n_requests,input_tokens,cache_write_5m_tokens,cache_write_1h_tokens,cache_write_tokens,cache_read_tokens,output_tokens,total_tokens,cost_usd
+A1,main,claude-opus-5-5,transcript,37,86,0,110103,110103,1642851,28655,1781695,1.7828
+A1,all,claude-opus-5-5,transcript,37,86,0,110103,110103,1642851,28655,1781695,1.7828
+A1,all,ALL,transcript,37,86,0,110103,110103,1642851,28655,1781695,1.7828
+A1,not-in-transcript,claude-haiku-5-5,cost-state minus transcript (Claude Code residual: 0.000140 USD),,1304,0,0,0,0,19,1323,0.00014
+A1,ARM TOTAL,ALL,transcript + not-in-transcript rows,37,86,0,110103,110103,1642851,28655,1783018,1.783
+A2,main,claude-opus-5-5,transcript,48,106,0,128504,128504,2432939,34620,2596169,2.2074
+A2,all,claude-opus-5-5,transcript,48,106,0,128504,128504,2432939,34620,2596169,2.2074
+A2,all,ALL,transcript,48,106,0,128504,128504,2432939,34620,2596169,2.2074
+A2,not-in-transcript,claude-haiku-5-5,cost-state minus transcript (Claude Code residual: 0.000140 USD),,1304,0,0,0,0,19,1323,0.00014
+A2,ARM TOTAL,ALL,transcript + not-in-transcript rows,48,106,0,128504,128504,2432939,34620,2597492,2.2076
+A3,main,claude-opus-5-5,transcript,73,160,0,253248,253248,4749881,50886,5054175,3.9943
+A3,all,claude-opus-5-5,transcript,73,160,0,253248,253248,4749881,50886,5054175,3.9943
+A3,all,ALL,transcript,73,160,0,253248,253248,4749881,50886,5054175,3.9943
+A3,not-in-transcript,claude-haiku-5-5,cost-state minus transcript (Claude Code residual: 0.000140 USD),,1304,0,0,0,0,19,1323,0.00014
+A3,ARM TOTAL,ALL,transcript + not-in-transcript rows,73,160,0,253248,253248,4749881,50886,5055498,3.9945
+B,main,claude-opus-5-5,transcript,113,248,0,350838,350838,9840497,100366,10291949,6.7831
+B,subagent,claude-opus-5-5,transcript,61,122,254145,0,254145,4287291,49242,4590800,3.1135
+B,subagent,claude-sonnet-5-5,transcript,8,16,32714,0,32714,182258,4225,219213,0.1423
+B,all,claude-opus-5-5,transcript,174,370,254145,350838,604983,14127788,149608,14882749,9.8966
+B,all,claude-sonnet-5-5,transcript,8,16,32714,0,32714,182258,4225,219213,0.1423
+B,all,ALL,transcript,182,386,286859,350838,637697,14310046,153833,15101962,10.0389
+B,ARM TOTAL,ALL,transcript + not-in-transcript rows,182,386,286859,350838,637697,14310046,153833,15101962,10.0389
+B-try1,main,claude-opus-5-5,transcript,65,150,0,264028,264028,4362545,65900,4692623,4.3033
+B-try1,all,claude-opus-5-5,transcript,65,150,0,264028,264028,4362545,65900,4692623,4.3033
+B-try1,all,ALL,transcript,65,150,0,264028,264028,4362545,65900,4692623,4.3033
+B-try1,not-in-transcript,claude-haiku-5-5,cost-state minus transcript (Claude Code residual: 0.000182 USD),,1214,0,0,0,0,122,1336,0.000182
+B-try1,not-in-transcript,claude-opus-5-5,cost-state minus transcript (Claude Code residual: 0.203768 USD),,1998,0,3381,3381,743841,998,750218,0.203768
+B-try1,ARM TOTAL,ALL,transcript + not-in-transcript rows,65,150,0,264028,264028,4362545,65900,5444177,4.5073
+C,main,claude-opus-5-5,transcript,99,212,0,474049,474049,9260267,100347,9834875,7.6522
+C,subagent,claude-opus-5-5,transcript,59,118,241077,0,241077,2693572,55251,2990018,2.8496
+C,all,claude-opus-5-5,transcript,158,330,241077,474049,715126,11953839,155598,12824893,10.5018
+C,all,ALL,transcript,158,330,241077,474049,715126,11953839,155598,12824893,10.5018
+C,ARM TOTAL,ALL,transcript + not-in-transcript rows,158,330,241077,474049,715126,11953839,155598,12824893,10.5018
+C-all,main,<synthetic>,transcript,1,0,0,0,0,0,0,0,0.0
+C-all,main,claude-opus-5-5,transcript,232,498,0,1756304,1756304,50779793,214052,52750647,28.4894
+C-all,subagent,claude-opus-5-5,transcript,66,134,301040,0,301040,3499599,68514,3869287,3.5759
+C-all,all,<synthetic>,transcript,1,0,0,0,0,0,0,0,0.0
+C-all,all,claude-opus-5-5,transcript,298,632,301040,1756304,2057344,54279392,282566,56619934,32.0654
+C-all,all,ALL,transcript,299,632,301040,1756304,2057344,54279392,282566,56619934,32.0654
+C-all,not-in-transcript,claude-opus-5-5,cost-state minus transcript (Claude Code residual: 1.552813 USD),,62,0,3256,3256,6832487,8001,6843806,1.552813
+C-all,ARM TOTAL,ALL,transcript + not-in-transcript rows,299,632,301040,1756304,2057344,54279392,282566,63463740,33.6182

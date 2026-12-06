@@ -1,0 +1,45 @@
+forecaster,source_row,quantity,key,point,lo,hi
+Astra,A: SATT RMSE,RMSE of A (mean of the three runs),rmse:A,0.160,0.085,0.280
+Astra,B: SATT RMSE,RMSE of B,rmse:B,0.110,0.065,0.190
+Astra,C: SATT RMSE,RMSE of C,rmse:C,0.100,0.060,0.175
+Astra,R-BART: SATT RMSE,RMSE of R-BART,rmse:R-BART,0.085,0.050,0.145
+Astra,R-OLS: SATT RMSE,RMSE of R-OLS,rmse:R-OLS,0.230,0.130,0.380
+Astra,A: 95% interval coverage,coverage of A,coverage:A,0.78,0.58,0.91
+Astra,B: 95% interval coverage,coverage of B,coverage:B,0.89,0.76,0.96
+Astra,C: 95% interval coverage,coverage of C,coverage:C,0.91,0.79,0.97
+Astra,R-BART: 95% interval coverage,coverage of R-BART,coverage:R-BART,0.93,0.84,0.98
+Astra,R-OLS: 95% interval coverage,coverage of R-OLS,coverage:R-OLS,0.68,0.45,0.85
+Astra,A: failure rate,failure rate of A,failure_rate:A,0.04,0.00,0.15
+Astra,B: failure rate,failure rate of B,failure_rate:B,0.01,0.00,0.05
+Astra,A: PEHE,PEHE of A,pehe:A,0.34,0.20,0.56
+Astra,B: PEHE,PEHE of B,pehe:B,0.28,0.17,0.46
+Astra,C: PEHE,PEHE of C,pehe:C,0.26,0.16,0.43
+Astra,R-BART: PEHE,PEHE of R-BART,pehe:R-BART,0.24,0.14,0.39
+Astra,B minus A: mean squared SATT error,B minus A in mean squared error,mse_diff:B-A,-0.0135,-0.045,0.004
+Astra,C minus B: SATT RMSE,C minus B in RMSE,rmse_diff:C-B,-0.010,-0.035,0.015
+Astra,C minus B: PEHE,C minus B in PEHE,pehe_diff:C-B,-0.020,-0.070,0.025
+Astra,Largest SATT-error knob: overlap; one-term/full RMSE ratio,RMSE ratio one-term over full overlap (pooled agent runs),knob_ratio:rmse:overlap.trt:one-term/full,1.8,1.2,3.0
+Astra,Second SATT-error knob: outcome nonlinearity; exponential/linear RMSE ratio,RMSE ratio exponential over linear outcome model (pooled agent runs; linear is thin),knob_ratio:rmse:model.rsp:exponential/linear,1.6,1.1,2.6
+Astra,Largest PEHE knob: heterogeneity; high/none PEHE ratio,PEHE ratio high over no heterogeneity (pooled agent runs; none is thin),knob_ratio:pehe:te.hetero:high/none,2.0,1.3,3.5
+Fable,1a,RMSE of A (mean of 3 runs),rmse:A,0.19,0.11,0.35
+Fable,1b,RMSE of B,rmse:B,0.13,0.08,0.22
+Fable,1c,RMSE of C,rmse:C,0.12,0.08,0.20
+Fable,1d,RMSE of R-BART,rmse:R-BART,0.09,0.06,0.14
+Fable,1e,RMSE of R-OLS,rmse:R-OLS,0.30,0.17,0.55
+Fable,2a,coverage of A (mean of 3 runs),coverage:A,0.70,0.50,0.85
+Fable,2b,coverage of B,coverage:B,0.84,0.70,0.93
+Fable,2c,coverage of C,coverage:C,0.86,0.72,0.94
+Fable,2d,coverage of R-BART,coverage:R-BART,0.86,0.78,0.93
+Fable,2e,coverage of R-OLS,coverage:R-OLS,0.50,0.30,0.70
+Fable,3a,failure rate of A,failure_rate:A,0.03,0.00,0.15
+Fable,3b,failure rate of B,failure_rate:B,0.004,0.00,0.04
+Fable,4a,PEHE of A,pehe:A,0.48,0.30,0.80
+Fable,4b,PEHE of B,pehe:B,0.38,0.25,0.60
+Fable,4c,PEHE of C,pehe:C,0.36,0.25,0.55
+Fable,4d,PEHE of R-BART,pehe:R-BART,0.30,0.20,0.45
+Fable,5a,B minus A in mean squared error,mse_diff:B-A,-0.020,-0.09,0.005
+Fable,6,C minus B in RMSE (C beats B by 0.01),rmse_diff:C-B,-0.01,-0.03,0.04
+Fable,extra,mean 95% interval length of R-BART (0.30 plus or minus 50%),ci_length:R-BART,0.30,0.15,0.45
+Fable,extra,mean 95% interval length of B (0.38 plus or minus 50%),ci_length:B,0.38,0.19,0.57
+Fable,extra,mean 95% interval length of A (0.45 plus or minus 50%),ci_length:A,0.45,0.225,0.675
+Fable,extra,mean 95% interval length of R-OLS (0.20 plus or minus 50%),ci_length:R-OLS,0.20,0.10,0.30

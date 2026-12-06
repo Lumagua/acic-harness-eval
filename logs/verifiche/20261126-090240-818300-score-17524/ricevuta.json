@@ -1,0 +1,81 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "score",
+ "comando": [
+  "bash",
+  "t13_open_scores.sh"
+ ],
+ "comando_testo": "bash t13_open_scores.sh",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-26T09:02:40.818300+01:00",
+ "fine": "2026-11-26T09:03:08.702008+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 17524,
+ "pid_comando": 17535,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "t13_open_scores.sh",
+   "percorso": "/Users/monacelli/Documents/acic-eval/t13_open_scores.sh",
+   "tipo": "file",
+   "sha256": "47cc431bbb78a9e620e4c5d5493a3c1e4985a6572b737364a6757a9f2d34747e",
+   "byte": 1500
+  },
+  {
+   "dato": "score.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/score.py",
+   "tipo": "file",
+   "sha256": "5ef5e61117a2f3f05be2fa6fc5a9ed4536832269498482dea61d097ae104e753",
+   "byte": 10216
+  },
+  {
+   "dato": "analysis.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/analysis.py",
+   "tipo": "file",
+   "sha256": "c57f722c07d45157faed0bf9b86bc4ca47b2ca0ed8272143ce61696eb75fd4b1",
+   "byte": 30559
+  },
+  {
+   "dato": "prereg_check.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/prereg_check.py",
+   "tipo": "file",
+   "sha256": "67d663e49ac42a4b34cd7b20c26562526a8a0f5c44ef1322db22ff46598f9f16",
+   "byte": 8232
+  },
+  {
+   "dato": "p7_search.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/p7_search.py",
+   "tipo": "file",
+   "sha256": "5ac78486ebe2e363f5bdb749ee4105077cd9e9ef2b2f7e0afa0a26ed5ae44ce3",
+   "byte": 5723
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "9e72ec38dd519d03f64829694ad975cf83025d99",
+   "diff_sha256": "a751045cc0db31702a264a8d99f964eec421dcfa6359a0ffcc7fb540a710ffed"
+  }
+ },
+ "durata_s": 27.708,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261126-090240-818300-score-17524/log.txt",
+  "byte": 6982,
+  "sha256": "d568ab08a51acadfeffe25157b1e5363caeb8c3cad2ad27504d5d60924129f4f"
+ }
+}

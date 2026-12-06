@@ -1,0 +1,68 @@
+prices: https://platform.claude.com/docs/en/about-claude/pricing (fetched 2026-11-19)
+dedup key: message.id (fallback requestId); raw assistant entries -> unique requests:
+  A1         76 ->   37
+  A2         97 ->   48
+  A3        161 ->   73
+  B         409 ->  182
+  B-try1    157 ->   65
+  C         364 ->  158
+  C-all     679 ->  299
+
+arm      total_tokens   cost_usd   compute_h  wall_h  label
+A1          1,783,018    1.7830      2.942   2.942  sum of elapsed_s in runs.jsonl
+A2          2,597,492    2.2076      3.051   3.051  sum of elapsed_s in runs.jsonl
+A3          5,055,498    3.9945      3.807   3.807  sum of elapsed_s in runs.jsonl
+B          15,101,962   10.0389      2.711   2.797  sum of elapsed_s in runs.jsonl
+B-try1      5,444,177    4.5073      5.248   5.248  interactive: span first->last transcript timestamp (all files)
+C          12,824,893   10.5018      2.351   2.351  sum of elapsed_s in runs.jsonl
+C-all      63,463,740   33.6182      8.508  29.159  sum of elapsed_s in runs.jsonl
+
+B-try1: active-session span 5.06 h, API time 0.18 h, first 2026-11-17T14:54:17.882000+00:00, last 2026-11-17T20:09:10.469000+00:00
+C: Codex steps outside any Claude run window add 211.7 s
+C-all: Codex steps outside any Claude run window add 989.4 s
+
+per run (my cost vs cost_usd):
+  A1      run 1           resumed=no  elapsed=10591.4  wall=10591.4  cc=10590.8  mine=  1.7830 cum=  1.7830 recorded=  1.7830 diff=0.0      -> single run (fresh session)
+  A2      run 1           resumed=no  elapsed=10983.5  wall=10983.5  cc=10983.0  mine=  2.2076 cum=  2.2076 recorded=  2.2076 diff=0.0      -> single run (fresh session)
+  A3      run 1           resumed=no  elapsed=13704.2  wall=13704.2  cc=13703.2  mine=  3.9945 cum=  3.9945 recorded=  3.9945 diff=0.0      -> single run (fresh session)
+  B       run 1           resumed=no  elapsed=5501.5   wall=5810.4   cc=5813.2   mine=  2.5244 cum=  2.5244 recorded=  2.5244 diff=0.0      -> single run (fresh session)
+  B       run 2           resumed=yes elapsed=3779.8   wall=3780.0   cc=3778.9   mine=  2.3445 cum=  4.8689 recorded=  4.8689 diff=0.0      -> cumulative per session (recorded = earlier runs + this run)
+  B       run 3           resumed=no  elapsed=445.9    wall=445.9    cc=445.3    mine=  3.7778 cum=  3.7778 recorded=  3.7778 diff=0.0      -> single run (fresh session)
+  B       run 4           resumed=yes elapsed=32.8     wall=33.1     cc=31.2     mine=  1.3922 cum=  6.2611 recorded=  6.2611 diff=0.0      -> cumulative per session (recorded = earlier runs + this run)
+  B-try1  run interactive resumed=    elapsed=18892.6  wall=18892.6  cc=33476.8  mine=  4.5073 cum=  4.5073 recorded=  4.5073 diff=0.0      -> no runs.jsonl; recorded = cost-state totalCostUSD of the session
+  C       run 1           resumed=no  elapsed=7185.0   wall=7185.0   cc=7184.3   mine=  4.1208 cum=  4.1208 recorded=  4.1208 diff=0.0      -> single run (fresh session)
+  C       run 2           resumed=yes elapsed=785.5    wall=785.5    cc=783.5    mine=  1.5151 cum=  5.6359 recorded=  5.6359 diff=-0.0     -> cumulative per session (recorded = earlier runs + this run)
+  C       run 3           resumed=no  elapsed=461.1    wall=461.1    cc=460.3    mine=  3.5226 cum=  3.5226 recorded=  3.5226 diff=0.0      -> single run (fresh session)
+  C       run 4           resumed=yes elapsed=30.2     wall=30.2     cc=28.6     mine=  1.3433 cum=  6.9793 recorded=  6.9793 diff=0.0      -> cumulative per session (recorded = earlier runs + this run)
+  C-all   run 1           resumed=no  elapsed=10626.3  wall=10626.3  cc=10625.6  mine=  5.9956 cum=  5.9956 recorded=  5.9956 diff=0.0      -> single run (fresh session)
+  C-all   run 2           resumed=yes elapsed=3721.5   wall=3721.5   cc=3717.6   mine=  3.5166 cum=  9.5121 recorded=  9.5121 diff=-0.0     -> cumulative per session (recorded = earlier runs + this run)
+  C-all   run 3           resumed=no  elapsed=565.0    wall=565.0    cc=564.4    mine=  3.6795 cum=  3.6795 recorded=  3.6795 diff=0.0      -> single run (fresh session)
+  C-all   run 4           resumed=yes elapsed=10902.1  wall=10902.1  cc=14709.9  mine=  3.7156 cum= 13.2277 recorded= 13.2277 diff=-0.0     -> cumulative per session (recorded = earlier runs + this run)
+  C-all   run 5           resumed=yes elapsed=4815.6   wall=79157.1  cc=79159.0  mine= 16.7109 cum= 29.9386 recorded= 29.9386 diff=0.0      -> cumulative per session (recorded = earlier runs + this run)
+
+cost-state check (headless arms): 15 session x model rows, max |diff| = 0.000140 USD outside the 1 declared residual(s)
+declared residual: C-all session a5ed2b05 claude-opus-5-5: transcript short by 1.5528 USD (run 5 (21-22/11, paused many times by the Mac's idle sleep): 162 api-request records but 113 responses with a message id, and 29 api_error records, all in that run; the calls without a response carry no usage)
+B-try1 (interactive, no runs.jsonl): transcript 4.3033 vs cost-state 4.5073 -> transcript short by 0.204 USD (reported, not a failure)
+cost-state token mismatches: 6
+   {'arm': 'A1', 'session': '53523360-dcbd-4038-acc5-0cb54ba20173', 'model': 'claude-haiku-5-5', 'cs_input': 1304, 'tr_input': 0, 'cs_cache_write': 0, 'tr_cache_write': 0, 'cs_cache_read': 0, 'tr_cache_read': 0, 'cs_output': 19, 'tr_output': 0, 'cs_cost_usd': 0.00014, 'tr_cost_usd': 0.0, 'diff_usd': -0.00014}
+   {'arm': 'A2', 'session': '060aa87f-7bf5-4c84-87d0-89d4abe4be95', 'model': 'claude-haiku-5-5', 'cs_input': 1304, 'tr_input': 0, 'cs_cache_write': 0, 'tr_cache_write': 0, 'cs_cache_read': 0, 'tr_cache_read': 0, 'cs_output': 19, 'tr_output': 0, 'cs_cost_usd': 0.00014, 'tr_cost_usd': 0.0, 'diff_usd': -0.00014}
+   {'arm': 'A3', 'session': 'd913ec18-99b4-409f-809f-5d1dddd3eafa', 'model': 'claude-haiku-5-5', 'cs_input': 1304, 'tr_input': 0, 'cs_cache_write': 0, 'tr_cache_write': 0, 'cs_cache_read': 0, 'tr_cache_read': 0, 'cs_output': 19, 'tr_output': 0, 'cs_cost_usd': 0.00014, 'tr_cost_usd': 0.0, 'diff_usd': -0.00014}
+   {'arm': 'B-try1', 'session': 'f8a6c690-fc8f-4904-a5ac-7b5d0c164fd5', 'model': 'claude-haiku-5-5', 'cs_input': 1214, 'tr_input': 0, 'cs_cache_write': 0, 'tr_cache_write': 0, 'cs_cache_read': 0, 'tr_cache_read': 0, 'cs_output': 122, 'tr_output': 0, 'cs_cost_usd': 0.000182, 'tr_cost_usd': 0.0, 'diff_usd': -0.000182}
+   {'arm': 'B-try1', 'session': 'f8a6c690-fc8f-4904-a5ac-7b5d0c164fd5', 'model': 'claude-opus-5-5', 'cs_input': 2148, 'tr_input': 150, 'cs_cache_write': 267409, 'tr_cache_write': 264028, 'cs_cache_read': 5106386, 'tr_cache_read': 4362545, 'cs_output': 66898, 'tr_output': 65900, 'cs_cost_usd': 4.507101, 'tr_cost_usd': 4.303333, 'diff_usd': -0.203768}
+   {'arm': 'C-all', 'session': 'a5ed2b05-e9c0-462b-9c7a-55dcff6eb329', 'model': 'claude-opus-5-5', 'cs_input': 552, 'tr_input': 490, 'cs_cache_write': 1770785, 'tr_cache_write': 1767529, 'cs_cache_read': 57593549, 'tr_cache_read': 50761062, 'cs_output': 224098, 'tr_output': 216097, 'cs_cost_usd': 29.938647, 'tr_cost_usd': 28.385833, 'diff_usd': -1.552813}
+
+codex:
+  20261118T102848-astra-spec-gpt-6-astra        gpt-6-astra    in=        0 cached=        0 out=     0 reason=   0 outside  agree
+  20261119T161900-astra-spec-gpt-6-astra        gpt-6-astra    in=   42,697 cached=   25,856 out= 2,844 reason= 489 outside  agree
+  20261119T164545-terra-gpt-6.1-terra           gpt-6.1-terra  in=1,154,046 cached=1,124,224 out= 6,005 reason= 393 inside   agree
+  20261119T204345-astra-method-gpt-6-astra      gpt-6-astra    in=  356,542 cached=  302,720 out= 3,876 reason= 499 outside  agree
+  20261120T003240-terra-gpt-6.1-terra           gpt-6.1-terra  in=1,355,322 cached=1,323,264 out= 7,193 reason= 447 outside  agree
+  20261120T205509-astra-method-gpt-6-astra      gpt-6-astra    in=  419,080 cached=  355,968 out= 3,278 reason= 248 outside  agree
+
+notes:
+  - B run 1: last API call 309 s after started + elapsed_s (elapsed_s 5501.5, wall-clock to last call 5810 s)
+  - C-all run 5: last API call 74342 s after started + elapsed_s (elapsed_s 4815.6, wall-clock to last call 79157 s)
+  - C-all: 20261119T161900-astra-spec-gpt-6-astra has no manifest (a copy of a review run in another arm): not counted here
+  - no price for model <synthetic>
+
+RESULT: OK (every run within 0.05 USD of cost_usd; codex events == rollout; 1 declared residual(s) reported above)

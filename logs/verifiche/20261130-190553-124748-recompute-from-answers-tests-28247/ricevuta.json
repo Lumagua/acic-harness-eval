@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "recompute-from-answers-tests",
+ "comando": [
+  "python3",
+  "test_recompute_from_answers.py"
+ ],
+ "comando_testo": "python3 test_recompute_from_answers.py",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-11-30T19:05:53.124748+01:00",
+ "fine": "2026-11-30T19:05:53.850056+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 28247,
+ "pid_comando": 28257,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "recompute_from_answers.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/recompute_from_answers.py",
+   "tipo": "file",
+   "sha256": "09704458b0b669352d073ce3364ca67975c2af4dc3cda013110b701f56b6b359",
+   "byte": 8627
+  },
+  {
+   "dato": "test_recompute_from_answers.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/test_recompute_from_answers.py",
+   "tipo": "file",
+   "sha256": "0921938a60c8ab84f308b5f65e47a76546fd05631c71d2d369188323b6a550b6",
+   "byte": 3488
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "9a159ea3e532c9f718dfbb47603bca32964da043",
+   "diff_sha256": "d8f257260e863578fd65de6db8c2723db92fce7aa25bd03dda6c8599f9cd380d"
+  }
+ },
+ "durata_s": 0.626,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261130-190553-124748-recompute-from-answers-tests-28247/log.txt",
+  "byte": 239,
+  "sha256": "8b740de1a015d92283053d570dfc71ccf31ba47b0b446a48cb0581d132515b15"
+ }
+}

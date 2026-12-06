@@ -1,0 +1,20 @@
+clone of /Users/monacelli/acic-harness-eval-final at 4c3f656be32469ce73cf10696fa54c3d7363224b
+
+$ python3 score.py compare B A1 A2 A3 --out scores  -> exit 0
+    0.019126159167095175
+   ]
+  }
+
+$ python3 recompute_headline.py  -> exit 0
+  RMSE A1: computed=0.017499463913409008 expected=0.017499463913408984 difference=2.43e-17 OK
+  RMSE A2: computed=0.018568752153608228 expected=0.018568752153608203 difference=2.43e-17 OK
+  RMSE A3: computed=0.019126159167095202 expected=0.019126159167095175 difference=2.78e-17 OK
+
+$ python3 recompute_from_answers.py  -> exit 0
+    largest difference from scores/compare_B_vs_A1+A2+A3.json: 5.4e-19
+  
+  Every number agrees with what score.py stored, within 1e-09.
+
+clone unchanged after the three commands: yes
+
+ALL THREE COMMANDS WORK IN A FRESH CLONE

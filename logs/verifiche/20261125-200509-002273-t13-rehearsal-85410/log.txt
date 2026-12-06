@@ -1,0 +1,20 @@
+PASS fake truth built from the agent's files: 231 datasets
+PASS the script run is t13_open_scores.sh, byte for byte
+PASS t13_open_scores.sh ends with exit code 0
+PASS its log has the start and the end line
+PASS arm R-OLS scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm R-BART scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm R-BART-plain scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm A1 scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm A2 scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm A3 scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm B scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm C scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS arm C-all scored on the 231 ids, read as text: valid answers 231, valid individual-effect files 231
+PASS the confirmatory comparison was written
+PASS analysis.py wrote every table: 14 files
+PASS a verdict line for each of P1-P12: 12 rows
+PASS report_tables.py lays out every table from those files: 17 tables
+PASS the build's headline check reproduces the comparison from the stage
+PASS nothing was written in the project (no scores/, results/ unchanged)
+19 of 19 checks pass

@@ -1,0 +1,122 @@
+{
+ "files": 3240,
+ "total_mb": 258.2,
+ "largest": [
+  {
+   "mb": 4.5,
+   "file": "arms/C-all/logs/claude/a5ed2b05-e9c0-462b-9c7a-55dcff6eb329.jsonl"
+  },
+  {
+   "mb": 2.03,
+   "file": "arms/B/logs/claude/428eaedf-458d-4347-8c95-15538cc6b549.jsonl"
+  },
+  {
+   "mb": 1.78,
+   "file": "arms/C/logs/claude/501d345b-e8dd-4007-a75a-9f7db4fb8aed.jsonl"
+  },
+  {
+   "mb": 1.49,
+   "file": "arms/B-try1/logs/claude/f8a6c690-fc8f-4904-a5ac-7b5d0c164fd5.jsonl"
+  },
+  {
+   "mb": 1.39,
+   "file": "arms/A3/logs/claude/d913ec18-99b4-409f-809f-5d1dddd3eafa.jsonl"
+  }
+ ],
+ "over_50_mb": [],
+ "reads_as_italian": [],
+ "evaluator_commit": "0b939aa7df76eb2dadf33976615bf1cd9941b343",
+ "trial_build_with_uncommitted_files": false,
+ "translated_files": [
+  "logs/remedy-log.md"
+ ],
+ "agent_data_files_hashed": 308,
+ "scores": {
+  "opened": "2026-11-26T09:02:43+01:00",
+  "arms": [
+   "A1",
+   "A2",
+   "A3",
+   "B",
+   "C",
+   "C-all",
+   "R-BART",
+   "R-BART-plain",
+   "R-OLS"
+  ],
+  "files": 21
+ },
+ "redaction": {
+  "files_changed": 28,
+  "emails": 69,
+  "account_ids": 350,
+  "organization_ids": 377,
+  "distinct_emails": 1,
+  "distinct_ids": 2
+ },
+ "scan_files_with_findings": 0,
+ "scan_non_text_skipped": 3,
+ "reference_arms": {
+  "files": 696,
+  "missing_or_changed": 0,
+  "not_listed": 0,
+  "tag_commit": "72558f546a7eb5fbc2245ceb5e670a22175c4adc",
+  "tag_date": "2026-11-24T16:47:05+01:00",
+  "ok": true
+ },
+ "harness": [
+  {
+   "file": "skills/grill-me/SKILL.md",
+   "source": "the copy inside arm B, C, C-all",
+   "same_in_every_arm": true,
+   "equal_to_the_file_on_the_mac_now": true,
+   "sha256": "acb7a1251f2c06ea9d3b3073eefafca487b11ec4a52f2dcfa275f3b3ea375911"
+  },
+  {
+   "file": "skills/create-spec/SKILL.md",
+   "source": "the copy inside arm B, C, C-all",
+   "same_in_every_arm": true,
+   "equal_to_the_file_on_the_mac_now": false,
+   "sha256": "c2fd8285e4b929c3becd8519e5956ae4984f3bfddb0b13a122875ff119f1edb3"
+  },
+  {
+   "file": "skills/wf-build/SKILL.md",
+   "source": "the copy inside arm B, C, C-all",
+   "same_in_every_arm": true,
+   "equal_to_the_file_on_the_mac_now": false,
+   "sha256": "f02c233fb9bd428c7e1b5ac93b0031632df1e9080f7c1ae2173d99f33142908e"
+  },
+  {
+   "file": "skills/wf-audit/SKILL.md",
+   "source": "the copy inside arm B, C, C-all",
+   "same_in_every_arm": true,
+   "equal_to_the_file_on_the_mac_now": false,
+   "sha256": "93b14b6bc4bfd7156587bd2fee4f5652e97cf1dfe32a38eaedd09704ecd4068e"
+  },
+  {
+   "file": "skills/check-data/SKILL.md",
+   "source": "~/.claude/skills (no arm holds a copy); its sha256 begins with `d2908be6a8e2`, the prefix recorded on 17/11",
+   "same_in_every_arm": null,
+   "equal_to_the_file_on_the_mac_now": true,
+   "sha256": "d2908be6a8e22fb365ba47a00ff6eb01cd3f47c9fd77f7ba1c854d776c0165e5"
+  },
+  {
+   "file": "reference/wf-modes.md",
+   "source": "the file as it was on the Mac when the arms ran (sha256 prefix `b451afe9b068`, recorded on 17/11)",
+   "same_in_every_arm": null,
+   "equal_to_the_file_on_the_mac_now": false,
+   "sha256": "b451afe9b0682b2f5bc064290277d6e3fb801448e249fe509fe451af1e2118d5"
+  },
+  {
+   "file": "reference/ricevuta.py",
+   "source": "the file as it was on the Mac when the arms ran (sha256 prefix `4edf6b56c8e1`, recorded on 17/11)",
+   "same_in_every_arm": null,
+   "equal_to_the_file_on_the_mac_now": false,
+   "sha256": "4edf6b56c8e198226161d2f65cab25b0da60def16a80e57dad0212953ae3f7bc"
+  }
+ ],
+ "tree_hash_checks": {
+  "equal": 20,
+  "different": 0
+ }
+}

@@ -1,0 +1,6 @@
+Messaggio di avvertimento:
+il pacchetto 'jsonlite' `e stato creato con R versione 4.4.1 
+datasets: 308 (dev 77, measure 231)
+median satt 3.608, median catt 3.618
+caffeinate -i Rscript generate.R  82.87s user 2.24s system 98% cpu 1:26.31 total
+exit=0

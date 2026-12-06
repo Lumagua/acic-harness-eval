@@ -1,0 +1,22 @@
+PASS dev datasets ignored: 6 measurement datasets | 6
+PASS raw RMSE of constant +1 error is 1 | 1.0
+PASS headline RMSE is in outcome-SD units (1 / sd_y) | 0.7745966692414834
+PASS bias is +1 / sd_y 
+PASS coverage 0 when intervals miss 
+PASS raw PEHE 2 when every ITE is off by 2 | 2.0
+PASS PEHE in SD units is 2 / sd_y | 1.5491933384829668
+PASS interval length in SD units is 1 / sd_y 
+PASS missing and invalid answers count as failures (2 of 6) | 0.33333333333333337
+PASS RMSE over answered datasets is 0 
+PASS coverage counts unanswered as not covered (4/6) | 0.6666666666666666
+PASS bad ITE file is not scored 
+PASS RMSE filled with fallback arm errors (two datasets at error 1/sd -> sqrt(2/6)/sd) | 0.447213595499958
+PASS paired difference X - Y = 1/sd^2 on 4 datasets | {'mean_diff_sq_error': 0.6000000000000001, 'ci95': [0.6000000000000001, 0.6000000000000001], 'n_settings': 2, 'n_datasets': 4, 'share_x_better': 0.0, 'x': 'X', 'y': ['Y'], 'n_dropped_unanswered': 2}
+PASS bootstrap CI collapses when the difference is constant | [0.6000000000000001, 0.6000000000000001]
+PASS share where X is better is 0 
+PASS several Y runs are averaged per dataset (diff 0.5/sd^2) | 0.30000000000000004
+PASS clustered bootstrap: estimate 1, CI inside [0, 2] and wider than 0 | [0.0, 2.0]
+PASS lock: an arm outside the plan is refused on the real truth | score.py: the measurement scores stay closed.
+PASS lock: a refused run writes nothing 
+
+20/20 checks passed

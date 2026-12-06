@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "id": "reproduce-clone-trial",
+ "comando": [
+  "python3",
+  "tools/reproduce_in_clone.py",
+  "/Users/monacelli/acic-build-trial"
+ ],
+ "comando_testo": "python3 tools/reproduce_in_clone.py /Users/monacelli/acic-build-trial",
+ "cartella_lavoro": "/Users/monacelli/Documents/acic-eval",
+ "radice": "/Users/monacelli/Documents/acic-eval",
+ "inizio": "2026-12-03T12:14:46.305085+01:00",
+ "fine": "2026-12-03T12:14:51.565796+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 60186,
+ "pid_comando": 60194,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "tools/reproduce_in_clone.py",
+   "percorso": "/Users/monacelli/Documents/acic-eval/tools/reproduce_in_clone.py",
+   "tipo": "file",
+   "sha256": "7e702cfb6c9e2f392651289e48f109b27f0ac7bea88935c11672b3d62c0d5156",
+   "byte": 2182
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/Documents/acic-eval": {
+   "head": "d74ec7a14ce2387a85c736dd5f7945109b86d279",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 5.141,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/Documents/acic-eval/logs/verifiche/20261203-121446-305085-reproduce-clone-trial-60186/log.txt",
+  "byte": 784,
+  "sha256": "ddc137d7914a151a5dd0851b42381bfae19f8e5b4a568f2ede92322ebeb79feb"
+ }
+}

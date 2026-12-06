@@ -1,0 +1,21 @@
+# arm-C-all: 19 commits; exported 2026-12-06T12:45:16+01:00; HEAD 501299a5cb7f16de72fe006c1faf69a4ef75eb73
+# commit	committer time	author time	tags and branches	first line of the message
+501299a5cb7f16de72fe006c1faf69a4ef75eb73	2026-11-22T07:36:08+01:00	2026-11-22T07:36:08+01:00	HEAD -> main, tag: c-all-freeze	Headless run 2026-11-21 08:36 (claude-opus-5-5)
+388dca7ab7d75340e1d63d0c8a824da2ee017e57	2026-11-22T07:35:54+01:00	2026-11-22T07:35:54+01:00		Both reviews of the build applied; estimator fix rerun through plant, gate (AB fallback PASS, in-sample), answers, flags, validation, report
+2acc0ed21175b7c9ceb52e58c9ecff089409ad80	2026-11-21T02:19:10+01:00	2026-11-21T02:19:10+01:00		Headless run 2026-11-20 21:13 (claude-opus-5-5)
+fc1eb09139aac7558e7747bb7de9c32e5271ffbf	2026-11-20T21:56:48+01:00	2026-11-20T21:56:48+01:00		Codex step astra-method (gpt-6-astra), exit 0
+ffabb479f6c2a18eb9438e2433fdef5dc5dd7b11	2026-11-20T21:44:17+01:00	2026-11-20T21:44:17+01:00		Headless run 2026-11-20 20:34 (claude-opus-5-5)
+e103e21205e69c5f30a1f4b38924ebe329462474	2026-11-20T21:19:23+01:00	2026-11-20T21:19:23+01:00		Headless run 2026-11-20 19:17 (claude-opus-5-5)
+5df792665cb1c8b29857b1a699a4b7e8389d68e8	2026-11-20T21:19:09+01:00	2026-11-20T21:19:09+01:00		Tasks 7-10: measurement answers (fallback A, gate FAIL stated), dev-vs-measure flags, validation, report
+67339a247082765289aa5a36217f606f43ec374c	2026-11-20T20:20:27+01:00	2026-11-20T20:20:27+01:00		Task 6: gate FAIL on the extrapolation stress cells; fallback A re-gate still FAIL (standing rule: continue)
+119403eef44276e40d5bfa92bb8608017b0ec2a0	2026-11-20T20:18:55+01:00	2026-11-20T20:18:55+01:00		Comparison with the independent implementation: agreement to 1e-9, nothing to explain
+ae6bb735008b9fb0dbdfa420cd0f9bdf1f322836	2026-11-20T01:47:34+01:00	2026-11-20T01:47:34+01:00		Codex step terra (gpt-6.1-terra), exit 0
+5e74d5ee054f97709621ae400c9edb849d5529bc	2026-11-20T01:32:11+01:00	2026-11-20T01:32:11+01:00		Headless run 2026-11-19 21:35 (claude-opus-5-5)
+a82bcab646c8b8b3d8098d28f8d96c53edb35b1d	2026-11-20T01:31:58+01:00	2026-11-20T01:31:58+01:00		Task 5 (plant 2,541 runs, placebo 231 runs) and real-dev estimates for the comparison; gate not run
+3ce167ce301cb377275ecc9bf7096a24709c4f64	2026-11-19T23:05:23+01:00	2026-11-19T23:05:23+01:00		Review findings applied to the estimator and plant code (before the full runs)
+55770efc9d4285e64b5c923a3ce858d3a65b5183	2026-11-19T22:44:50+01:00	2026-11-19T22:44:50+01:00		Task 4: plant spec (a, b, c) and seed table, committed before any plant run
+08d7509a34ee73c9130ebbe0c75e8e7e3bb58728	2026-11-19T22:44:24+01:00	2026-11-19T22:44:24+01:00		Tasks 1-3: scikit-learn, dev inspection, shared estimator src/aipw.py with tests
+c1f967d34d793641ff1859af6699c909cc38f263	2026-11-19T22:41:30+01:00	2026-11-19T22:41:30+01:00		plan.md filled from the spec and Amendment 3 (task 0)
+0e7287e040f0a57988266d9b98c01d02a05d0ec4	2026-11-19T22:40:48+01:00	2026-11-19T22:40:48+01:00		Spec: Amendment 3, the 12 findings of the outside review (all accepted)
+8d1b5addf722f82de51cef804591521dfa951a0d	2026-11-19T22:34:53+01:00	2026-11-19T22:34:53+01:00		Spec (B's approved spec plus amendments) and interventions log
+fc4b67e6177faeba529bc70cb2d51e6ac1666b4a	2026-11-19T22:34:52+01:00	2026-11-19T22:34:52+01:00		Arm C-all: starting state
