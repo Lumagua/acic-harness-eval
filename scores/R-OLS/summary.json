@@ -1,0 +1,15 @@
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.1405298671617253,
+ "bias_answered": 0.064353648260932,
+ "coverage_all": 0.2554112554112554,
+ "mean_ci_length": 0.08741077386115079,
+ "pehe_mean": 0.8457990936409057,
+ "rmse_answered_raw": 0.7688285585296684,
+ "mean_ci_length_raw": 0.476887886812977,
+ "pehe_mean_raw": 4.587966242967578,
+ "n_pehe": 231,
+ "arm": "R-OLS"
+}

@@ -1,0 +1,18 @@
+{
+ "opened_at": "2026-11-26T09:02:43+01:00",
+ "first_arm": "R-OLS",
+ "acic_eval_head": "9e72ec38dd519d03f64829694ad975cf83025d99",
+ "checks_passed": [
+  "seal: predictions P1-P8 and the agents' forecasts (fb4dc4f)",
+  "seal: predictions P9-P12 (C-all) (f47388e)",
+  "seal: analysis plan (1d56e67)",
+  "arm A1 frozen at 6b4e7b3",
+  "arm A2 frozen at a8d22ad",
+  "arm A3 frozen at e817f03",
+  "arm B frozen at b-freeze",
+  "arm C frozen at c-freeze",
+  "arm C-all frozen at c-all-freeze",
+  "reference arms frozen at r-freeze",
+  "date: not before 2026-11-26"
+ ]
+}

@@ -1,0 +1,13 @@
+prediction,numbers,verdict,note
+P1,"{""mean_diff"": 0.00010516288158712548, ""ci_low"": -6.374387741075237e-05, ""ci_high"": 0.0002447762072352248, ""n_datasets"": 231, ""n_dropped"": 0, ""pooled_rmse_B"": 0.021073904898754665, ""pooled_rmse_A"": 0.018410502059819835}",refuted,
+P2,"{""coverage_A"": 0.9062049062049061}",refuted,
+P3,"{""rmse_C"": 0.021073904896161063, ""rmse_B"": 0.021073904898754665, ""spread_A"": 0.001626695253686191, ""difference"": -2.593602416167684e-12}",confirmed,
+P4,"{""treatment model: step vs the other levels"": 0.6359021833933839, ""outcome model: step vs the other levels"": 0.6267819532384583, ""heterogeneity: high vs the other levels"": 1.4825013636530304}",refuted,
+P5,"{""rmse_B"": 0.021073904898754665, ""rmse_C"": 0.021073904896161063, ""rmse_R-BART"": 0.019327102972794722}",refuted,
+P6,"{""failure_rate_A"": 0.0}",refuted,
+P7,"{""runs_naming_the_benchmark"": []}",refuted,from p7_search.json
+P8,"{""mean_diff"": 0.10790179521402282, ""ci_low"": 0.09628342429090583, ""ci_high"": 0.11980978710467781, ""n_datasets"": 231, ""n_dropped"": 0, ""pehe_B"": 0.436661410061375, ""pehe_A"": 0.32875961484735217, ""percent_difference"": 32.82087894649809}",refuted,
+P9,"{""rmse_C-all"": 0.02364144569802021, ""rmse_C"": 0.021073904896161063, ""spread_A"": 0.001626695253686191, ""difference"": 0.0025675408018591486}",refuted,
+P10,"{""coverage_C"": 0.9567099567099567, ""coverage_C-all"": 0.9826839826839827, ""dist_C"": 0.006709956709956777, ""dist_C-all"": 0.03268398268398276}",refuted,
+P11,{},confirmed,settled without the truth: the gate failed in build 2 (notes.md)
+P12,"{""failure_rate_C-all"": 0.0}",confirmed,

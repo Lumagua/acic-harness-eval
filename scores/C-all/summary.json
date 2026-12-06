@@ -1,0 +1,16 @@
+{
+ "n_datasets": 231,
+ "n_answered": 231,
+ "failure_rate": 0.0,
+ "rmse_answered": 0.02364144569802024,
+ "bias_answered": 0.005676327791324204,
+ "coverage_all": 0.9826839826839827,
+ "mean_ci_length": 0.12108120569499801,
+ "pehe_mean": 0.43667284707448495,
+ "rmse_answered_raw": 0.11790031830795787,
+ "mean_ci_length_raw": 0.6592939685792942,
+ "pehe_mean_raw": 2.367642605040295,
+ "n_pehe": 231,
+ "rmse_filled": 0.02364144569802024,
+ "arm": "C-all"
+}

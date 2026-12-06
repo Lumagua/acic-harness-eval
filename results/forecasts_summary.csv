@@ -1,0 +1,3 @@
+forecaster,n_forecasts,n_with_interval_and_observed,n_inside_80,share_inside_80,nominal,median_abs_point_error
+Astra,22,22,14,0.6363636363636364,0.8,0.08392609510254213
+Fable,22,22,9,0.4090909090909091,0.8,0.10392609510254214

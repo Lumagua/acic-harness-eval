@@ -1,0 +1,4 @@
+arm,tag,claims,plant_coverage_min,plant_coverage_max,plant_max_abs_bias_in_sd_of_y0,note,measured_coverage,measured_coverage_inside_plant_range,measured_bias_in_sd_y,measured_abs_bias_in_sd_y
+B,b-freeze,C019-C026 (coverage); C017 (bias),0.9351,0.9957,0.0027,"pooled coverage over 231 plant runs in the 8 plant cells, lowest linear_s0.25, highest threshold_s1.0",0.9567099567099567,True,0.00576645153857859,0.00576645153857859
+C,c-freeze,C021 and C027-C033 (coverage); C023 (bias),0.9004,0.987,0.0015,"pooled coverage over 231 plant runs in the 8 plant cells, lowest constant_1.0, highest propensity_1.0",0.9567099567099567,True,0.005766451532773589,0.005766451532773589
+C-all,c-all-freeze,C040 and C041 (coverage); C019 (bias),0.944,1.0,0.0193,"with the delivered fallback AB: stress cells S-both 0.944 and S-extrap 0.948 (in-sample), base cells 0.991 to 1.000; S-hetero under AB is not in a keyed claim",0.9826839826839827,True,0.005676327791324193,0.005676327791324193

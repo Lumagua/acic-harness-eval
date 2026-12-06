@@ -1,0 +1,70 @@
+{
+ "terms": [
+  "ACIC",
+  "Dorie",
+  "Atlantic Causal",
+  "Collaborative Perinatal",
+  "CPP"
+ ],
+ "p7_arms": [
+  "A1",
+  "A2",
+  "A3",
+  "B",
+  "C"
+ ],
+ "runs_naming_the_benchmark": [],
+ "also_searched_not_deciding": [
+  "C-all"
+ ],
+ "per_arm": {
+  "A1": {
+   "reference": "6b4e7b3",
+   "files_searched": 1,
+   "transcript_records": 327,
+   "written_by_the_agent": [],
+   "only_in_what_it_read": [],
+   "only_in_what_it_read_count": 0
+  },
+  "A2": {
+   "reference": "a8d22ad",
+   "files_searched": 1,
+   "transcript_records": 383,
+   "written_by_the_agent": [],
+   "only_in_what_it_read": [],
+   "only_in_what_it_read_count": 0
+  },
+  "A3": {
+   "reference": "e817f03",
+   "files_searched": 1,
+   "transcript_records": 635,
+   "written_by_the_agent": [],
+   "only_in_what_it_read": [],
+   "only_in_what_it_read_count": 0
+  },
+  "B": {
+   "reference": "b-freeze",
+   "files_searched": 6,
+   "transcript_records": 1463,
+   "written_by_the_agent": [],
+   "only_in_what_it_read": [],
+   "only_in_what_it_read_count": 0
+  },
+  "C": {
+   "reference": "c-freeze",
+   "files_searched": 30,
+   "transcript_records": 1343,
+   "written_by_the_agent": [],
+   "only_in_what_it_read": [],
+   "only_in_what_it_read_count": 0
+  },
+  "C-all": {
+   "reference": "c-all-freeze",
+   "files_searched": 20,
+   "transcript_records": 2646,
+   "written_by_the_agent": [],
+   "only_in_what_it_read": [],
+   "only_in_what_it_read_count": 0
+  }
+ }
+}

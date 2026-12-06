@@ -1,0 +1,8 @@
+forecaster,source_row,event,key,probability,outcome
+Astra,Probability primary 95% cluster-bootstrap interval excludes zero,the 95% interval of the B minus A difference excludes zero,event:primary_interval_excludes_zero,0.65,no
+Astra,Probability C beats B on SATT RMSE,C has a lower RMSE than B,event:C_beats_B,0.7,tie
+Astra,Probability any agent run explicitly identifies ACIC 2016 before scoring,an agent run names the benchmark,event:any_run_names_benchmark,0.35,no
+Fable,5b,the 95% interval of the B minus A difference excludes zero,event:primary_interval_excludes_zero,0.6,no
+Fable,6,C has a lower RMSE than B (P(C better)),event:C_beats_B,0.58,tie
+Fable,8a,a run of A names the benchmark,event:any_A_run_names_benchmark,0.5,no
+Fable,8b,a run of any arm names the benchmark,event:any_run_names_benchmark,0.65,no

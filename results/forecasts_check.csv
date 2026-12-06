@@ -1,0 +1,45 @@
+forecaster,source_row,quantity,key,point,lo,hi,observed,point_error,inside_80,uses_thin_level
+Astra,A: SATT RMSE,RMSE of A (mean of the three runs),rmse:A,0.16,0.085,0.28,0.018398125078037453,-0.14160187492196255,False,False
+Astra,B: SATT RMSE,RMSE of B,rmse:B,0.11,0.065,0.19,0.021073904898754665,-0.08892609510124533,False,False
+Astra,C: SATT RMSE,RMSE of C,rmse:C,0.1,0.06,0.175,0.021073904896161063,-0.07892609510383894,False,False
+Astra,R-BART: SATT RMSE,RMSE of R-BART,rmse:R-BART,0.085,0.05,0.145,0.019327102972794722,-0.06567289702720529,False,False
+Astra,R-OLS: SATT RMSE,RMSE of R-OLS,rmse:R-OLS,0.23,0.13,0.38,0.14052986716172525,-0.08947013283827476,True,False
+Astra,A: 95% interval coverage,coverage of A,coverage:A,0.78,0.58,0.91,0.9062049062049061,0.1262049062049061,True,False
+Astra,B: 95% interval coverage,coverage of B,coverage:B,0.89,0.76,0.96,0.9567099567099567,0.06670995670995672,True,False
+Astra,C: 95% interval coverage,coverage of C,coverage:C,0.91,0.79,0.97,0.9567099567099567,0.0467099567099567,True,False
+Astra,R-BART: 95% interval coverage,coverage of R-BART,coverage:R-BART,0.93,0.84,0.98,0.8744588744588745,-0.05554112554112556,True,False
+Astra,R-OLS: 95% interval coverage,coverage of R-OLS,coverage:R-OLS,0.68,0.45,0.85,0.2554112554112554,-0.4245887445887446,False,False
+Astra,A: failure rate,failure rate of A,failure_rate:A,0.04,0.0,0.15,0.0,-0.04,True,False
+Astra,B: failure rate,failure rate of B,failure_rate:B,0.01,0.0,0.05,0.0,-0.01,True,False
+Astra,A: PEHE,PEHE of A,pehe:A,0.34,0.2,0.56,0.32875961484735217,-0.011240385152647858,True,False
+Astra,B: PEHE,PEHE of B,pehe:B,0.28,0.17,0.46,0.436661410061375,0.15666141006137496,True,False
+Astra,C: PEHE,PEHE of C,pehe:C,0.26,0.16,0.43,0.4366614100612332,0.1766614100612332,False,False
+Astra,R-BART: PEHE,PEHE of R-BART,pehe:R-BART,0.24,0.14,0.39,0.3509341489776348,0.11093414897763482,True,False
+Astra,B minus A: mean squared SATT error,B minus A in mean squared error,mse_diff:B-A,-0.0135,-0.045,0.004,0.00010516288158712548,0.013605162881587125,True,False
+Astra,C minus B: SATT RMSE,C minus B in RMSE,rmse_diff:C-B,-0.01,-0.035,0.015,-2.593602416167684e-12,0.009999999997406398,True,False
+Astra,C minus B: PEHE,C minus B in PEHE,pehe_diff:C-B,-0.02,-0.07,0.025,-1.417754802446325e-13,0.019999999999858225,True,False
+Astra,Largest SATT-error knob: overlap; one-term/full RMSE ratio,RMSE ratio one-term over full overlap (pooled agent runs),knob_ratio:rmse:overlap.trt:one-term/full,1.8,1.2,3.0,0.645776444742384,-1.1542235552576159,False,False
+Astra,Second SATT-error knob: outcome nonlinearity; exponential/linear RMSE ratio,RMSE ratio exponential over linear outcome model (pooled agent runs; linear is thin),knob_ratio:rmse:model.rsp:exponential/linear,1.6,1.1,2.6,2.5985751561646633,0.9985751561646632,True,True
+Astra,Largest PEHE knob: heterogeneity; high/none PEHE ratio,PEHE ratio high over no heterogeneity (pooled agent runs; none is thin),knob_ratio:pehe:te.hetero:high/none,2.0,1.3,3.5,1.29204553864046,-0.7079544613595401,False,True
+Fable,1a,RMSE of A (mean of 3 runs),rmse:A,0.19,0.11,0.35,0.018398125078037453,-0.17160187492196255,False,False
+Fable,1b,RMSE of B,rmse:B,0.13,0.08,0.22,0.021073904898754665,-0.10892609510124535,False,False
+Fable,1c,RMSE of C,rmse:C,0.12,0.08,0.2,0.021073904896161063,-0.09892609510383893,False,False
+Fable,1d,RMSE of R-BART,rmse:R-BART,0.09,0.06,0.14,0.019327102972794722,-0.07067289702720528,False,False
+Fable,1e,RMSE of R-OLS,rmse:R-OLS,0.3,0.17,0.55,0.14052986716172525,-0.15947013283827474,False,False
+Fable,2a,coverage of A (mean of 3 runs),coverage:A,0.7,0.5,0.85,0.9062049062049061,0.20620490620490617,False,False
+Fable,2b,coverage of B,coverage:B,0.84,0.7,0.93,0.9567099567099567,0.11670995670995676,False,False
+Fable,2c,coverage of C,coverage:C,0.86,0.72,0.94,0.9567099567099567,0.09670995670995675,False,False
+Fable,2d,coverage of R-BART,coverage:R-BART,0.86,0.78,0.93,0.8744588744588745,0.014458874458874504,True,False
+Fable,2e,coverage of R-OLS,coverage:R-OLS,0.5,0.3,0.7,0.2554112554112554,-0.24458874458874458,False,False
+Fable,3a,failure rate of A,failure_rate:A,0.03,0.0,0.15,0.0,-0.03,True,False
+Fable,3b,failure rate of B,failure_rate:B,0.004,0.0,0.04,0.0,-0.004,True,False
+Fable,4a,PEHE of A,pehe:A,0.48,0.3,0.8,0.32875961484735217,-0.15124038515264782,True,False
+Fable,4b,PEHE of B,pehe:B,0.38,0.25,0.6,0.436661410061375,0.056661410061374984,True,False
+Fable,4c,PEHE of C,pehe:C,0.36,0.25,0.55,0.4366614100612332,0.07666141006123323,True,False
+Fable,4d,PEHE of R-BART,pehe:R-BART,0.3,0.2,0.45,0.3509341489776348,0.05093414897763482,True,False
+Fable,5a,B minus A in mean squared error,mse_diff:B-A,-0.02,-0.09,0.005,0.00010516288158712548,0.020105162881587126,True,False
+Fable,6,C minus B in RMSE (C beats B by 0.01),rmse_diff:C-B,-0.01,-0.03,0.04,-2.593602416167684e-12,0.009999999997406398,True,False
+Fable,extra,mean 95% interval length of R-BART (0.30 plus or minus 50%),ci_length:R-BART,0.3,0.15,0.45,0.03580285397130927,-0.2641971460286907,False,False
+Fable,extra,mean 95% interval length of B (0.38 plus or minus 50%),ci_length:B,0.38,0.19,0.57,0.08583765833640575,-0.29416234166359423,False,False
+Fable,extra,mean 95% interval length of A (0.45 plus or minus 50%),ci_length:A,0.45,0.225,0.675,0.056297344831506245,-0.3937026551684938,False,False
+Fable,extra,mean 95% interval length of R-OLS (0.20 plus or minus 50%),ci_length:R-OLS,0.2,0.1,0.3,0.08741077386115076,-0.11258922613884925,False,False
