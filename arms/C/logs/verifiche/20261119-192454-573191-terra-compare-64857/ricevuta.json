@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "terra-compare",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/05c_terra_compare.py"
+ ],
+ "comando_testo": "uv run python src/05c_terra_compare.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C",
+ "radice": "/Users/monacelli/acic-arms/C",
+ "inizio": "2026-11-19T19:24:54.573191+01:00",
+ "fine": "2026-11-19T19:24:56.091265+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 64857,
+ "pid_comando": 64866,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/05c_terra_compare.py",
+   "percorso": "/Users/monacelli/acic-arms/C/src/05c_terra_compare.py",
+   "tipo": "file",
+   "sha256": "7bc2d69d1507333a990fa5765c9ae99aaf8530c94c869cca66680a3eb161a0b8",
+   "byte": 2761
+  },
+  {
+   "dato": "results/dev_real_estimates.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/dev_real_estimates.csv",
+   "tipo": "file",
+   "sha256": "cbb8ae86a645532da9bb8112fb6ff83daf37cf8c11f7a3da1d432fd9af00dd00",
+   "byte": 6828
+  },
+  {
+   "dato": "codex/terra/out/dev_estimates.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/codex/terra/out/dev_estimates.csv",
+   "tipo": "file",
+   "sha256": "6b73233a86699ae35d231e06180dbafe0f53330221bbb70c61753de374ecdc1d",
+   "byte": 6830
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C": {
+   "head": "76470c4d52767e4fa4c96fd48d51a3b487559180",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 1.337,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C/logs/verifiche/20261119-192454-573191-terra-compare-64857/log.txt",
+  "byte": 497,
+  "sha256": "69521fe90e891e39cc9b6584a38d5c865de55f05bd0661c557889be93e440509"
+ }
+}

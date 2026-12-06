@@ -1,0 +1,32 @@
+                 statistic      value
+           n_measure_files 231.000000
+                  satt_min  -1.140055
+               satt_median   3.635012
+                  satt_max   9.728789
+           n_satt_negative   3.000000
+        n_ci_excludes_zero 231.000000
+                 se_median   0.112668
+                    se_max   0.291300
+           ci_width_median   0.441660
+              ci_width_max   1.141894
+       n_files_any_clipped  42.000000
+      n_files_clipped_high   0.000000
+         max_clipped_share   0.572262
+                 e_max_max   0.976181
+              n_small_fold   0.000000
+                n_small_n1   0.000000
+    ite_gap_over_se_median   0.195199
+   ite_gap_over_se_max_abs   2.413108
+        n_ite_gap_over_2se   2.000000
+                 n_flagged  33.000000
+n_flagged_by_treated_share   7.000000
+       n_flagged_by_y_mean   6.000000
+         n_flagged_by_y_sd   4.000000
+      n_flagged_by_y1_mean   6.000000
+        n_flagged_by_y1_sd   4.000000
+      n_flagged_by_y0_mean   6.000000
+        n_flagged_by_y0_sd   0.000000
+n_flagged_by_clipped_share   5.000000
+n_flagged_by_e_treated_q05   4.000000
+n_flagged_by_e_treated_q50   8.000000
+n_flagged_by_e_treated_q95   5.000000

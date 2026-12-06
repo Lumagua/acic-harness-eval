@@ -1,0 +1,15 @@
+ours: 77 rows; terra: 77 rows
+after outer merge on dataset_id: 77 rows; unmatched (dropped from the comparison): 0
+diagnostics merged: 77 rows (ours 77, terra 77)
+files compared: 77 (unmatched: 0)
+check 1, per file |delta| > 1.5 x our SE: 0 files
+check 2, mean of delta / our SE: -1.23944e-10 -> within 0.25
+check 3, median of Terra SE / our SE: 1 -> within [0.95, 1.05]
+max |delta|: 1.82e-09; max |delta / our SE|: 2.17e-08; max |SE ratio - 1|: 3.54e-09
+files with |delta| > 1e-9: 3; files with n_clipped different: 0
+diagnostics compared: 77 files
+learner choices identical (15 per file): 77 files
+ladder levels identical: 77 files
+max relative difference: se_if 2.5e-09; e_min 5.3e-08; e_max 1.1e-08; ess_controls 9e-09; mean ITE over treated 3.1e-13
+max relative difference of the clip-sensitivity estimates: b=0.005 4.8e-10; b=0.025 4.8e-10; b=0.05 4.8e-10
+share of treated clipped high identical: 77 files

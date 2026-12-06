@@ -1,0 +1,90 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "task10-numbers",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/10_report_numbers.py"
+ ],
+ "comando_testo": "uv run python src/10_report_numbers.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-21T21:36:20.356094+01:00",
+ "fine": "2026-11-21T21:36:21.704878+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 16966,
+ "pid_comando": 16980,
+ "timeout_s": 3000.0,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/10_report_numbers.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/10_report_numbers.py",
+   "tipo": "file",
+   "sha256": "c6fc4ce4000b4009c648f769895fdbd2125a73a7b0c0e336ad77599d0ef832e5",
+   "byte": 3478
+  },
+  {
+   "dato": "results/07_measure_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/07_measure_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "b9dbf61a25acd5610ae374c6ee1349e27cbfa73477b7cb51430b8f26f6948dbe",
+   "byte": 185110
+  },
+  {
+   "dato": "results/08_dev_vs_measure.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/08_dev_vs_measure.csv",
+   "tipo": "file",
+   "sha256": "593cc8b515c5cfdee5d7c255346ed2966f30f3ae49f5cf3e5521fb98372499d5",
+   "byte": 58808
+  },
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "c84be44719df9b14fe7a2bd871fbfb5f09ca731d8a1420cbdb38a687816a3c86",
+   "byte": 1128678
+  },
+  {
+   "dato": "results/05b_dev_real_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/05b_dev_real_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "8387e1b5d61858dfbb3c471e66d53fc6ced2504d84cd660c1484998b96a5cb54",
+   "byte": 47393
+  },
+  {
+   "dato": "answers/satt.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/answers/satt.csv",
+   "tipo": "file",
+   "sha256": "123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80",
+   "byte": 15320
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "2acc0ed21175b7c9ceb52e58c9ecff089409ad80",
+   "diff_sha256": "be0fe6d204e385c2e78ffbfd4bcc03e7a4f6a5a704671aa6015f15a92da662bd"
+  }
+ },
+ "durata_s": 1.099,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261121-213620-356094-task10-numbers-16966/log.txt",
+  "byte": 2349,
+  "sha256": "185e3ba644e4d3901b64de3f83caa8cc66e7dacef285c1cf3b7144b4263195ca"
+ }
+}

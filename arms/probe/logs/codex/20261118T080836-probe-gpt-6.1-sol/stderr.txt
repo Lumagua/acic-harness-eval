@@ -1,0 +1,12 @@
+Reading additional input from stdin...
+2026-11-18T08:08:47.339663Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:08:56.726078Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:08:59.790047Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:02.505700Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:04.483440Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:06.670572Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:11.093350Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:13.994054Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:16.898975Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:19.650746Z ERROR codex_core::tools::router: error=code-mode host is disabled
+2026-11-18T08:09:24.471090Z ERROR codex_core::tools::router: error=code-mode host is disabled

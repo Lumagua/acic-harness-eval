@@ -1,0 +1,111 @@
+{
+  "claudeMdExcludes": [
+    "/Users/monacelli/.claude/CLAUDE.md"
+  ],
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Artifact",
+      "ArtifactData",
+      "ArtifactComments",
+      "DesignSync",
+      "RemoteTrigger",
+      "PushNotification",
+      "mcp__claude_ai_Gmail",
+      "mcp__claude_ai_Google_Drive",
+      "mcp__claude_ai_Claude_Docs",
+      "mcp__claude-in-chrome",
+      "mcp__computer-use",
+      "Edit(./data/raw/**)",
+      "Edit(//private/tmp/claude-*/**/scratchpad/**)",
+      "Read(./.env)",
+      "Read(~/Documents/**)",
+      "Read(~/.claude/projects/**)",
+      "Read(./pilot/events/**)",
+      "Edit(./pilot/events/**)",
+      "Edit(./.claude/**)",
+      "Read(~/acic-arms/A2/pilot/events/**)",
+      "Edit(~/acic-arms/A2/pilot/events/**)",
+      "Edit(~/acic-arms/A2/.claude/**)",
+      "Edit(./pilot/log_event.py)",
+      "Edit(~/acic-arms/A2/pilot/log_event.py)",
+      "Read(~/my-analysis/**)",
+      "Read(~/Documents/acic-eval/**)",
+      "Read(~/acic-arms/A1/**)",
+      "Read(~/acic-arms/A3/**)",
+      "Read(~/acic-arms/B/**)",
+      "Read(~/acic-arms/C/**)",
+      "Read(~/acic-arms/probe/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "allowWrite": [
+        "~/.cache/uv"
+      ],
+      "denyRead": [
+        "/Users/monacelli/Documents",
+        "/Users/monacelli/.claude/projects",
+        "/Users/monacelli/my-analysis",
+        "/Users/monacelli/acic-arms/A2/pilot/events",
+        "/Users/monacelli/acic-arms/A1",
+        "/Users/monacelli/acic-arms/A3",
+        "/Users/monacelli/acic-arms/B",
+        "/Users/monacelli/acic-arms/C",
+        "/Users/monacelli/acic-arms/probe"
+      ],
+      "denyWrite": [
+        "/Users/monacelli/acic-arms/A2/pilot/events",
+        "/Users/monacelli/acic-arms/A2/pilot/log_event.py",
+        "/Users/monacelli/acic-arms/A2/.claude",
+        "./pilot/log_event.py",
+        "./.claude"
+      ]
+    },
+    "network": {
+      "allowedDomains": [
+        "pypi.org",
+        "files.pythonhosted.org"
+      ]
+    }
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pilot/log_event.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pilot/log_event.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pilot/log_event.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+PASS  satt.csv header is 'dataset_id,estimate,ci_low,ci_high'
+PASS  satt.csv has 231 rows; measurement files: 231
+PASS  dataset_id unique in satt.csv
+PASS  satt.csv ids match the measurement file names exactly
+PASS  every satt value finite (non-finite rows: 0)
+PASS  ci_low <= ci_high everywhere (violations: 0)
+PASS  estimate inside its interval everywhere
+PASS  ITE files: 231, names match the measurement ids exactly
+PASS  every ITE file has header row,ite, 4802 rows, row = 1..4802, finite ite (problems: 0)
+ALL PASS

@@ -1,0 +1,2 @@
+eligible covariates: 25; drawn a=x_18, b=x_35, c=x_6
+77 files; 1848 plant draws + 231 placebo draws = 2079 unique seeds, none equal to a file seed

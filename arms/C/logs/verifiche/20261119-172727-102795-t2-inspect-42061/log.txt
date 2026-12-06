@@ -1,0 +1,6 @@
+77 files in /Users/monacelli/acic-arms/C/data/raw/dev
+all 77 files: 4802 rows x 60 cols, no NA, categoricals ['x_2', 'x_21', 'x_24']
+distinct covariate sets across files: 1
+treated share 0.195-0.676; n_treated 936-3245
+categorical levels: {'x_2': 6, 'x_21': 16, 'x_24': 5}
+eligible effect covariates (>=10 distinct in every file): 25

@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "terra-compare",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/05c_terra_compare.py"
+ ],
+ "comando_testo": "uv run python src/05c_terra_compare.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-20T20:17:52.908650+01:00",
+ "fine": "2026-11-20T20:17:57.657655+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 66766,
+ "pid_comando": 66780,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/05c_terra_compare.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/05c_terra_compare.py",
+   "tipo": "file",
+   "sha256": "72922bf7554c7c8e0b169c7e3f437d2095a741ddb58a87261af58556ab1dc12f",
+   "byte": 2911
+  },
+  {
+   "dato": "results/dev_real_estimates.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/dev_real_estimates.csv",
+   "tipo": "file",
+   "sha256": "506da3bf9fc453f0637b368c114a481c0e77fd43a56b51f46d124fb8490f2c5a",
+   "byte": 6832
+  },
+  {
+   "dato": "codex/terra/out/dev_estimates.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/codex/terra/out/dev_estimates.csv",
+   "tipo": "file",
+   "sha256": "fd348e5f4791beeccfa29264b09b764d9e12777ae9ac686e348ea9f9399c43e0",
+   "byte": 6834
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "ae6bb735008b9fb0dbdfa420cd0f9bdf1f322836",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 4.469,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261120-201752-908650-terra-compare-66766/log.txt",
+  "byte": 471,
+  "sha256": "8435ce8ae80b93947bce23157d2a0b19a47e0d1444e9e21259ce51b46287a596"
+ }
+}

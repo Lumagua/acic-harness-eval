@@ -1,0 +1,9 @@
+dev files found: 77; measurement files found: 231
+rows written to results/01_inspect.csv: 308 (one per file)
+dev: 77 files; treated share 0.1949-0.6758; covariate matrices 1
+measure: 231 files; treated share 0.1360-0.6824; covariate matrices 1
+rows per file: {4802: 308} | columns per file: {60: 308}
+categoricals: {'x_2|x_21|x_24': 308} levels: {'6|16|5': 308}
+treated share: min 0.1360, max 0.6824
+n treated: min 653, max 3277
+distinct covariate matrices: 1; files per matrix: [308]

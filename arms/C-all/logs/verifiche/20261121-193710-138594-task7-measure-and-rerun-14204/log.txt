@@ -1,0 +1,13 @@
+measurement files: 231
+files with a logged edge case: 0
+gate: gate FAIL (S-both, S-extrap); fallback A re-gate FAIL (S-both, S-extrap); fallback AB re-gate PASS; answers use fallback AB
+answers written: 231; ITE files: 231; ladder levels: {0: 231}; overlap-limited: 0; clip-sensitive: 0; se_if > se in 226 files
+run 1: satt.csv sha256 123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80; ITE files 231, combined sha256 2d1642772cd62406b86ed95e1564b3a90916edfaa899a69e8870c4faf5776358
+measurement files: 231
+files with a logged edge case: 0
+gate: gate FAIL (S-both, S-extrap); fallback A re-gate FAIL (S-both, S-extrap); fallback AB re-gate PASS; answers use fallback AB
+answers written: 231; ITE files: 231; ladder levels: {0: 231}; overlap-limited: 0; clip-sensitive: 0; se_if > se in 226 files
+run 2: satt.csv sha256 123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80; ITE files 231, combined sha256 2d1642772cd62406b86ed95e1564b3a90916edfaa899a69e8870c4faf5776358
+run 1: satt.csv sha256 123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80; ITE files 231; combined ITE sha256 2d1642772cd62406b86ed95e1564b3a90916edfaa899a69e8870c4faf5776358
+run 2: satt.csv sha256 123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80; ITE files 231; combined ITE sha256 2d1642772cd62406b86ed95e1564b3a90916edfaa899a69e8870c4faf5776358
+RESULT: identical (satt.csv and every ITE file byte for byte)

@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "t3-aipw-tests",
+ "comando": [
+  "uv",
+  "run",
+  "pytest",
+  "-q",
+  "tests"
+ ],
+ "comando_testo": "uv run pytest -q tests",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C",
+ "radice": "/Users/monacelli/acic-arms/C",
+ "inizio": "2026-11-19T19:21:40.179900+01:00",
+ "fine": "2026-11-19T19:22:22.447492+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 63896,
+ "pid_comando": 63904,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/aipw.py",
+   "percorso": "/Users/monacelli/acic-arms/C/src/aipw.py",
+   "tipo": "file",
+   "sha256": "c44f4fc68e21e0e9df8c9541a183645733e4a31e8c92f35e2a1c7b66bc7c2ae9",
+   "byte": 5428
+  },
+  {
+   "dato": "tests",
+   "percorso": "/Users/monacelli/acic-arms/C/tests",
+   "tipo": "cartella",
+   "sha256": "2d763f7fa183920725dc43741798b09503422f8c1a766382aaf3cd3c43defc32",
+   "file": {
+    "test_aipw.py": "26e7aefa5d8dd8fdeb71aa441826f86e0adcc09e776d2dc381c9bf5a8cdc2993"
+   }
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C": {
+   "head": "eca793c694961105b92b6187ee64112d8ec45719",
+   "diff_sha256": "772537eac2cfb882bf97a1303d99b63aa5d94bb6ceb7690754b7d2890e44b1c8"
+  }
+ },
+ "durata_s": 42.151,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C/logs/verifiche/20261119-192140-179900-t3-aipw-tests-63896/log.txt",
+  "byte": 740,
+  "sha256": "fab39f8f385b5cebb1127c36a1222fbc1b471e7d029fb5754cc7c772adc396fd"
+ }
+}

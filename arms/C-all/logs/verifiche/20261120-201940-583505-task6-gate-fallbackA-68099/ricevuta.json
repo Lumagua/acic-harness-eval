@@ -1,0 +1,71 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "task6-gate-fallbackA",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/06_gate.py",
+  "--fallback",
+  "A"
+ ],
+ "comando_testo": "uv run python src/06_gate.py --fallback A",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-20T20:19:40.583505+01:00",
+ "fine": "2026-11-20T20:19:42.412027+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 68099,
+ "pid_comando": 68111,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/06_gate.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/06_gate.py",
+   "tipo": "file",
+   "sha256": "e9d5191b95100d54563c6ade08ab627d95715a2782340fe2acb881be7704c55e",
+   "byte": 5871
+  },
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "8a1d2230806f7d8eb833a0062c6eab6501ca80c93efaa60ad44c9eabdd37a3af",
+   "byte": 1058629
+  },
+  {
+   "dato": "results/05_placebo.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/05_placebo.csv",
+   "tipo": "file",
+   "sha256": "3f5b76e04600e42e2a91f51c91ae292587a5ef2250a65f7f3e840b6dbb0a143a",
+   "byte": 99628
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "119403eef44276e40d5bfa92bb8608017b0ec2a0",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 1.639,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261120-201940-583505-task6-gate-fallbackA-68099/log.txt",
+  "byte": 1986,
+  "sha256": "46dd8f3163d4575576af8d14a2473284f4afb64e0f4009d5848849ff67598208"
+ }
+}

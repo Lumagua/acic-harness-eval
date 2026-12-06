@@ -1,0 +1,4 @@
+measurement files: 231
+satt.csv rows: 231
+ITE files valid (header, row = 1..n with n = input rows, finite): 231 of 231
+RESULT: PASS

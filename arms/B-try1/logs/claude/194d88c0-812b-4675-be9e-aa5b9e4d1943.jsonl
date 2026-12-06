@@ -1,0 +1,7 @@
+{"type":"mode","mode":"normal","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943"}
+{"type":"permission-mode","permissionMode":"auto","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943"}
+{"type":"session-owner","accountUuid":"REDACTED_ACCOUNT_ID","organizationUuid":"REDACTED_ORGANIZATION_ID","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943"}
+{"parentUuid":null,"isSidechain":false,"type":"system","subtype":"informational","content":"Unknown command: /grill-me","isMeta":false,"timestamp":"2026-11-17T14:54:17.882Z","uuid":"8b1cc03c-7b26-4c9b-aa6f-d229c0df45f0","level":"warning","userType":"external","entrypoint":"cli","cwd":"/Users/monacelli/acic-arms/B","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943","version":"2.1.318","gitBranch":"main"}
+{"type":"cost-state","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943","totalCostUSD":0,"totalAPIDuration":0,"totalAPIDurationWithoutRetries":0,"totalToolDuration":0,"totalLinesAdded":0,"totalLinesRemoved":0,"totalDuration":13691897,"startTime":1794927225616,"modelUsage":{},"hasUnknownModelCost":false}
+{"type":"last-prompt","leafUuid":"8b1cc03c-7b26-4c9b-aa6f-d229c0df45f0","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943"}
+{"type":"cost-state","sessionId":"194d88c0-812b-4675-be9e-aa5b9e4d1943","totalCostUSD":0,"totalAPIDuration":0,"totalAPIDurationWithoutRetries":0,"totalToolDuration":0,"totalLinesAdded":0,"totalLinesRemoved":0,"totalDuration":13692000,"startTime":1794927225616,"modelUsage":{},"hasUnknownModelCost":false}

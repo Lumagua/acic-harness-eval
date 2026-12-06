@@ -1,0 +1,16 @@
+plant runs read: 2541; placebo runs read: 231
+GATE: FAIL
+binding cells: 11; bootstrap: 10000 file-cluster resamples, seed 20261117; Bonferroni level 0.99545
+constant_0.25    PASS     cov 0.935 (draw SE 0.016, cluster SE 0.016, upper 0.974)  bias -0.0017  files|bf|>0.2 0  rmse 0.0177  SE/SD(err) 0.91
+constant_1.0     PASS     cov 0.939 (draw SE 0.016, cluster SE 0.016, upper 0.978)  bias -0.0010  files|bf|>0.2 0  rmse 0.0178  SE/SD(err) 0.89
+linear_0.25      PASS     cov 0.939 (draw SE 0.016, cluster SE 0.017, upper 0.978)  bias -0.0005  files|bf|>0.2 0  rmse 0.0176  SE/SD(err) 0.92
+linear_1.0       PASS     cov 0.939 (draw SE 0.016, cluster SE 0.018, upper 0.983)  bias -0.0009  files|bf|>0.2 0  rmse 0.0185  SE/SD(err) 0.85
+propensity_0.25  PASS     cov 0.922 (draw SE 0.018, cluster SE 0.017, upper 0.961)  bias +0.0008  files|bf|>0.2 0  rmse 0.0184  SE/SD(err) 0.88
+propensity_1.0   PASS     cov 0.922 (draw SE 0.018, cluster SE 0.016, upper 0.961)  bias -0.0004  files|bf|>0.2 0  rmse 0.0172  SE/SD(err) 0.93
+threshold_0.25   PASS     cov 0.948 (draw SE 0.015, cluster SE 0.015, upper 0.983)  bias -0.0020  files|bf|>0.2 0  rmse 0.0170  SE/SD(err) 0.96
+threshold_1.0    PASS     cov 0.944 (draw SE 0.015, cluster SE 0.014, upper 0.978)  bias +0.0018  files|bf|>0.2 0  rmse 0.0167  SE/SD(err) 0.93
+S-both           FAIL     cov 0.771 (draw SE 0.028, cluster SE 0.033, upper 0.848)  bias -0.0187  files|bf|>0.2 0  rmse 0.0290  SE/SD(err) 0.79
+S-extrap         FAIL     cov 0.719 (draw SE 0.030, cluster SE 0.037, upper 0.810)  bias -0.0193  files|bf|>0.2 0  rmse 0.0291  SE/SD(err) 0.76
+S-hetero         PASS     cov 0.918 (draw SE 0.018, cluster SE 0.018, upper 0.961)  bias -0.0012  files|bf|>0.2 0  rmse 0.0227  SE/SD(err) 0.79
+placebo          reported cov 0.939 (draw SE 0.016, cluster SE 0.016, upper 0.978)  bias +0.0008  files|bf|>0.2 0  rmse 0.0312  SE/SD(err) 0.77
+files with pooled coverage < 0.75 over 33 draws: 5 (1eb37db05e, 8ef3386883, 9ccd735d6e, ad7a9e54bf, f47ecb039d)

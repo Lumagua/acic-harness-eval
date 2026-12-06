@@ -1,0 +1,78 @@
+{
+  "folder": "data/raw/dev",
+  "n_files": 77,
+  "n_rows_each": 4802,
+  "n_cols": 60,
+  "categorical": [
+    "x_2",
+    "x_21",
+    "x_24"
+  ],
+  "categorical_levels": {
+    "x_2": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "x_21": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P"
+    ],
+    "x_24": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ]
+  },
+  "n_distinct_covariate_sets": 1,
+  "eligible_effect_covariates": [
+    "x_1",
+    "x_3",
+    "x_4",
+    "x_5",
+    "x_6",
+    "x_18",
+    "x_19",
+    "x_20",
+    "x_23",
+    "x_25",
+    "x_26",
+    "x_27",
+    "x_28",
+    "x_29",
+    "x_34",
+    "x_35",
+    "x_36",
+    "x_37",
+    "x_39",
+    "x_40",
+    "x_43",
+    "x_44",
+    "x_45",
+    "x_57",
+    "x_58"
+  ],
+  "treated_share_min": 0.19491878384006664,
+  "treated_share_max": 0.6757600999583507,
+  "n_treated_min": 936,
+  "n_treated_max": 3245
+}

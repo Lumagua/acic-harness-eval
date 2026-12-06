@@ -1,0 +1,28 @@
+{
+  "n_files_dev": 77,
+  "n_files_measure": 231,
+  "rows_per_file": 4802,
+  "categorical_columns": [
+    "x_2",
+    "x_21",
+    "x_24"
+  ],
+  "n_distinct_covariate_matrices": 1,
+  "treated_share_min": 0.13598500624739693,
+  "treated_share_max": 0.682423990004165,
+  "n_treated_min": 653,
+  "by_split": {
+    "dev": {
+      "treated_share_min": 0.19491878384006664,
+      "treated_share_max": 0.6757600999583507,
+      "y_sd_min": 4.201063362701004,
+      "y_sd_max": 7.122697082759486
+    },
+    "measure": {
+      "treated_share_min": 0.13598500624739693,
+      "treated_share_max": 0.682423990004165,
+      "y_sd_min": 3.881368259568126,
+      "y_sd_max": 7.3348525893075065
+    }
+  }
+}

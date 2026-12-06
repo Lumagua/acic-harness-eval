@@ -1,0 +1,83 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "task10-numbers",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/10_report_numbers.py"
+ ],
+ "comando_testo": "uv run python src/10_report_numbers.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-20T21:17:17.115124+01:00",
+ "fine": "2026-11-20T21:17:19.135359+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 79333,
+ "pid_comando": 79344,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/10_report_numbers.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/10_report_numbers.py",
+   "tipo": "file",
+   "sha256": "5feb67be6da5be1d84f121b1aef766e1835baf9cb90026edcda6def8e524bd9c",
+   "byte": 2228
+  },
+  {
+   "dato": "results/07_measure_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/07_measure_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "a8a884f0ad7e01419765771926847690f86b42f9c4458c01de63151e78de9cc0",
+   "byte": 164185
+  },
+  {
+   "dato": "results/08_dev_vs_measure.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/08_dev_vs_measure.csv",
+   "tipo": "file",
+   "sha256": "593cc8b515c5cfdee5d7c255346ed2966f30f3ae49f5cf3e5521fb98372499d5",
+   "byte": 58808
+  },
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "8a1d2230806f7d8eb833a0062c6eab6501ca80c93efaa60ad44c9eabdd37a3af",
+   "byte": 1058629
+  },
+  {
+   "dato": "answers/satt.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/answers/satt.csv",
+   "tipo": "file",
+   "sha256": "69f79fe7a14bdd09315f1535b271f473e9422751192bf9f5c0d234181cbc05f7",
+   "byte": 15316
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "67339a247082765289aa5a36217f606f43ec374c",
+   "diff_sha256": "3f92acd54abc9ba9fc4e6ceb5544dc2ca7a6e2f9c2558386535c14170f5d838d"
+  }
+ },
+ "durata_s": 1.783,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261120-211717-115124-task10-numbers-79333/log.txt",
+  "byte": 1593,
+  "sha256": "80c91dd4d0d1997ab9e630052a37c1e2723873ee15030481a6f400272561f4ae"
+ }
+}

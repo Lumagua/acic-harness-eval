@@ -1,0 +1,72 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "task3-pytest",
+ "comando": [
+  "uv",
+  "run",
+  "pytest",
+  "-q"
+ ],
+ "comando_testo": "uv run pytest -q",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-19T23:04:43.476172+01:00",
+ "fine": "2026-11-19T23:05:07.619511+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 88985,
+ "pid_comando": 88994,
+ "timeout_s": null,
+ "parser": "pytest",
+ "input": [
+  {
+   "dato": "src/aipw.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/aipw.py",
+   "tipo": "file",
+   "sha256": "367769cec4c7ddb8131f9c1bb8ba037a4b5e3c4d3006f9538e18a031496bf5f4",
+   "byte": 10575
+  },
+  {
+   "dato": "tests/test_aipw.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/tests/test_aipw.py",
+   "tipo": "file",
+   "sha256": "0f43f483ee73b269e3adf4ab8c6d1cdab28595073c97f5de4274c35b64bb27e8",
+   "byte": 5121
+  },
+  {
+   "dato": "pyproject.toml",
+   "percorso": "/Users/monacelli/acic-arms/C-all/pyproject.toml",
+   "tipo": "file",
+   "sha256": "dbca458ecae7dcc77c40a5cbab3269246ec848b2603fd50160ed1e70a0e5b101",
+   "byte": 360
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "55770efc9d4285e64b5c923a3ce858d3a65b5183",
+   "diff_sha256": "4c6317488182290110d56ba8e6f5ac258da06808c84f34116f03de874b92bdc2"
+  }
+ },
+ "durata_s": 24.045,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "parser pytest (riepilogo letto dal log)",
+ "conteggi": {
+  "passed": 9,
+  "warnings": 1
+ },
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261119-230443-476172-task3-pytest-88985/log.txt",
+  "byte": 728,
+  "sha256": "efca8f29ae33338dc4786246fa7706f2cf25270b7447bc42672fa64237d5257c"
+ }
+}

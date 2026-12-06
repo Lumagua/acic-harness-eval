@@ -1,0 +1,6 @@
+files found: 308 (dev 77, measure 231)
+rows written: 308 (one per file) -> results/01_inspect.csv
+distinct covariate matrices: 1
+rows per file: 4802; columns: 60; categoricals: ['x_2', 'x_21', 'x_24']; missing values: 0 in every file
+dev: treated share min 0.1949 max 0.6758; n_treated min 936 max 3245
+measure: treated share min 0.1360 max 0.6824; n_treated min 653 max 3277

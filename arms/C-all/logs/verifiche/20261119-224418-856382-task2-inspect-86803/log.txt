@@ -1,0 +1,7 @@
+dev files found: 77
+rows written to results/01_inspect.csv: 77 (one per dev file)
+rows per file: {4802: 77} | columns per file: {60: 77}
+categoricals: {'x_2|x_21|x_24': 77} levels: {'6|16|5': 77}
+treated share: min 0.1949, max 0.6758
+n treated: min 936, max 3245
+distinct covariate matrices: 1; files per matrix: [77]

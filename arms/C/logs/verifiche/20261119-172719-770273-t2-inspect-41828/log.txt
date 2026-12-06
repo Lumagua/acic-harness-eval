@@ -1,0 +1,9 @@
+77 files in data/raw/dev
+Traceback (most recent call last):
+  File "/Users/monacelli/acic-arms/C/src/01_inspect.py", line 74, in <module>
+    main(sys.argv[1])
+  File "/Users/monacelli/acic-arms/C/src/01_inspect.py", line 57, in main
+    folder=str(folder.relative_to(ROOT)), n_files=len(files), n_rows_each=N_ROWS, n_cols=60,
+  File "/Users/monacelli/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/pathlib.py", line 818, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: 'data/raw/dev' is not in the subpath of '/Users/monacelli/acic-arms/C' OR one path is relative and the other is absolute.

@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "t6b-gate-diag",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/06b_gate_diagnostics.py"
+ ],
+ "comando_testo": "uv run python src/06b_gate_diagnostics.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/B",
+ "radice": "/Users/monacelli/acic-arms/B",
+ "inizio": "2026-11-17T23:13:04.417718+01:00",
+ "fine": "2026-11-17T23:13:05.763281+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 32971,
+ "pid_comando": 32990,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/06b_gate_diagnostics.py",
+   "percorso": "/Users/monacelli/acic-arms/B/src/06b_gate_diagnostics.py",
+   "tipo": "file",
+   "sha256": "5e345d8063be7bfbafd77ed197ef9136d5addd617b99ba9bad492f344e2a67d1",
+   "byte": 2876
+  },
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/B/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "c97977ea4ab6ca9fc12f48d36053a1f5e646cbf8dedf813b9214d075a311b8be",
+   "byte": 238447
+  },
+  {
+   "dato": "results/05_placebo.csv",
+   "percorso": "/Users/monacelli/acic-arms/B/results/05_placebo.csv",
+   "tipo": "file",
+   "sha256": "3679a19980d324d922ee452fafc163326dd493fd9302f32f6f5fdc7246d8a1c1",
+   "byte": 25228
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/B": {
+   "head": "9c176396c269b2566ee6db64efd5c08b3e31cd52",
+   "diff_sha256": "45086b0b6f248344f82ee6ca8f66233b016e131afac9e7ddf8f516d692e9ad2c"
+  }
+ },
+ "durata_s": 1.231,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/B/logs/verifiche/20261117-231304-417718-t6b-gate-diag-32971/log.txt",
+  "byte": 1827,
+  "sha256": "323f85e4b7461b607a8da03b8c3ee0608b93be73f942a4885b44602bef926963"
+ }
+}

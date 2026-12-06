@@ -1,0 +1,46 @@
+rows after merge of 01_inspect (308) with ê statistics (308): 308
+measurement files flagged: 33 of 231
+  treated_share: dev range [0.1949, 0.6758]; measurement files outside: 7
+  y_mean: dev range [-52.54, 72.91]; measurement files outside: 6
+  y_sd: dev range [4.201, 7.123]; measurement files outside: 4
+  y1_mean: dev range [-51.45, 74.23]; measurement files outside: 6
+  y1_sd: dev range [3.496, 7.107]; measurement files outside: 4
+  y0_mean: dev range [-52.93, 70.91]; measurement files outside: 6
+  y0_sd: dev range [1.708, 6.762]; measurement files outside: 0
+  clipped_share: dev range [0, 0.45]; measurement files outside: 5
+  e_treated_q05: dev range [0.1281, 0.5476]; measurement files outside: 4
+  e_treated_q50: dev range [0.3165, 0.7158]; measurement files outside: 8
+  e_treated_q95: dev range [0.4469, 0.8778]; measurement files outside: 5
+  flagged 0ed5d826a4: e_treated_q95
+  flagged 1e489c243e: y_sd
+  flagged 1ee630ed64: y_mean;y1_mean;y0_mean
+  flagged 2840ada2ae: treated_share;clipped_share;e_treated_q05
+  flagged 448e8d2407: y_sd
+  flagged 453151be59: y_mean;y1_mean;y0_mean
+  flagged 4bedade935: treated_share
+  flagged 5412fe1563: y1_sd
+  flagged 5851a83b5d: treated_share;clipped_share;e_treated_q05;e_treated_q50
+  flagged 5a2e571d42: e_treated_q95
+  flagged 670fa2ab91: y_mean;y1_mean;y0_mean
+  flagged 6fdcb5ab46: e_treated_q50
+  flagged 7961f47ae4: treated_share
+  flagged 7acb153b16: y_sd
+  flagged 7b9a38e827: treated_share;clipped_share;e_treated_q05
+  flagged 83a034dcc2: y_mean;y1_mean;y0_mean
+  flagged 8cbc748c31: e_treated_q50
+  flagged 8cbec6a45f: e_treated_q50
+  flagged 8d396e4741: e_treated_q95
+  flagged a3377ee903: e_treated_q95
+  flagged a374f4966a: e_treated_q50
+  flagged a42064739a: e_treated_q95
+  flagged af13f9cdca: e_treated_q50
+  flagged b17f45509d: y_mean;y1_mean;y0_mean
+  flagged b679c5b1eb: e_treated_q05
+  flagged be5a367424: y1_sd
+  flagged c8cc052c97: y1_sd
+  flagged cee529117b: y_mean;y1_mean;y0_mean
+  flagged e5ff7a8bf9: treated_share;clipped_share
+  flagged ec3c7ab503: y_sd;e_treated_q50
+  flagged ec5bef89fd: treated_share;clipped_share
+  flagged ed5edb0103: y1_sd
+  flagged f2153ed83c: e_treated_q50

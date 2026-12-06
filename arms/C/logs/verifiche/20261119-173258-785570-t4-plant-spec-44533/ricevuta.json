@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "t4-plant-spec",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/03_plant_spec.py"
+ ],
+ "comando_testo": "uv run python src/03_plant_spec.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C",
+ "radice": "/Users/monacelli/acic-arms/C",
+ "inizio": "2026-11-19T17:32:58.785570+01:00",
+ "fine": "2026-11-19T17:33:00.626249+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 44533,
+ "pid_comando": 44542,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/03_plant_spec.py",
+   "percorso": "/Users/monacelli/acic-arms/C/src/03_plant_spec.py",
+   "tipo": "file",
+   "sha256": "0a708d46f36b1f90640427355b2503c4b769d5991b6b1e4cf2c5e792c580fe07",
+   "byte": 2322
+  },
+  {
+   "dato": "src/aipw.py",
+   "percorso": "/Users/monacelli/acic-arms/C/src/aipw.py",
+   "tipo": "file",
+   "sha256": "c44f4fc68e21e0e9df8c9541a183645733e4a31e8c92f35e2a1c7b66bc7c2ae9",
+   "byte": 5428
+  },
+  {
+   "dato": "results/01_inspect_dev.json",
+   "percorso": "/Users/monacelli/acic-arms/C/results/01_inspect_dev.json",
+   "tipo": "file",
+   "sha256": "ce70da7035bbd908421a0ae011ad32ace68e8dbdef3d129f0570752fa3c18ac8",
+   "byte": 1033
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C": {
+   "head": "ca5b2673c48ea6368567713abd2aef652291e823",
+   "diff_sha256": "ca9971fe6dd1450b84576b84ed05d69caf2bf0cc77df7f4935c0dfc3f70cc4ab"
+  }
+ },
+ "durata_s": 1.643,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C/logs/verifiche/20261119-173258-785570-t4-plant-spec-44533/log.txt",
+  "byte": 147,
+  "sha256": "3b1410d49529f365d250a664d70ccb71b75ec09a71f43f764d1a10742eee2be6"
+ }
+}

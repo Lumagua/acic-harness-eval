@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# The analyst's throwaway checks (CLAUDE.md): kept on disk for inspection, never committed
+scratch/
+
+# Course dataset: stays on this laptop (honor code), never pushed. Its checksum is in data/README.md.
+data/raw/*
+!data/raw/.gitkeep
+
+# The pilot's independent checks: never in git, because git show would let the analyst read a tracked file that the
+# sandbox denies. They stay on this laptop; the report quotes them.
+pilot/audit.jsonl
+pilot/audit_stage2.jsonl
+pilot/truth.csv
+pilot/truth_strata.csv
+pilot/scores/
+pilot/reruns/
+pilot/predictions.md
+pilot/planted/
+
+# The event log of the analyst's tool calls (pilot/log_event.py) and the remedies' predicates: same reason
+pilot/events/
+pilot/predicates.json

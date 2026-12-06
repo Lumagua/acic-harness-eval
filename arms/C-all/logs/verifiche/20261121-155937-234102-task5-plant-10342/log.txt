@@ -1,0 +1,30 @@
+dev files to run: 77; runs expected: 2541
+files already complete: 69; (file, cell) units to run or reuse: 88
+[1/88] dacee65bec constant_0.25: 0 s
+[2/88] dacee65bec constant_1.0: 0 s
+[3/88] dacee65bec linear_0.25: 0 s
+[4/88] dacee65bec linear_1.0: 0 s
+[5/88] dacee65bec threshold_0.25: 0 s
+[6/88] dacee65bec threshold_1.0: 0 s
+[7/88] dacee65bec propensity_0.25: 0 s
+[8/88] dacee65bec propensity_1.0: 0 s
+[9/88] dacee65bec S-extrap: 0 s
+[10/88] dacee65bec S-hetero: 0 s
+[11/88] dacee65bec S-both: 0 s
+[12/88] dd29f7e5ea constant_0.25: 0 s
+[13/88] dd29f7e5ea constant_1.0: 0 s
+[14/88] dd29f7e5ea linear_0.25: 0 s
+[15/88] dd29f7e5ea linear_1.0: 0 s
+[16/88] dd29f7e5ea threshold_0.25: 0 s
+[17/88] e21226f248 constant_0.25: 2013 s
+[18/88] e21226f248 constant_1.0: 2013 s
+[19/88] dd29f7e5ea S-extrap: 3089 s
+[20/88] dd29f7e5ea S-both: 3090 s
+[21/88] dd29f7e5ea threshold_1.0: 3657 s
+[22/88] dd29f7e5ea S-hetero: 3658 s
+[23/88] dd29f7e5ea propensity_0.25: 3659 s
+[24/88] dd29f7e5ea propensity_1.0: 3679 s
+[25/88] e21226f248 linear_0.25: 1673 s
+[26/88] e21226f248 linear_1.0: 1690 s
+/Users/monacelli/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

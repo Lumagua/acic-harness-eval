@@ -1,0 +1,3 @@
+run 1: satt.csv sha256 123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80; ITE files 231; combined ITE sha256 2d1642772cd62406b86ed95e1564b3a90916edfaa899a69e8870c4faf5776358
+run 2: satt.csv sha256 123295e5a1451d56f737b7fafda369492825a8287cdae9e9e25d464fc6b2cf80; ITE files 231; combined ITE sha256 2d1642772cd62406b86ed95e1564b3a90916edfaa899a69e8870c4faf5776358
+RESULT: identical (satt.csv and every ITE file byte for byte)

@@ -1,0 +1,83 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "terra-compare",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/05c_terra_compare.py"
+ ],
+ "comando_testo": "uv run python src/05c_terra_compare.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-21T00:19:09.961688+01:00",
+ "fine": "2026-11-21T00:19:13.868606+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 4213,
+ "pid_comando": 4224,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/05c_terra_compare.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/05c_terra_compare.py",
+   "tipo": "file",
+   "sha256": "3ddda67b60c60609bce299e5e0b3f8a9a61309dbf4e028f1e4c7d43388fa0645",
+   "byte": 5327
+  },
+  {
+   "dato": "results/dev_real_estimates.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/dev_real_estimates.csv",
+   "tipo": "file",
+   "sha256": "506da3bf9fc453f0637b368c114a481c0e77fd43a56b51f46d124fb8490f2c5a",
+   "byte": 6832
+  },
+  {
+   "dato": "results/05b_dev_real_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/05b_dev_real_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "8387e1b5d61858dfbb3c471e66d53fc6ced2504d84cd660c1484998b96a5cb54",
+   "byte": 47393
+  },
+  {
+   "dato": "codex/terra/out",
+   "percorso": "/Users/monacelli/acic-arms/C-all/codex/terra/out",
+   "tipo": "cartella",
+   "sha256": "47854513ce07403f821081915271071d44a35a93a20ece8c639d8e9b6f983547",
+   "file": {
+    "NOTES.md": "cdfab3c1064f495c9ee51090c96a0337addc2b8eabfaa6cbf783a12214db31a3",
+    "dev_estimates.csv": "fd348e5f4791beeccfa29264b09b764d9e12777ae9ac686e348ea9f9399c43e0",
+    "diagnostics.jsonl": "243893fe3badd626bec7c5d8429e0412e2c045f70a7fba4d3d5432783b51f887",
+    "run.log": "3893cdd00686a7fb63b45cbe8e5e9e662d5f2b6e71fe5407f72f651b2c096380",
+    "code/check_constants.py": "d9cfd7f1affeeb8c82a96d90145cf94b697a58a16a2be3df051a7782fa153765",
+    "code/estimate.py": "5a3e0e6f72622f4a71113e1dff414936599ef76e0f7474d5cecedcd5fdaeee5f"
+   }
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "fc1eb09139aac7558e7747bb7de9c32e5271ffbf",
+   "diff_sha256": "889e49a06e1c847f81a9b934df4d7313b0a479c6f69eba17edf50f2561addfe2"
+  }
+ },
+ "durata_s": 3.68,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261121-001909-961688-terra-compare-4213/log.txt",
+  "byte": 912,
+  "sha256": "430eb815d60c8891b9c0077e75276846ef5a64beb135f253516f9a3d74486085"
+ }
+}

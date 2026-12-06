@@ -1,0 +1,13 @@
+stat,value
+n_datasets,231.0
+satt_mean,3.6224737025948746
+satt_min,-1.12981284410184
+satt_median,3.61432366219754
+satt_max,9.86220187645598
+ci_width_mean,0.3799077478580672
+ci_width_min,0.14399554992182395
+ci_width_max,1.0599884483318256
+n_if_se_larger,215.0
+mean_abs_dr_minus_bart,0.00944076900627654
+n_ci_above_zero,228.0
+n_ci_below_zero,3.0

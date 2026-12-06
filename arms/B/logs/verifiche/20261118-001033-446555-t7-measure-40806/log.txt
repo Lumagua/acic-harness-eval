@@ -1,0 +1,4 @@
+measurement files: 231
+rows in answers/satt.csv: 231; ITE files: 231
+files with any ê clipped: 42; small folds: 0; n1 < 200: 0
+max |mean ITE over treated - θ̂|: 0.5326

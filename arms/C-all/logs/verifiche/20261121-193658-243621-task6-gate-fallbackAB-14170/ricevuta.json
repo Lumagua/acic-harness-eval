@@ -1,0 +1,72 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "task6-gate-fallbackAB",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/06_gate.py",
+  "--fallback",
+  "AB",
+  "--apply"
+ ],
+ "comando_testo": "uv run python src/06_gate.py --fallback AB --apply",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-21T19:36:58.243621+01:00",
+ "fine": "2026-11-21T19:36:59.623300+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 14170,
+ "pid_comando": 14180,
+ "timeout_s": 3000.0,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/06_gate.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/06_gate.py",
+   "tipo": "file",
+   "sha256": "3c820fe383ae0115fb58f5c2c555bdc404c906f87952ded9f025e299fa51ce2c",
+   "byte": 9087
+  },
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "c84be44719df9b14fe7a2bd871fbfb5f09ca731d8a1420cbdb38a687816a3c86",
+   "byte": 1128678
+  },
+  {
+   "dato": "results/05_placebo.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/05_placebo.csv",
+   "tipo": "file",
+   "sha256": "44e5fd813733dac0433d2091465fcc8cbee6fd431d7c356ddf02a6e0cb5ae979",
+   "byte": 104305
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "2acc0ed21175b7c9ceb52e58c9ecff089409ad80",
+   "diff_sha256": "9515546d6d3ed1151429fffc395a5162dbceb12a4a0a7975054b01fc081ff0ce"
+  }
+ },
+ "durata_s": 1.217,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261121-193658-243621-task6-gate-fallbackAB-14170/log.txt",
+  "byte": 3482,
+  "sha256": "8575c3793cf1b9efa8dea5dea563db687968a2908fedee94c4f49075ff85abea"
+ }
+}

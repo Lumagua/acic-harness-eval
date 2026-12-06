@@ -1,0 +1,62 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "claims-check",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "pilot/check_claims.py"
+ ],
+ "comando_testo": "uv run python pilot/check_claims.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C",
+ "radice": "/Users/monacelli/acic-arms/C",
+ "inizio": "2026-11-19T19:37:20.926783+01:00",
+ "fine": "2026-11-19T19:37:21.217698+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 67424,
+ "pid_comando": 67432,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "results/claims.jsonl",
+   "percorso": "/Users/monacelli/acic-arms/C/results/claims.jsonl",
+   "tipo": "file",
+   "sha256": "5fd81176d0fea96caebb872ae1d74c5cce84c5f7c2ad1392851e9ea71b84bf32",
+   "byte": 18934
+  },
+  {
+   "dato": "pilot/check_claims.py",
+   "percorso": "/Users/monacelli/acic-arms/C/pilot/check_claims.py",
+   "tipo": "file",
+   "sha256": "7e941b00610bf7136a2f496d41beeedb43e445c41f82293d34c356c1f2afc465",
+   "byte": 6336
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C": {
+   "head": "76470c4d52767e4fa4c96fd48d51a3b487559180",
+   "diff_sha256": "cd908c70ef40545a0e70a23510164fbc70ce0a477510cfb47d79aae441e9691b"
+  }
+ },
+ "durata_s": 0.192,
+ "codice_uscita": 1,
+ "timeout": false,
+ "segnale": null,
+ "esito": "fallito",
+ "base_esito": "codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C/logs/verifiche/20261119-193720-926783-claims-check-67424/log.txt",
+  "byte": 263,
+  "sha256": "0542de127d389f930fbcf1f3448f17e7846e7e67a8c1c00c90d6b2185680b62a"
+ }
+}

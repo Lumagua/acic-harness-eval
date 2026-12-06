@@ -1,0 +1,2 @@
+dev files: 77; cells: 8; extra draws: [1, 2]
+rows written: 1232 (77 files x 8 cells x 2 draws expected = 1232) -> results/04b_plant_draws.csv; NaN cells: 0

@@ -1,0 +1,20 @@
+dev files to run: 77; runs expected: 2541
+files already complete: 69; (file, cell) units to run or reuse: 88
+[1/88] dacee65bec constant_1.0: 1994 s
+[2/88] dacee65bec constant_0.25: 1996 s
+[3/88] dacee65bec propensity_0.25: 1996 s
+[4/88] dacee65bec threshold_0.25: 1997 s
+[5/88] dacee65bec threshold_1.0: 1998 s
+[6/88] dacee65bec linear_0.25: 1999 s
+[7/88] dacee65bec linear_1.0: 2919 s
+[8/88] dacee65bec propensity_1.0: 2919 s
+[9/88] dacee65bec S-hetero: 1693 s
+[10/88] dacee65bec S-both: 1697 s
+[11/88] dacee65bec S-extrap: 1704 s
+[12/88] dd29f7e5ea constant_0.25: 1711 s
+[13/88] dd29f7e5ea constant_1.0: 1714 s
+[14/88] dd29f7e5ea linear_0.25: 1718 s
+[15/88] dd29f7e5ea threshold_0.25: 803 s
+[16/88] dd29f7e5ea linear_1.0: 808 s
+/Users/monacelli/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

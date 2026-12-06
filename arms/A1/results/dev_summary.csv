@@ -1,0 +1,2 @@
+n,median_satt,min_satt,max_satt,median_width,corr_bart_ols,median_abs_bart_minus_ols,median_abs_bart_minus_dim,median_abs_satt_vs_cate_mean,max_share_treated_ps_gt_0_95
+77,3.76228194732852,0.0107827436824705,8.25711473626857,0.15520205365070017,0.9302093772312242,0.35001317966201606,0.8564240260035096,0.0007236558383101332,0.0003120124804992

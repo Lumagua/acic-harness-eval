@@ -1,0 +1,83 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "t8-dev-vs-measure",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/08_dev_vs_measure.py"
+ ],
+ "comando_testo": "uv run python src/08_dev_vs_measure.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C",
+ "radice": "/Users/monacelli/acic-arms/C",
+ "inizio": "2026-11-19T19:35:46.341723+01:00",
+ "fine": "2026-11-19T19:35:47.530534+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 67177,
+ "pid_comando": 67188,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/08_dev_vs_measure.py",
+   "percorso": "/Users/monacelli/acic-arms/C/src/08_dev_vs_measure.py",
+   "tipo": "file",
+   "sha256": "b29df2209b7e3acc54d409ba6192e9a4ce47710d0a9b6af3c2c39e4e13afc1cd",
+   "byte": 1981
+  },
+  {
+   "dato": "results/01_inspect_dev.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/01_inspect_dev.csv",
+   "tipo": "file",
+   "sha256": "46d576f7abc4e2cd349cdbb0dfac0461018124156dbf83205534bb6b339a398f",
+   "byte": 12722
+  },
+  {
+   "dato": "results/01_inspect_measure.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/01_inspect_measure.csv",
+   "tipo": "file",
+   "sha256": "24deb778eeddbc6d77743ab2b065123762426b2cb3c25553f83b4b9bfd96da2a",
+   "byte": 37955
+  },
+  {
+   "dato": "results/05b_dev_real_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/05b_dev_real_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "d36ab92c088e322dc56a1c34a4f0bee3bf97209a0bfdc992bdd0da208d646717",
+   "byte": 18459
+  },
+  {
+   "dato": "results/07_measure_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/07_measure_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "8100b590c06adb074c99cb8bee69ccd1bdfc1098842497d27de421a5591cb908",
+   "byte": 60153
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C": {
+   "head": "76470c4d52767e4fa4c96fd48d51a3b487559180",
+   "diff_sha256": "0df152a444b193d688c75b1f9493a469b24e3361bfb3fb8115521f161171428b"
+  }
+ },
+ "durata_s": 1.004,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C/logs/verifiche/20261119-193546-341723-t8-dev-vs-measure-67177/log.txt",
+  "byte": 347,
+  "sha256": "59c4a9f7b258f39bd77b3a4964e1d9d6c095a14983d03aafc400988ec6d2e94a"
+ }
+}

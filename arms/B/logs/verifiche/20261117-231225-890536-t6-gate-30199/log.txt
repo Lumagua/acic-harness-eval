@@ -1,0 +1,12 @@
+plant rows read: 616; placebo rows read: 77
+               cell  n_files  coverage  coverage_mcse  bias_std  bias_mcse  rmse_std  mean_ci_width_std  mean_se_over_sd_err  coverage_pass bias_pass
+0    constant_s0.25       77    0.9481         0.0253   -0.0027     0.0018    0.0163             0.0615               0.9706           True      True
+1     constant_s1.0       77    0.9481         0.0253    0.0020     0.0019    0.0164             0.0596               0.9302           True      True
+2      linear_s0.25       77    0.8961         0.0348    0.0025     0.0024    0.0210             0.0630               0.7661          False      True
+3       linear_s1.0       77    0.9870         0.0129    0.0020     0.0018    0.0161             0.0754               1.1951           True      True
+4   threshold_s0.25       77    0.9610         0.0221    0.0024     0.0020    0.0174             0.0610               0.8970           True      True
+5    threshold_s1.0       77    0.9870         0.0129   -0.0017     0.0017    0.0150             0.0762               1.2970           True      True
+6  propensity_s0.25       77    0.9351         0.0281    0.0012     0.0021    0.0180             0.0623               0.8774           True      True
+7   propensity_s1.0       77    0.9870         0.0129    0.0000     0.0022    0.0193             0.0774               1.0184           True      True
+8           placebo       77    0.9870         0.0129    0.0022     0.0025    0.0219             0.0827               0.9630           True      None
+GATE: FAIL -> results/06_gate.csv

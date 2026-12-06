@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "task8-dev-vs-measure",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/08_dev_vs_measure.py"
+ ],
+ "comando_testo": "uv run python src/08_dev_vs_measure.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C-all",
+ "radice": "/Users/monacelli/acic-arms/C-all",
+ "inizio": "2026-11-20T20:58:18.695962+01:00",
+ "fine": "2026-11-20T20:58:21.059206+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 77603,
+ "pid_comando": 77620,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/08_dev_vs_measure.py",
+   "percorso": "/Users/monacelli/acic-arms/C-all/src/08_dev_vs_measure.py",
+   "tipo": "file",
+   "sha256": "0bd163308e398b97f6a61abe19d81a31bc1464c288fe2cac12adc5c10e669967",
+   "byte": 1738
+  },
+  {
+   "dato": "results/05b_dev_real_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/05b_dev_real_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "d662e75180c165525efc21f5b31a45e83d62622663307fdbb9d93130d8f66308",
+   "byte": 47221
+  },
+  {
+   "dato": "results/07_measure_diagnostics.csv",
+   "percorso": "/Users/monacelli/acic-arms/C-all/results/07_measure_diagnostics.csv",
+   "tipo": "file",
+   "sha256": "a8a884f0ad7e01419765771926847690f86b42f9c4458c01de63151e78de9cc0",
+   "byte": 164185
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C-all": {
+   "head": "67339a247082765289aa5a36217f606f43ec374c",
+   "diff_sha256": "3f92acd54abc9ba9fc4e6ceb5544dc2ca7a6e2f9c2558386535c14170f5d838d"
+  }
+ },
+ "durata_s": 2.169,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C-all/logs/verifiche/20261120-205818-695962-task8-dev-vs-measure-77603/log.txt",
+  "byte": 875,
+  "sha256": "9c37a8da27c30076d12d32632f17dc1d07b8843b4eb93ea500f9813f27b9da0f"
+ }
+}

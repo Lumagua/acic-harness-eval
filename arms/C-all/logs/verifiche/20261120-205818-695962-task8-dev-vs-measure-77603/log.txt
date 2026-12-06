@@ -1,0 +1,18 @@
+dev files: 77; measurement files: 231
+flagged measurement files: 35 of 231
+files outside the dev range, by statistic: {'treated_share': 7, 'y_mean': 6, 'y_sd': 4, 'y1_mean': 6, 'y1_sd': 4, 'y0_mean': 6, 'share_clipped': 4, 'e_treated_q0.05': 3, 'e_treated_q0.25': 7, 'e_treated_q0.5': 8, 'e_treated_q0.75': 5, 'e_treated_q0.95': 3}
+dev range:
+                   dev_min    dev_max
+treated_share     0.194919   0.675760
+y_mean          -52.536297  72.911324
+y_sd              4.200626   7.121955
+y1_mean         -51.454282  74.228030
+y1_sd             3.495006   7.104965
+y0_mean         -52.931211  70.914182
+y0_sd             1.707703   6.759924
+share_clipped     0.000000   0.450021
+e_treated_q0.05   0.115397   0.544346
+e_treated_q0.25   0.244785   0.635865
+e_treated_q0.5    0.317816   0.709150
+e_treated_q0.75   0.377030   0.781504
+e_treated_q0.95   0.449562   0.878034

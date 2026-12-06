@@ -1,0 +1,23 @@
+{
+  "primary": "FAIL",
+  "primary_failing_cells": [
+    "S-both",
+    "S-extrap"
+  ],
+  "fallbacks": {
+    "A": {
+      "result": "FAIL",
+      "failing_cells": [
+        "S-both",
+        "S-extrap"
+      ],
+      "beta": 0.0
+    },
+    "AB": {
+      "result": "PASS",
+      "failing_cells": [],
+      "beta": 0.0193371594425068
+    }
+  },
+  "applied": "AB"
+}

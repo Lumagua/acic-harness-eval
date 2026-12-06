@@ -1,0 +1,4 @@
+measurement files: 231
+answers written: 231; ITE files: 231; ladder levels: {0: 231}; overlap-limited: 0; clip-sensitive: 0; se_if > se in 226 files
+satt.csv byte-identical
+ITE files byte-identical

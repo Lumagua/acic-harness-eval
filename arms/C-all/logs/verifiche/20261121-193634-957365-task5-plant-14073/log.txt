@@ -1,0 +1,5 @@
+dev files to run: 77; runs expected: 2541
+files already complete: 77; (file, cell) units to run or reuse: 0
+runs with a logged edge case: 0
+runs: 2541; NaN in required numeric columns: 0; ladder levels: {0: 2541}
+written results/04_plant_runs.csv: 2541 rows

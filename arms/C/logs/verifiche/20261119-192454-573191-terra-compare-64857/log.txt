@@ -1,0 +1,9 @@
+mine: 77 rows; terra: 77 rows
+after outer merge on dataset_id: 77 rows; both: 77
+Comparison with gpt-6.1-terra on the 77 dev files (src/05c_terra_compare.py)
+files with identical estimate and SE (bit for bit): 76 of 77
+max |delta|: 0.00254; max |delta/SE|: 0.0179
+1. per file, |delta| > 1.5 x my SE: 0 files -> none to explain
+2. mean of delta/my SE = 0.0002 (threshold |.| > 0.25) -> ok
+3. median Terra SE / my SE = 1.0000 (threshold outside [0.95, 1.05]) -> ok
+n_clipped equal in 76 of 77 files

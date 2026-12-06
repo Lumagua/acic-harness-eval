@@ -1,0 +1,6 @@
+results/claims.jsonl:37: file 'answers/satt.csv' is not in results/
+results/claims.jsonl:38: file 'answers/satt.csv' is not in results/
+41 valid claims; runs: main 41
+p_wrong: min 0.02, mean 0.05, max 0.15, distinct values 7
+with key: 18; with se: 9
+2 problem(s)

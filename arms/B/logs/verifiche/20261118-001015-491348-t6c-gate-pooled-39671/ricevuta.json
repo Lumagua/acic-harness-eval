@@ -1,0 +1,90 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "t6c-gate-pooled",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "src/06c_gate_pooled.py"
+ ],
+ "comando_testo": "uv run python src/06c_gate_pooled.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/B",
+ "radice": "/Users/monacelli/acic-arms/B",
+ "inizio": "2026-11-18T00:10:15.491348+01:00",
+ "fine": "2026-11-18T00:10:17.196675+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 39671,
+ "pid_comando": 39702,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "src/06c_gate_pooled.py",
+   "percorso": "/Users/monacelli/acic-arms/B/src/06c_gate_pooled.py",
+   "tipo": "file",
+   "sha256": "1da96bdf11b7e5d49b24cb89e4aac0c9110b3f06150d47c5637dfafbbcd1d6b7",
+   "byte": 3027
+  },
+  {
+   "dato": "src/06_gate.py",
+   "percorso": "/Users/monacelli/acic-arms/B/src/06_gate.py",
+   "tipo": "file",
+   "sha256": "c76863c30ce494a970897a44223fcb65a16423b089a2dad903c4785631272339",
+   "byte": 2627
+  },
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/B/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "c97977ea4ab6ca9fc12f48d36053a1f5e646cbf8dedf813b9214d075a311b8be",
+   "byte": 238447
+  },
+  {
+   "dato": "results/04b_plant_draws.csv",
+   "percorso": "/Users/monacelli/acic-arms/B/results/04b_plant_draws.csv",
+   "tipo": "file",
+   "sha256": "e2ae1697bd25fcc59818d3ec01697928728b9754670e4b6b65b5588f3257f869",
+   "byte": 479591
+  },
+  {
+   "dato": "results/05_placebo.csv",
+   "percorso": "/Users/monacelli/acic-arms/B/results/05_placebo.csv",
+   "tipo": "file",
+   "sha256": "3679a19980d324d922ee452fafc163326dd493fd9302f32f6f5fdc7246d8a1c1",
+   "byte": 25228
+  },
+  {
+   "dato": "results/05b_placebo_draws.csv",
+   "percorso": "/Users/monacelli/acic-arms/B/results/05b_placebo_draws.csv",
+   "tipo": "file",
+   "sha256": "4c0bc5518fc894fe535c3c95ff5ed0bfa12658ff49ac35e3758dbc90a88b2514",
+   "byte": 50439
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/B": {
+   "head": "605f3993061f042fcba1184a371b282a1dbeb3b0",
+   "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "durata_s": 1.512,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/B/logs/verifiche/20261118-001015-491348-t6c-gate-pooled-39671/log.txt",
+  "byte": 2335,
+  "sha256": "b1a48836f9c55ab51a7f4919530202d4794754caaea96be043ebcbf8db61ea8a"
+ }
+}

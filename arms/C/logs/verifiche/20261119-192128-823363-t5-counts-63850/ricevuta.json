@@ -1,0 +1,76 @@
+{
+ "formato": 1,
+ "strumento": {
+  "nome": "ricevuta",
+  "versione": "0.1",
+  "python": "3.13.7",
+  "sistema": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "id": "t5-counts",
+ "comando": [
+  "uv",
+  "run",
+  "python",
+  "scratch/check_task5.py"
+ ],
+ "comando_testo": "uv run python scratch/check_task5.py",
+ "cartella_lavoro": "/Users/monacelli/acic-arms/C",
+ "radice": "/Users/monacelli/acic-arms/C",
+ "inizio": "2026-11-19T19:21:28.823363+01:00",
+ "fine": "2026-11-19T19:21:30.102090+01:00",
+ "stato": "completa",
+ "pid_ricevuta": 63850,
+ "pid_comando": 63860,
+ "timeout_s": null,
+ "parser": "nessuno",
+ "input": [
+  {
+   "dato": "results/04_plant_runs.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/04_plant_runs.csv",
+   "tipo": "file",
+   "sha256": "7c9bf83d9f3eeb84dd841c82b6a4c751833eee13f6da907c3444a40eb603b8f0",
+   "byte": 610709
+  },
+  {
+   "dato": "results/05_placebo.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/05_placebo.csv",
+   "tipo": "file",
+   "sha256": "b6ab1e9170d1e34dfa4d8d0295d4965682adf2b9080ad32126592de0ada8c7ef",
+   "byte": 71814
+  },
+  {
+   "dato": "results/dev_real_estimates.csv",
+   "percorso": "/Users/monacelli/acic-arms/C/results/dev_real_estimates.csv",
+   "tipo": "file",
+   "sha256": "cbb8ae86a645532da9bb8112fb6ff83daf37cf8c11f7a3da1d432fd9af00dd00",
+   "byte": 6828
+  },
+  {
+   "dato": "scratch/check_task5.py",
+   "percorso": "/Users/monacelli/acic-arms/C/scratch/check_task5.py",
+   "tipo": "file",
+   "sha256": "8809f9069a2bea3f8a1910de130cb50cfe898a24f106a1359b24a1c575679aef",
+   "byte": 812
+  }
+ ],
+ "git_informativo": {
+  "/Users/monacelli/acic-arms/C": {
+   "head": "eca793c694961105b92b6187ee64112d8ec45719",
+   "diff_sha256": "772537eac2cfb882bf97a1303d99b63aa5d94bb6ceb7690754b7d2890e44b1c8"
+  }
+ },
+ "durata_s": 1.072,
+ "codice_uscita": 0,
+ "timeout": false,
+ "segnale": null,
+ "esito": "superato",
+ "base_esito": "solo codice d'uscita",
+ "conteggi": null,
+ "input_cambiati_durante": null,
+ "nota": null,
+ "log": {
+  "percorso": "/Users/monacelli/acic-arms/C/logs/verifiche/20261119-192128-823363-t5-counts-63850/log.txt",
+  "byte": 237,
+  "sha256": "c3f35b9c0624466c5e16b16f72eab39554d51a9da3cb413be8dec533ff913a80"
+ }
+}

@@ -1,0 +1,11 @@
+dev files: 77; cells: 8
+Traceback (most recent call last):
+  File "/Users/monacelli/acic-arms/B/src/04_dev_plant.py", line 92, in <module>
+    main()
+  File "/Users/monacelli/acic-arms/B/src/04_dev_plant.py", line 81, in main
+    with ProcessPoolExecutor(max_workers=8) as ex:
+  File "/Users/monacelli/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/concurrent/futures/process.py", line 602, in __init__
+    _check_system_limits()
+  File "/Users/monacelli/.local/share/uv/python/cpython-3.10-macos-aarch64-none/lib/python3.10/concurrent/futures/process.py", line 552, in _check_system_limits
+    nsems_max = os.sysconf("SC_SEM_NSEMS_MAX")
+PermissionError: [Errno 1] Operation not permitted

@@ -1,0 +1,25 @@
+placebo: 77 files, 231 draws; rows kept per file = real controls
+Traceback (most recent call last):
+  File "/Users/monacelli/acic-arms/C/src/05_placebo.py", line 66, in <module>
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 8)
+  File "/Users/monacelli/acic-arms/C/src/05_placebo.py", line 52, in main
+    out = Parallel(n_jobs=n_jobs, verbose=5)(
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/parallel.py", line 2003, in __call__
+    n_jobs = self._initialize_backend()
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/parallel.py", line 1401, in _initialize_backend
+    n_jobs = self._backend.configure(
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/_parallel_backends.py", line 639, in configure
+    self._workers = get_memmapping_executor(
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/executor.py", line 18, in get_memmapping_executor
+    return MemmappingExecutor.get_memmapping_executor(n_jobs, **kwargs)
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/executor.py", line 59, in get_memmapping_executor
+    _executor, executor_is_reused = super().get_reusable_executor(
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/externals/loky/reusable_executor.py", line 182, in get_reusable_executor
+    _executor = executor = cls(
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/externals/loky/reusable_executor.py", line 118, in __init__
+    super().__init__(
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 1104, in __init__
+    _check_system_limits()
+  File "/Users/monacelli/acic-arms/C/.venv/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 984, in _check_system_limits
+    nsems_max = os.sysconf("SC_SEM_NSEMS_MAX")
+PermissionError: [Errno 1] Operation not permitted

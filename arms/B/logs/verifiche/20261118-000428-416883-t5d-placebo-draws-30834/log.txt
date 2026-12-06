@@ -1,0 +1,2 @@
+dev files: 77; extra draws: [1, 2]
+rows written: 154 (154 expected) -> results/05b_placebo_draws.csv; NaN cells: 0; redrawn: 0

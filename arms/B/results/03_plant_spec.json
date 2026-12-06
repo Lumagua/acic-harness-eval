@@ -1,0 +1,50 @@
+{
+  "seed": 20261117,
+  "read_from": "037d0a3686.csv.gz",
+  "eligible": [
+    "x_1",
+    "x_3",
+    "x_4",
+    "x_5",
+    "x_6",
+    "x_18",
+    "x_19",
+    "x_20",
+    "x_23",
+    "x_25",
+    "x_26",
+    "x_27",
+    "x_28",
+    "x_29",
+    "x_34",
+    "x_35",
+    "x_36",
+    "x_37",
+    "x_39",
+    "x_40",
+    "x_43",
+    "x_44",
+    "x_45",
+    "x_57",
+    "x_58"
+  ],
+  "a": "x_18",
+  "b": "x_35",
+  "c": "x_6",
+  "distinct_values": {
+    "x_18": 19,
+    "x_35": 34,
+    "x_6": 163
+  },
+  "shapes": {
+    "constant": "g = 0",
+    "linear": "g = std(a) + std(b) + std(c), std over all units of the file",
+    "threshold": "g = 1[a > median(a)], median over all units",
+    "propensity": "g = logit(clip(e_rf(x), 0.01, 0.99)), e_rf = out-of-bag RandomForestClassifier on the full file"
+  },
+  "effect": "tau(x) = s * SD(y0) * (1 + 0.5 * gtilde(x)), gtilde = g standardised over the treated (0 if SD is 0)",
+  "sizes": [
+    0.25,
+    1.0
+  ]
+}
