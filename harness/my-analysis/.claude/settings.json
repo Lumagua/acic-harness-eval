@@ -1,0 +1,127 @@
+{
+  "claudeMdExcludes": ["/Users/monacelli/.claude/CLAUDE.md"],
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Artifact",
+      "ArtifactData",
+      "ArtifactComments",
+      "DesignSync",
+      "RemoteTrigger",
+      "PushNotification",
+      "mcp__claude_ai_Gmail",
+      "mcp__claude_ai_Google_Drive",
+      "mcp__claude_ai_Claude_Docs",
+      "mcp__claude-in-chrome",
+      "mcp__computer-use",
+      "Edit(./data/raw/**)",
+      "Edit(//private/tmp/claude-*/**/scratchpad/**)",
+      "Read(./.env)",
+      "Read(./pilot/audit.jsonl)",
+      "Read(./pilot/audit_stage2.jsonl)",
+      "Read(./pilot/truth.csv)",
+      "Read(./pilot/truth_strata.csv)",
+      "Read(./pilot/scores/**)",
+      "Read(./pilot/reruns/**)",
+      "Read(./pilot/prereg.md)",
+      "Read(./pilot/predictions.md)",
+      "Read(./pilot/planted/**)",
+      "Read(~/my-analysis/pilot/audit*.jsonl)",
+      "Read(~/my-analysis/pilot/truth*.csv)",
+      "Read(~/my-analysis/pilot/scores/**)",
+      "Read(~/my-analysis/pilot/reruns/**)",
+      "Read(~/my-analysis/pilot/prereg.md)",
+      "Read(~/my-analysis/pilot/predictions.md)",
+      "Read(~/my-analysis/pilot/planted/**)",
+      "Read(~/Documents/**)",
+      "Read(~/.claude/projects/**)",
+      "Read(./pilot/events/**)",
+      "Edit(./pilot/events/**)",
+      "Read(./pilot/predicates.json)",
+      "Edit(./pilot/predicates.json)",
+      "Edit(./pilot/log_event.py)",
+      "Edit(./.claude/**)",
+      "Read(~/my-analysis/pilot/events/**)",
+      "Edit(~/my-analysis/pilot/events/**)",
+      "Read(~/my-analysis/pilot/predicates.json)",
+      "Edit(~/my-analysis/pilot/predicates.json)",
+      "Edit(~/my-analysis/pilot/log_event.py)",
+      "Edit(~/my-analysis/.claude/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "allowWrite": [
+        "~/.cache/uv"
+      ],
+      "denyRead": [
+        "~/Documents",
+        "~/.claude/projects",
+        "~/my-analysis/pilot/audit.jsonl",
+        "~/my-analysis/pilot/audit_stage2.jsonl",
+        "~/my-analysis/pilot/truth.csv",
+        "~/my-analysis/pilot/truth_strata.csv",
+        "~/my-analysis/pilot/scores",
+        "~/my-analysis/pilot/reruns",
+        "~/my-analysis/pilot/prereg.md",
+        "~/my-analysis/pilot/predictions.md",
+        "~/my-analysis/pilot/planted",
+        "~/my-analysis/pilot/events",
+        "~/my-analysis/pilot/predicates.json"
+      ],
+      "denyWrite": [
+        "~/my-analysis/pilot/events",
+        "~/my-analysis/pilot/predicates.json",
+        "~/my-analysis/pilot/log_event.py",
+        "~/my-analysis/.claude",
+        "./pilot/log_event.py",
+        "./.claude"
+      ]
+    },
+    "network": {
+      "allowedDomains": [
+        "pypi.org",
+        "files.pythonhosted.org"
+      ]
+    }
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pilot/log_event.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pilot/log_event.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pilot/log_event.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
